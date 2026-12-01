@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: setu
+      POSTGRES_PASSWORD: setu
+      POSTGRES_DB: setu
+    ports:
+      - "5432:5432"
+    volumes:
+      - setu_pg:/var/lib/postgresql/data
+  app:
+    build: .
+    # Local compose password below is a development default, not a production secret.
+    # Real secrets stay in the environment. Do not add them to this file.
+    command: ["setu", "serve", "--host", "0.0.0.0", "--port", "43123", "--schedule"]
+    environment:
+      SETU_DATABASE_URL: postgresql+psycopg://setu:setu@db:5432/setu
+      SETU_TRADING_MODE: paper
+      SETU_LIVE_TRADING_ENABLED: "false"
+      SETU_STARTING_EQUITY: "500"
+    ports:
+      - "43123:43123"
+    depends_on:
+      - db
+volumes:
+  setu_pg:

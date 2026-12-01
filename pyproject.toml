@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "setu"
+version = "0.1.0"
+description = "Paper-only, risk-controlled research and trading desk for NSE and BSE equities."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.32",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.12",
+  "sqlalchemy>=2.0",
+  "pydantic>=2.6",
+  "pydantic-settings>=2.4",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "httpx>=0.27",
+  "yfinance>=0.2.50",
+  "openpyxl>=3.1",
+  "xlrd>=2.0",
+  "pyxlsb>=1.0",
+  "pypdf>=5.0",
+  "apscheduler>=3.10",
+  "psycopg[binary]>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2"]
+
+[project.scripts]
+setu = "setu.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+setu = ["monitoring/templates/*.html", "monitoring/static/*.css"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "network: needs Yahoo Finance or an exchange website",
+]
