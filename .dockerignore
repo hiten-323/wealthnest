@@ -1,0 +1,9 @@
+.venv
+.git
+data/cache
+data/backups
+data/*.db
+**/*.db
+**/__pycache__
+.pytest_cache
+*.egg-info
