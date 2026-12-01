@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Daily equities · Setu{% endblock %}
+{% block body %}
+<h1>Daily cash equities</h1>
+<p class="note">Paper only. The trading buffer stays in the broker. The WealthNest direct plan is dormant. A shadow figure is the cost of a round trip at an unchanged close. It is not a forecast and it is not an order.</p>
+{% if equity_book %}
+  <p>Session {{ equity_book.session }}. Decision <strong>{{ equity_book.decision }}</strong>. Orders {{ equity_book.orders | length }}. Live order sent: {{ equity_book.live_order_sent }}.</p>
+  <ul>
+  {% for reason in equity_book.book_reasons %}
+    <li>{{ reason }}</li>
+  {% endfor %}
+  </ul>
+  <p>NSE rows {{ equity_book.nse.rows }}. BSE rows {{ equity_book.bse.rows }}. Names in the files {{ equity_book.names_in_file }}.</p>
+  {% if paper_pilot %}
+  <h2>Paper pilot</h2>
+  <p>Session {{ paper_pilot.session }}. Phase {{ paper_pilot.phase }}. Decision <strong>{{ paper_pilot.decision }}</strong>. Paper P&amp;L {{ paper_pilot.pnl }}. Ending balance {{ paper_pilot.ending_balance }}. Live order sent: {{ paper_pilot.live_order_sent }}.</p>
+  <p class="note">{{ paper_pilot.review }}</p>
+  {% if paper_pilot.gainers %}
+  <p class="note">Gainer patterns for {{ paper_pilot.gainers.session }}. Close-to-close names {{ paper_pilot.gainers.close_to_close_count }}. Open-to-close names {{ paper_pilot.gainers.open_to_close_count }}. Flagged in advance: {{ paper_pilot.gainers.flagged_in_advance | length }}. Enabled rules: {{ paper_pilot.gainers.enabled_rules | join(', ') or 'none' }}.</p>
+  {% endif %}
+  {% endif %}
+  {% if equity_book.event_pilot %}
+  <h2>Event engine</h2>
+  <p class="note">{{ equity_book.event_pilot }}</p>
+  {% endif %}
+  {% if equity_book.uplift %}
+  <h2>Uplift catalysts</h2>
+  <p class="note">{{ equity_book.uplift_pilot }} Tried {{ equity_book.uplift.tried }}. Passed {{ equity_book.uplift.passed }}. Blocked {{ equity_book.uplift.blocked_count }}. Paper order from this library: {{ equity_book.uplift_order }}.</p>
+  {% endif %}
+  {% if equity_book.defence_review %}
+  <h2>Defence headlines</h2>
+  <p class="note">{{ equity_book.defence_review.status }}. Flags {{ equity_book.defence_review.flags | length }}. Auto trade: {{ equity_book.defence_review.auto_trade }}. A flag is for a person to read.</p>
+  {% endif %}
+  {% if equity_book.variants and equity_book.variants.status == "attached" %}
+  <h2>Variant search</h2>
+  <p class="note">{{ equity_book.variant_pilot }} Tried {{ equity_book.variants.tried }}. Passed {{ equity_book.variants.passed }}.</p>
+  {% endif %}
+  {% if equity_book.downside and equity_book.downside.setups %}
+  <h2>Market-independent setups</h2>
+  <p class="note">{{ equity_book.downside_pilot }}</p>
+  <ul>
+  {% for row in equity_book.downside.setups %}
+    <li>{{ row.id }}: {% if row.ran %}{{ "PASS" if row.pass else "FAIL" }}{% else %}not scored{% endif %}. {{ row.plain }}</li>
+  {% endfor %}
+  </ul>
+  {% if equity_book.downside.upper_bound %}
+  <p>Upper bound {{ equity_book.downside.upper_bound.label }}. This is not an order. The winning name is known only after the close.</p>
+  {% endif %}
+  {% endif %}
+  {% if equity_book.sweep %}
+  <h2>Overnight sweep</h2>
+  <p>Variant {{ equity_book.sweep.variant }}. Works for the 09:15 open: {{ equity_book.sweep.works_for_0915 }}. Booked gain per day at ₹500: {{ equity_book.sweep.booked_gain_per_day_inr["500"] }}. At ₹25,000: {{ equity_book.sweep.booked_gain_per_day_inr["25000"] }}.</p>
+  <p class="note">Observed NAV accrual is {{ equity_book.sweep.observed.label }} and is not paper profit.</p>
+  {% endif %}
+  {% if equity_book.shadow_by_turnover %}
+  <h2>Highest turnover</h2>
+  <table>
+    <thead><tr><th>Rank</th><th>Symbol</th><th>Exchange</th><th>Close</th><th>₹500 unchanged</th><th>₹25,000 unchanged</th></tr></thead>
+    <tbody>
+    {% for row in equity_book.shadow_by_turnover %}
+      <tr>
+        <td>{{ row.rank }}</td>
+        <td>{{ row.symbol }}</td>
+        <td>{{ row.exchange }}</td>
+        <td>{{ row.close }}</td>
+        <td>{{ row.capitals["500"].unchanged_close_net }}</td>
+        <td>{{ row.capitals["25000"].unchanged_close_net }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+{% else %}
+  <p class="empty">No daily equity session has been recorded. Run <code>setu equity-paper</code>.</p>
+{% endif %}
+{% endblock %}

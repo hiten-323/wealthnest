@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Cycle · Setu{% endblock %}
+{% block body %}
+<h1>Daily cycle</h1>
+<p class="note">Clock phase is {{ clock_phase }}. This page does not place an order. Stock strategies stay off until the gate enables one. Paper is separate from a live book, and this build has no live book.</p>
+<section class="grid">
+  <article class="card"><div class="k">Phase</div><div class="v">{{ clock_phase }}</div></article>
+  <article class="card"><div class="k">Live</div><div class="v">off</div></article>
+  <article class="card"><div class="k">Stock gate</div><div class="v">{{ enabled_strategies | join(", ") if enabled_strategies else "closed" }}</div></article>
+  <article class="card"><div class="k">Emergency stop</div><div class="v">{{ "ON" if kill else "off" }}</div></article>
+</section>
+<h2>Strategies A–G</h2>
+<table>
+  <thead><tr><th>Letter</th><th>Name</th><th>Implemented</th><th>Paper</th><th>Note</th></tr></thead>
+  <tbody>
+  {% for row in registry %}
+    <tr>
+      <td>{{ row.letter }}</td>
+      <td>{{ row.name }}</td>
+      <td>{{ "yes" if row.implemented else "no" }}</td>
+      <td>{{ "on" if row.paper_enabled else "off" }}</td>
+      <td>{{ row.note }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

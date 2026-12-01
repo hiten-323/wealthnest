@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Setu{% endblock %}</title>
+  <link rel="stylesheet" href="/static/desk.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">SETU<span>Indian equities research desk · v{{ version }}</span></div>
+    <div class="stamp">Paper only · simulated</div>
+  </header>
+  <nav>
+    <a href="/">Market</a>
+    <a href="/scanner">Scanner</a>
+    <a href="/portfolio">Portfolio</a>
+    <a href="/operations">Operations</a>
+    <a href="/cycle">Cycle</a>
+    <a href="/equity">Equity</a>
+  </nav>
+  <main>
+    {% block body %}{% endblock %}
+  </main>
+</body>
+</html>
