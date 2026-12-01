@@ -1,0 +1,539 @@
+{
+  "generated_at": "2026-10-28T09:31:33.083255+05:30",
+  "tried": 16,
+  "passed": 0,
+  "enabled": [],
+  "trials": 589,
+  "prior_trials": 173,
+  "hold_sessions": 5,
+  "min_trades": 30,
+  "gate_relaxed": false,
+  "weights": {
+    "high_breakout": 0.0,
+    "volume_delivery": 0.0,
+    "rs_rank": 0.0,
+    "ma_reclaim": 0.0,
+    "bulk_buyer": 0.0
+  },
+  "blocked": [
+    {
+      "id": "earnings_beat",
+      "group": "earnings",
+      "plain": "Not scored. No point-in-time results-versus-estimate file is on this machine."
+    },
+    {
+      "id": "margin_expansion",
+      "group": "earnings",
+      "plain": "Not scored. No quarterly margin history is on this machine."
+    },
+    {
+      "id": "guidance_raise",
+      "group": "earnings",
+      "plain": "Not scored. No guidance tape is on this machine."
+    },
+    {
+      "id": "analyst_upgrade",
+      "group": "earnings",
+      "plain": "Not scored. No analyst-estimate feed was purchased."
+    },
+    {
+      "id": "buyback",
+      "group": "corporate_action",
+      "plain": "Not scored. No buyback announcement calendar is on this machine."
+    },
+    {
+      "id": "bonus",
+      "group": "corporate_action",
+      "plain": "Not scored. Corporate-action purpose files are not loaded. A price jump was not treated as a bonus."
+    },
+    {
+      "id": "split",
+      "group": "corporate_action",
+      "plain": "Not scored. Split dates are not loaded. A price drop was not treated as a split."
+    },
+    {
+      "id": "special_dividend",
+      "group": "corporate_action",
+      "plain": "Not scored. No special-dividend calendar is on this machine."
+    },
+    {
+      "id": "demerger",
+      "group": "corporate_action",
+      "plain": "Not scored. No demerger calendar is on this machine."
+    },
+    {
+      "id": "open_offer",
+      "group": "corporate_action",
+      "plain": "Not scored. No open-offer calendar is on this machine."
+    },
+    {
+      "id": "delisting_offer",
+      "group": "corporate_action",
+      "plain": "Not scored. No delisting calendar is on this machine."
+    },
+    {
+      "id": "rights",
+      "group": "corporate_action",
+      "plain": "Not scored. No rights-issue calendar is on this machine."
+    },
+    {
+      "id": "order_win",
+      "group": "orders",
+      "plain": "Not scored. Exchange filings of order wins were not assembled."
+    },
+    {
+      "id": "capacity",
+      "group": "orders",
+      "plain": "Not scored. Plant-commissioning dates were not assembled."
+    },
+    {
+      "id": "usfda",
+      "group": "orders",
+      "plain": "Not scored. No USFDA approval calendar is on this machine."
+    },
+    {
+      "id": "promoter_buying",
+      "group": "ownership",
+      "plain": "Not scored. PIT and SAST files for this window are not loaded."
+    },
+    {
+      "id": "promoter_stake",
+      "group": "ownership",
+      "plain": "Not scored. Shareholding-pattern changes are not loaded."
+    },
+    {
+      "id": "pledge_release",
+      "group": "ownership",
+      "plain": "Not scored. No pledge file was purchased."
+    },
+    {
+      "id": "mf_fii_dii_stake",
+      "group": "ownership",
+      "plain": "Not scored. No AMC or FII holding history is on this machine."
+    },
+    {
+      "id": "marquee_investor",
+      "group": "ownership",
+      "plain": "Not scored. No marquee-investor list with dates was assembled."
+    },
+    {
+      "id": "index_inclusion",
+      "group": "index",
+      "plain": "Not scored. No point-in-time Nifty, Sensex, MSCI, or FTSE reconstitution file is on this machine."
+    },
+    {
+      "id": "fo_inclusion",
+      "group": "index",
+      "plain": "Not scored. No F&O inclusion calendar is on this machine."
+    },
+    {
+      "id": "rating_upgrade",
+      "group": "credit",
+      "plain": "Not scored. No rating feed was purchased."
+    },
+    {
+      "id": "debt_reduction",
+      "group": "credit",
+      "plain": "Not scored. No balance-sheet history is on this machine."
+    },
+    {
+      "id": "turnaround_profit",
+      "group": "credit",
+      "plain": "Not scored. No earnings history is on this machine."
+    },
+    {
+      "id": "pli_award",
+      "group": "policy",
+      "plain": "Not scored. PLI award dates were not assembled."
+    },
+    {
+      "id": "anti_dumping",
+      "group": "policy",
+      "plain": "Not scored. No anti-dumping notification list was assembled."
+    },
+    {
+      "id": "input_cost_fall",
+      "group": "policy",
+      "plain": "Not scored. No commodity-input mapping with prices was assembled."
+    },
+    {
+      "id": "news_sentiment",
+      "group": "sentiment",
+      "plain": "Not scored. No announcement archive or news feed history is on this machine."
+    },
+    {
+      "id": "announcement_frequency",
+      "group": "sentiment",
+      "plain": "Not scored. Corporate announcement files are not on this machine."
+    }
+  ],
+  "variants": [
+    {
+      "id": "high_breakout",
+      "kind": "single",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 159,
+      "win_rate": 0.3270440251572327,
+      "profit_factor": 0.6541345519066118,
+      "avg_trade_pnl": -3273.4900331650533,
+      "net_return": -0.3151627999201351,
+      "max_drawdown": -0.5137806550683313,
+      "deflated_sharpe_probability": 3.784737103385005e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "plain": "high_breakout: FAIL. Trades 159. Profit factor 0.654. Average trade \u20b9-3273.490. Account net -0.315."
+    },
+    {
+      "id": "volume_delivery",
+      "kind": "single",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 77,
+      "win_rate": 0.22077922077922077,
+      "profit_factor": 0.4857285707835462,
+      "avg_trade_pnl": -6470.628817004443,
+      "net_return": -0.2080087728097606,
+      "max_drawdown": -0.4177811118850241,
+      "deflated_sharpe_probability": 4.6882885462729007e-07,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5882352941176471,
+      "plain": "volume_delivery: FAIL. Trades 77. Profit factor 0.486. Average trade \u20b9-6470.629. Account net -0.208."
+    },
+    {
+      "id": "rs_rank",
+      "kind": "single",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 29,
+      "win_rate": 0.3793103448275862,
+      "profit_factor": 1.8154360861599126,
+      "avg_trade_pnl": 15451.80159919347,
+      "net_return": 0.8354813626576874,
+      "max_drawdown": -0.18421463976765373,
+      "deflated_sharpe_probability": 0.027591385223761367,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "plain": "rs_rank: FAIL. Trades 29. Profit factor 1.815. Average trade \u20b915451.802. Account net 0.835. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "ma_reclaim",
+      "kind": "single",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 31,
+      "win_rate": 0.45161290322580644,
+      "profit_factor": 6.755058123231442,
+      "avg_trade_pnl": 35508.89456997626,
+      "net_return": 1.578728278738871,
+      "max_drawdown": -0.07137703675148999,
+      "deflated_sharpe_probability": 0.6224674041977203,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "plain": "ma_reclaim: FAIL. Trades 31. Profit factor 6.755. Average trade \u20b935508.895. Account net 1.579."
+    },
+    {
+      "id": "bulk_buyer",
+      "kind": "single",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 5,
+      "win_rate": 0.2,
+      "profit_factor": 0.0021563753747912843,
+      "avg_trade_pnl": -13812.041953607802,
+      "net_return": 0.28270599260254703,
+      "max_drawdown": -0.035256421873015586,
+      "deflated_sharpe_probability": 2.0660447241915847e-09,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "plain": "bulk_buyer: FAIL. Trades 5. Profit factor 0.002. Average trade \u20b9-13812.042. Account net 0.283. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "high_breakout__volume_delivery",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 102,
+      "win_rate": 0.3431372549019608,
+      "profit_factor": 1.2715875599253983,
+      "avg_trade_pnl": 2512.8636640625054,
+      "net_return": 0.5385915906295111,
+      "max_drawdown": -0.33017647536006633,
+      "deflated_sharpe_probability": 0.00451292195406755,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "plain": "high_breakout__volume_delivery: FAIL. Trades 102. Profit factor 1.272. Average trade \u20b92512.864. Account net 0.539."
+    },
+    {
+      "id": "high_breakout__rs_rank",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 151,
+      "win_rate": 0.304635761589404,
+      "profit_factor": 0.6061909665295035,
+      "avg_trade_pnl": -3770.2508908046298,
+      "net_return": -0.36674767161686184,
+      "max_drawdown": -0.6300866539068837,
+      "deflated_sharpe_probability": 3.668729827560613e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.47058823529411764,
+      "plain": "high_breakout__rs_rank: FAIL. Trades 151. Profit factor 0.606. Average trade \u20b9-3770.251. Account net -0.367."
+    },
+    {
+      "id": "high_breakout__ma_reclaim",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 4,
+      "win_rate": 0.5,
+      "profit_factor": 2.5262837448981905,
+      "avg_trade_pnl": 19498.62450407409,
+      "net_return": 0.4408776734428905,
+      "max_drawdown": -0.035830443122923605,
+      "deflated_sharpe_probability": 0.011353115609945452,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "plain": "high_breakout__ma_reclaim: FAIL. Trades 4. Profit factor 2.526. Average trade \u20b919498.625. Account net 0.441. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "high_breakout__bulk_buyer",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "avg_trade_pnl": null,
+      "net_return": 0.3707197965729365,
+      "max_drawdown": -0.005460788181573251,
+      "deflated_sharpe_probability": 0.006228245514442454,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "plain": "high_breakout__bulk_buyer: FAIL. Trades 0. Profit factor \u2014. Average trade \u20b9\u2014. Account net 0.371. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "volume_delivery__rs_rank",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 44,
+      "win_rate": 0.29545454545454547,
+      "profit_factor": 0.8585978679825464,
+      "avg_trade_pnl": -1581.8618834434712,
+      "net_return": 0.2641772225738437,
+      "max_drawdown": -0.1493134123123967,
+      "deflated_sharpe_probability": 0.0003697156862956241,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "plain": "volume_delivery__rs_rank: FAIL. Trades 44. Profit factor 0.859. Average trade \u20b9-1581.862. Account net 0.264."
+    },
+    {
+      "id": "volume_delivery__ma_reclaim",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 51,
+      "win_rate": 0.27450980392156865,
+      "profit_factor": 0.9887419139644827,
+      "avg_trade_pnl": -141.01968344638672,
+      "net_return": 0.4156199980233013,
+      "max_drawdown": -0.21049501887767386,
+      "deflated_sharpe_probability": 0.0022311857668581014,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "plain": "volume_delivery__ma_reclaim: FAIL. Trades 51. Profit factor 0.989. Average trade \u20b9-141.020. Account net 0.416."
+    },
+    {
+      "id": "volume_delivery__bulk_buyer",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 6,
+      "win_rate": 0.3333333333333333,
+      "profit_factor": 0.002828972237268599,
+      "avg_trade_pnl": -18146.205462381262,
+      "net_return": 0.23259666362853015,
+      "max_drawdown": -0.06529278516815651,
+      "deflated_sharpe_probability": 2.551226067071255e-07,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "plain": "volume_delivery__bulk_buyer: FAIL. Trades 6. Profit factor 0.003. Average trade \u20b9-18146.205. Account net 0.233. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "rs_rank__ma_reclaim",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 12,
+      "win_rate": 0.5,
+      "profit_factor": 5137.600059347407,
+      "avg_trade_pnl": 61274.71038706543,
+      "net_return": 1.2304324772882618,
+      "max_drawdown": -0.07505153680839616,
+      "deflated_sharpe_probability": 0.5575192040219317,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "plain": "rs_rank__ma_reclaim: FAIL. Trades 12. Profit factor 5137.600. Average trade \u20b961274.710. Account net 1.230. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "rs_rank__bulk_buyer",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "avg_trade_pnl": null,
+      "net_return": 0.3707197965729365,
+      "max_drawdown": -0.005460788181573251,
+      "deflated_sharpe_probability": 0.006228245514442454,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "plain": "rs_rank__bulk_buyer: FAIL. Trades 0. Profit factor \u2014. Average trade \u20b9\u2014. Account net 0.371. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "ma_reclaim__bulk_buyer",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 3,
+      "win_rate": 0.0,
+      "profit_factor": 0.0,
+      "avg_trade_pnl": -24240.23985110618,
+      "net_return": 0.2720500788230129,
+      "max_drawdown": -0.06545068973874957,
+      "deflated_sharpe_probability": 1.9481641189145193e-08,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "plain": "ma_reclaim__bulk_buyer: FAIL. Trades 3. Profit factor 0.000. Average trade \u20b9-24240.240. Account net 0.272. Sample is too small for the 30-trade gate."
+    },
+    {
+      "id": "all_five",
+      "kind": "combination",
+      "pass": false,
+      "weight": 0.0,
+      "sample_too_small_for_gate": true,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "avg_trade_pnl": null,
+      "net_return": 0.3707197965729365,
+      "max_drawdown": -0.005460788181573251,
+      "deflated_sharpe_probability": 0.006228245514442454,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "plain": "all_five: FAIL. Trades 0. Profit factor \u2014. Average trade \u20b9\u2014. Account net 0.371. Sample is too small for the 30-trade gate."
+    }
+  ],
+  "test_window_used": false,
+  "note": "One name per session, the strongest score among names where the catalyst fired. The fill is the next open. The exit is the open five sessions later. The standing liquidity floor is a 20-session median turnover of \u20b95,00,000, known at the signal close. It was not searched. A single catalyst weighs its own after-cost average trade only when it passed. A fail weighs zero. Combinations are trials, not extra weights. A price jump was not read as a bonus or a split. A name whose entry open, exit open, or a close during the hold is missing is skipped, and the next name on that day's score is used."
+}
