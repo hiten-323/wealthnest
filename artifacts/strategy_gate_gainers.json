@@ -1,0 +1,468 @@
+{
+  "generated_at": "2026-10-28T18:16:46.765834+05:30",
+  "tried": 10,
+  "passed": 0,
+  "enabled": [],
+  "trials": 599,
+  "prior_trials": 589,
+  "top_n": 50,
+  "min_trades": 30,
+  "gate_relaxed": false,
+  "stable": [
+    "prior_surge"
+  ],
+  "conjunction": [],
+  "blocked": [
+    {
+      "id": "sector_peer",
+      "plain": "Not scored. No point-in-time sector or peer membership file is on this machine."
+    },
+    {
+      "id": "announcements",
+      "plain": "Not scored. Corporate announcement files are not on this machine."
+    },
+    {
+      "id": "results",
+      "plain": "Not scored. No results calendar is on this machine."
+    },
+    {
+      "id": "news_events",
+      "plain": "Not scored. No point-in-time news archive is on this machine."
+    },
+    {
+      "id": "market_cap",
+      "plain": "Not scored. No point-in-time market-cap file is on this machine. Price is not treated as market cap."
+    },
+    {
+      "id": "index_membership",
+      "plain": "Not scored. Today's index membership list was not used."
+    },
+    {
+      "id": "gap_entry",
+      "plain": "Described only. The opening gap is part of the move, so it is not a prior-close rule."
+    }
+  ],
+  "enrichment": [
+    {
+      "id": "prior_green",
+      "gainer_rate": 0.5030854628194229,
+      "baseline_rate": 0.45139508465432815,
+      "lift": 1.11451249675144,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.0870992677652243,
+        "2017": 1.1239170822552116,
+        "2018": 1.0925082086028886,
+        "2019": 1.1005695770760484,
+        "2020": 1.146905494794379,
+        "2021": 1.1335083256481215
+      },
+      "stable": false,
+      "plain": "prior_green: gainer rate 0.503, baseline 0.451, lift 1.115. not stable."
+    },
+    {
+      "id": "prior_surge",
+      "gainer_rate": 0.25472820923138473,
+      "baseline_rate": 0.1438287150385924,
+      "lift": 1.7710525270495225,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.575897197352698,
+        "2017": 1.77352948633332,
+        "2018": 1.7300306261343015,
+        "2019": 1.8840205058558648,
+        "2020": 1.7581987356617779,
+        "2021": 1.8661280527013846
+      },
+      "stable": true,
+      "plain": "prior_surge: gainer rate 0.255, baseline 0.144, lift 1.771. stable."
+    },
+    {
+      "id": "volume_surge",
+      "gainer_rate": 0.21178176726508977,
+      "baseline_rate": 0.16455787306000497,
+      "lift": 1.2869743837042966,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.26210778948953,
+        "2017": 1.3151345485804653,
+        "2018": 1.252957486570938,
+        "2019": 1.2427918841624106,
+        "2020": 1.238909490907615,
+        "2021": 1.4043730043801557
+      },
+      "stable": false,
+      "plain": "volume_surge: gainer rate 0.212, baseline 0.165, lift 1.287. not stable."
+    },
+    {
+      "id": "delivery_50",
+      "gainer_rate": 0.6392758913837076,
+      "baseline_rate": 0.6056532181093867,
+      "lift": 1.055514727353844,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.0237561309946548,
+        "2017": 1.0085192543400894,
+        "2018": 1.0281438673244463,
+        "2019": 1.0387275143431571,
+        "2020": 1.1073278288468924,
+        "2021": 1.1264313445235428
+      },
+      "stable": false,
+      "plain": "delivery_50: gainer rate 0.639, baseline 0.606, lift 1.056. not stable."
+    },
+    {
+      "id": "near_52w",
+      "gainer_rate": 0.11661749262389358,
+      "baseline_rate": 0.13086926300937837,
+      "lift": 0.8910991774710042,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 0.9797852265065069,
+        "2017": 0.9898929615120133,
+        "2018": 0.8314074258290366,
+        "2019": 0.653191351507642,
+        "2020": 0.9013819088826392,
+        "2021": 0.9507028006971309
+      },
+      "stable": false,
+      "plain": "near_52w: gainer rate 0.117, baseline 0.131, lift 0.891. not stable."
+    },
+    {
+      "id": "bulk_5d",
+      "gainer_rate": 0.03124468670300545,
+      "baseline_rate": 0.01804286144078347,
+      "lift": 1.7316924372306615,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.9859931346860846,
+        "2017": 1.772899827545359,
+        "2018": 1.6912507743933294,
+        "2019": 1.7127983835993579,
+        "2020": 1.6668558010365015,
+        "2021": 1.7591743816208456
+      },
+      "stable": false,
+      "plain": "bulk_5d: gainer rate 0.031, baseline 0.018, lift 1.732. not stable."
+    },
+    {
+      "id": "nifty_down",
+      "gainer_rate": 0.45059758963844576,
+      "baseline_rate": 0.4462909266329156,
+      "lift": 1.009649900431591,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.004957248698837,
+        "2017": 1.0040715685581685,
+        "2018": 1.0230525793774565,
+        "2019": 0.9948747874834426,
+        "2020": 1.0343747359364703,
+        "2021": 1.0081667926092115
+      },
+      "stable": false,
+      "plain": "nifty_down: gainer rate 0.451, baseline 0.446, lift 1.010. not stable."
+    },
+    {
+      "id": "nifty_weak",
+      "gainer_rate": 0.22612391858778816,
+      "baseline_rate": 0.19175605859407419,
+      "lift": 1.1792269837297127,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.070621595358144,
+        "2017": 1.073925116496068,
+        "2018": 1.0579600085265888,
+        "2019": 1.056567032745715,
+        "2020": 1.2221963005578376,
+        "2021": null
+      },
+      "stable": false,
+      "plain": "nifty_weak: gainer rate 0.226, baseline 0.192, lift 1.179. not stable."
+    },
+    {
+      "id": "price_under_100",
+      "gainer_rate": 0.4069310396559484,
+      "baseline_rate": 0.321442002448336,
+      "lift": 1.2659547805092854,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 1.1800075468558815,
+        "2017": 1.2533134882803953,
+        "2018": 1.2510234843756796,
+        "2019": 1.3263104826434036,
+        "2020": 1.2388899501200283,
+        "2021": 1.3199348820944299
+      },
+      "stable": false,
+      "plain": "price_under_100: gainer rate 0.407, baseline 0.321, lift 1.266. not stable."
+    },
+    {
+      "id": "price_100_to_500",
+      "gainer_rate": 0.3887083062459369,
+      "baseline_rate": 0.3983700670180098,
+      "lift": 0.9757467702219802,
+      "gainer_n": 99985,
+      "base_n": 1542272,
+      "year_lifts": {
+        "2016": 0.992924493184777,
+        "2017": 1.0023500618658907,
+        "2018": 0.963211469213635,
+        "2019": 0.9621541089260485,
+        "2020": 0.9370976861033424,
+        "2021": 0.999765306961762
+      },
+      "stable": false,
+      "plain": "price_100_to_500: gainer rate 0.389, baseline 0.398, lift 0.976. not stable."
+    }
+  ],
+  "variants": [
+    {
+      "id": "prior_green",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1008,
+      "win_rate": 0.2906746031746032,
+      "profit_factor": 0.4339509267777182,
+      "avg_trade_pnl": -1032.412992183671,
+      "net_return": -0.9998908611846558,
+      "max_drawdown": -0.9998924333535655,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.35294117647058826,
+      "plain": "prior_green: FAIL. Trades 1008. Profit factor 0.434. Average trade \u20b9-1032.413. Account net -1.000."
+    },
+    {
+      "id": "prior_surge",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1043,
+      "win_rate": 0.3068072866730585,
+      "profit_factor": 0.43467699047114433,
+      "avg_trade_pnl": -999.7449291157785,
+      "net_return": -0.9999645474387516,
+      "max_drawdown": -0.9999652030057723,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.17647058823529413,
+      "plain": "prior_surge: FAIL. Trades 1043. Profit factor 0.435. Average trade \u20b9-999.745. Account net -1.000."
+    },
+    {
+      "id": "volume_surge",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1155,
+      "win_rate": 0.33506493506493507,
+      "profit_factor": 0.46079287558807397,
+      "avg_trade_pnl": -904.5855485356252,
+      "net_return": -0.9998827726766728,
+      "max_drawdown": -0.9998846718302355,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "plain": "volume_surge: FAIL. Trades 1155. Profit factor 0.461. Average trade \u20b9-904.586. Account net -1.000."
+    },
+    {
+      "id": "delivery_50",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1294,
+      "win_rate": 0.31375579598145287,
+      "profit_factor": 0.4247489596685188,
+      "avg_trade_pnl": -812.3580206523302,
+      "net_return": -0.9993022070107533,
+      "max_drawdown": -0.9993296916640418,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.0,
+      "plain": "delivery_50: FAIL. Trades 1294. Profit factor 0.425. Average trade \u20b9-812.358. Account net -0.999."
+    },
+    {
+      "id": "near_52w",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1023,
+      "win_rate": 0.2727272727272727,
+      "profit_factor": 0.4337033262109345,
+      "avg_trade_pnl": -1026.5185955373606,
+      "net_return": -0.9998530689464991,
+      "max_drawdown": -0.9998533151918745,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "plain": "near_52w: FAIL. Trades 1023. Profit factor 0.434. Average trade \u20b9-1026.519. Account net -1.000."
+    },
+    {
+      "id": "bulk_5d",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 765,
+      "win_rate": 0.2901960784313726,
+      "profit_factor": 0.3133039275449156,
+      "avg_trade_pnl": -1338.0752021974727,
+      "net_return": -1.0000036400384438,
+      "max_drawdown": -1.0000036400384438,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "plain": "bulk_5d: FAIL. Trades 765. Profit factor 0.313. Average trade \u20b9-1338.075. Account net -1.000."
+    },
+    {
+      "id": "nifty_down",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 664,
+      "win_rate": 0.35240963855421686,
+      "profit_factor": 0.4087231872381924,
+      "avg_trade_pnl": -1623.452138134643,
+      "net_return": -0.9881760201668525,
+      "max_drawdown": -0.9881827357503157,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.17647058823529413,
+      "plain": "nifty_down: FAIL. Trades 664. Profit factor 0.409. Average trade \u20b9-1623.452. Account net -0.988."
+    },
+    {
+      "id": "nifty_weak",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 325,
+      "win_rate": 0.3415384615384615,
+      "profit_factor": 0.49401669754084115,
+      "avg_trade_pnl": -3176.635401113028,
+      "net_return": -0.8919300112956171,
+      "max_drawdown": -0.8967290464522111,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "plain": "nifty_weak: FAIL. Trades 325. Profit factor 0.494. Average trade \u20b9-3176.635. Account net -0.892."
+    },
+    {
+      "id": "price_under_100",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 873,
+      "win_rate": 0.3321878579610538,
+      "profit_factor": 0.49828418840893435,
+      "avg_trade_pnl": -1187.3554575070093,
+      "net_return": -1.0000064075170894,
+      "max_drawdown": -1.0000064075170894,
+      "deflated_sharpe_probability": 7.771561172376096e-16,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "plain": "price_under_100: FAIL. Trades 873. Profit factor 0.498. Average trade \u20b9-1187.355. Account net -1.000."
+    },
+    {
+      "id": "price_100_to_500",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1073,
+      "win_rate": 0.32805219012115566,
+      "profit_factor": 0.481583835330791,
+      "avg_trade_pnl": -978.7695713356734,
+      "net_return": -0.9999121718340231,
+      "max_drawdown": -0.9999125674355424,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.23529411764705882,
+      "plain": "price_100_to_500: FAIL. Trades 1073. Profit factor 0.482. Average trade \u20b9-978.770. Account net -1.000."
+    }
+  ],
+  "test_window_used": false,
+  "note": "Top 50 by close-to-close and by open-to-close, among names whose prior-close median turnover was at least \u20b95,00,000. A move past 20%, or a bar wider than 10% of the previous close, was set aside rather than called a gainer. The baseline is the other liquid names in the same prior-turnover decile that day. A rule buys one name, the highest prior turnover among names where the feature fired, at the next open, and sells that close. The gap is not a rule. Sector, announcements, results, news, market cap, and index membership were not scored."
+}
