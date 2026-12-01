@@ -1,0 +1,1308 @@
+{
+  "generated_at": "2026-11-03T13:55:02.562413+05:30",
+  "symbols": 2349,
+  "sessions": 1835,
+  "first_session": "2014-07-01",
+  "last_session": "2021-12-31",
+  "nifty_sessions": 1835,
+  "include_bulk": true,
+  "deal_coverage": {
+    "bulk_deals": {
+      "months_requested": 90,
+      "months_missing": 0,
+      "rows": 58362,
+      "first_date": "2014-07-01",
+      "last_date": "2021-12-31"
+    },
+    "block_deals": {
+      "months_requested": 90,
+      "months_missing": 0,
+      "rows": 2518,
+      "first_date": "2014-07-03",
+      "last_date": "2021-12-28"
+    },
+    "buy_rows": 29856,
+    "painted": 26724
+  },
+  "announcements": {
+    "files": 72,
+    "rows_read": 513506,
+    "rows_on_panel": 465153
+  },
+  "gainer_rows": 42222,
+  "gap_share_of_gainers": {
+    "gainer_rows": 42222,
+    "gapped_at_least_1pct": 21630,
+    "share": 0.5122921699587892
+  },
+  "index_event_coincidence": {
+    "catalogued_entry_sessions": 30,
+    "gainer_sessions": 1452,
+    "sessions_in_both": 27,
+    "gainer_rows": 42222,
+    "gainer_rows_in_a_mapped_basket": 5,
+    "plain": "Catalogued event entry sessions in 2016\u20132021: 30. Sessions with at least one liquid 5\u201320% gainer: 1452. Sessions in both: 27. Gainer rows whose symbol was on a mapped basket that entered that session: 5 of 42222."
+  },
+  "enrichment": [
+    {
+      "id": "delivery_spike",
+      "gainer_rate": 0.02631329638577045,
+      "baseline_rate": 0.02555506773895809,
+      "lift": 1.0296703829767768,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.022493961352657004,
+          "baseline_rate": 0.02575834223296423
+        },
+        "2017": {
+          "gainer_rate": 0.021430727437367944,
+          "baseline_rate": 0.02292292733167775
+        },
+        "2018": {
+          "gainer_rate": 0.025967235970721505,
+          "baseline_rate": 0.027177267741059368
+        },
+        "2019": {
+          "gainer_rate": 0.03131604226705091,
+          "baseline_rate": 0.028528053640331456
+        },
+        "2020": {
+          "gainer_rate": 0.031281876912614755,
+          "baseline_rate": 0.025797928096483142
+        },
+        "2021": {
+          "gainer_rate": 0.025200955898327177,
+          "baseline_rate": 0.023825008875860487
+        }
+      },
+      "plain": "delivery_spike: share of 5\u201320% gainers 0.026, share of other liquid names 0.026, ratio 1.030."
+    },
+    {
+      "id": "volume_build",
+      "gainer_rate": 0.2730093316280612,
+      "baseline_rate": 0.18531167587362263,
+      "lift": 1.4732440918307053,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.2536231884057971,
+          "baseline_rate": 0.18079928053510202
+        },
+        "2017": {
+          "gainer_rate": 0.3101418653788107,
+          "baseline_rate": 0.20299631051317407
+        },
+        "2018": {
+          "gainer_rate": 0.22255141164168699,
+          "baseline_rate": 0.16735271190685305
+        },
+        "2019": {
+          "gainer_rate": 0.27704130643611913,
+          "baseline_rate": 0.18134053387311025
+        },
+        "2020": {
+          "gainer_rate": 0.2763232460614303,
+          "baseline_rate": 0.19920810407774978
+        },
+        "2021": {
+          "gainer_rate": 0.2862263741038453,
+          "baseline_rate": 0.18080991834208351
+        }
+      },
+      "plain": "volume_build: share of 5\u201320% gainers 0.273, share of other liquid names 0.185, ratio 1.473."
+    },
+    {
+      "id": "bulk_5d",
+      "gainer_rate": 0.038060726635403344,
+      "baseline_rate": 0.020642428504088775,
+      "lift": 1.8438105103701543,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.03985507246376811,
+          "baseline_rate": 0.017473254267138815
+        },
+        "2017": {
+          "gainer_rate": 0.04618170842137036,
+          "baseline_rate": 0.022966970792409617
+        },
+        "2018": {
+          "gainer_rate": 0.02614151272220286,
+          "baseline_rate": 0.0163098878695209
+        },
+        "2019": {
+          "gainer_rate": 0.026512968299711816,
+          "baseline_rate": 0.016304004048326902
+        },
+        "2020": {
+          "gainer_rate": 0.03150855718009747,
+          "baseline_rate": 0.01802136774111886
+        },
+        "2021": {
+          "gainer_rate": 0.051162285466000434,
+          "baseline_rate": 0.030532960075908243
+        }
+      },
+      "plain": "bulk_5d: share of 5\u201320% gainers 0.038, share of other liquid names 0.021, ratio 1.844."
+    },
+    {
+      "id": "announcement_any",
+      "gainer_rate": 0.17659040310738477,
+      "baseline_rate": 0.13817501621674072,
+      "lift": 1.2780197747933377,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.13602053140096618,
+          "baseline_rate": 0.10067262473535309
+        },
+        "2017": {
+          "gainer_rate": 0.14111077573196498,
+          "baseline_rate": 0.10902789306247734
+        },
+        "2018": {
+          "gainer_rate": 0.15022655977692576,
+          "baseline_rate": 0.12367155892758254
+        },
+        "2019": {
+          "gainer_rate": 0.1957732949087416,
+          "baseline_rate": 0.15539803276614586
+        },
+        "2020": {
+          "gainer_rate": 0.20197211832709963,
+          "baseline_rate": 0.16581161420982474
+        },
+        "2021": {
+          "gainer_rate": 0.21257875298718226,
+          "baseline_rate": 0.17392916277856849
+        }
+      },
+      "plain": "announcement_any: share of 5\u201320% gainers 0.177, share of other liquid names 0.138, ratio 1.278."
+    },
+    {
+      "id": "announcement_results",
+      "gainer_rate": 0.03237648619203259,
+      "baseline_rate": 0.014890052594349086,
+      "lift": 2.174370170077154,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.036684782608695655,
+          "baseline_rate": 0.012939126524647293
+        },
+        "2017": {
+          "gainer_rate": 0.03516450347117416,
+          "baseline_rate": 0.015466030633920918
+        },
+        "2018": {
+          "gainer_rate": 0.0325897525270129,
+          "baseline_rate": 0.016323996769062005
+        },
+        "2019": {
+          "gainer_rate": 0.03919308357348703,
+          "baseline_rate": 0.015003320893162123
+        },
+        "2020": {
+          "gainer_rate": 0.026181570894253655,
+          "baseline_rate": 0.015228767735581126
+        },
+        "2021": {
+          "gainer_rate": 0.029220073864870737,
+          "baseline_rate": 0.014355329757853958
+        }
+      },
+      "plain": "announcement_results: share of 5\u201320% gainers 0.032, share of other liquid names 0.015, ratio 2.174."
+    },
+    {
+      "id": "announcement_board",
+      "gainer_rate": 0.047889725735398604,
+      "baseline_rate": 0.03464961957293221,
+      "lift": 1.3821140412407118,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.030646135265700484,
+          "baseline_rate": 0.02084574597643003
+        },
+        "2017": {
+          "gainer_rate": 0.04406881980078479,
+          "baseline_rate": 0.031257305285554086
+        },
+        "2018": {
+          "gainer_rate": 0.049146043917741376,
+          "baseline_rate": 0.036792482778324496
+        },
+        "2019": {
+          "gainer_rate": 0.06512968299711816,
+          "baseline_rate": 0.04041210702764248
+        },
+        "2020": {
+          "gainer_rate": 0.04828289697381843,
+          "baseline_rate": 0.03776734398424119
+        },
+        "2021": {
+          "gainer_rate": 0.05213990875515968,
+          "baseline_rate": 0.04040480207616588
+        }
+      },
+      "plain": "announcement_board: share of 5\u201320% gainers 0.048, share of other liquid names 0.035, ratio 1.382."
+    },
+    {
+      "id": "rs_prior",
+      "gainer_rate": 0.5253422386433613,
+      "baseline_rate": 0.44491668817917895,
+      "lift": 1.1807654165397208,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.49833937198067635,
+          "baseline_rate": 0.45612200925561613
+        },
+        "2017": {
+          "gainer_rate": 0.5383338364020526,
+          "baseline_rate": 0.4455097691783862
+        },
+        "2018": {
+          "gainer_rate": 0.5238759149529453,
+          "baseline_rate": 0.4296583177253632
+        },
+        "2019": {
+          "gainer_rate": 0.5210374639769453,
+          "baseline_rate": 0.43793092542222783
+        },
+        "2020": {
+          "gainer_rate": 0.5391590162076392,
+          "baseline_rate": 0.4461119175985222
+        },
+        "2021": {
+          "gainer_rate": 0.5255268303280469,
+          "baseline_rate": 0.45316530465409277
+        }
+      },
+      "plain": "rs_prior: share of 5\u201320% gainers 0.525, share of other liquid names 0.445, ratio 1.181."
+    },
+    {
+      "id": "rs_20",
+      "gainer_rate": 0.491544692340486,
+      "baseline_rate": 0.4483073795603781,
+      "lift": 1.096445686043597,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.4723731884057971,
+          "baseline_rate": 0.4782418076555562
+        },
+        "2017": {
+          "gainer_rate": 0.5611228493812255,
+          "baseline_rate": 0.47983317692258176
+        },
+        "2018": {
+          "gainer_rate": 0.33844545137678633,
+          "baseline_rate": 0.36060583614629516
+        },
+        "2019": {
+          "gainer_rate": 0.35869356388088375,
+          "baseline_rate": 0.38435384907331266
+        },
+        "2020": {
+          "gainer_rate": 0.5394990366088632,
+          "baseline_rate": 0.4881235389282903
+        },
+        "2021": {
+          "gainer_rate": 0.5798392352813383,
+          "baseline_rate": 0.49129223103000824
+        }
+      },
+      "plain": "rs_20: share of 5\u201320% gainers 0.492, share of other liquid names 0.448, ratio 1.096."
+    },
+    {
+      "id": "prior_gap",
+      "gainer_rate": 0.2920278527781725,
+      "baseline_rate": 0.2268762454546707,
+      "lift": 1.2871680426169558,
+      "gainer_rows": 42222,
+      "baseline_rows": 1669571,
+      "by_year": {
+        "2016": {
+          "gainer_rate": 0.2901570048309179,
+          "baseline_rate": 0.2275794877559815
+        },
+        "2017": {
+          "gainer_rate": 0.25460307878056143,
+          "baseline_rate": 0.1999979672248893
+        },
+        "2018": {
+          "gainer_rate": 0.23231090972464274,
+          "baseline_rate": 0.19330955983760656
+        },
+        "2019": {
+          "gainer_rate": 0.26551392891450526,
+          "baseline_rate": 0.1802058953760516
+        },
+        "2020": {
+          "gainer_rate": 0.3374135781480222,
+          "baseline_rate": 0.2866489195485956
+        },
+        "2021": {
+          "gainer_rate": 0.3290245492070389,
+          "baseline_rate": 0.2707247415003817
+        }
+      },
+      "plain": "prior_gap: share of 5\u201320% gainers 0.292, share of other liquid names 0.227, ratio 1.287."
+    }
+  ],
+  "tried": 18,
+  "passed": 0,
+  "enabled": [],
+  "trials": 737,
+  "prior_trials": 719,
+  "new_trials": 18,
+  "features": [
+    "delivery_spike",
+    "volume_build",
+    "bulk_5d",
+    "announcement_any",
+    "announcement_results",
+    "announcement_board",
+    "rs_prior",
+    "rs_20",
+    "prior_gap"
+  ],
+  "min_trades": 30,
+  "gate_capital": 1000000.0,
+  "gate_relaxed": false,
+  "orders_sent": false,
+  "blocked": [
+    {
+      "id": "sector_momentum",
+      "plain": "Not scored. No point-in-time sector membership file is on this machine."
+    },
+    {
+      "id": "corporate_action_calendar",
+      "plain": "Not scored. No dated corporate-action calendar is loaded. A price jump was not treated as a bonus or a split."
+    },
+    {
+      "id": "same_open_gap",
+      "plain": "Not scored. The opening gap is known only at the opening print. Buying that same print is not a next-open entry."
+    },
+    {
+      "id": "bse_panel",
+      "plain": "Not scored. A 2016 BSE bhavcopy request returned an HTML page. This study uses NSE EQ only."
+    },
+    {
+      "id": "index_reconstitution",
+      "plain": "Not scored. No point-in-time Nifty or Sensex addition file is on this machine. The undated constituent lists were not used."
+    }
+  ],
+  "variants": [
+    {
+      "id": "delivery_spike_close",
+      "feature": "delivery_spike",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1477,
+      "hit_rate": 0.41909275558564657,
+      "profit_factor": 0.8456352605808354,
+      "avg_trade_pnl": -788.9347378903265,
+      "capture_rate": 0.025727826675693975,
+      "capture_hits": 38,
+      "unaffordable": 0,
+      "net_return": -0.9497972933673076,
+      "max_drawdown": -0.9617060309518747,
+      "deflated_sharpe_probability": 4.812015730326635e-09,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.23529411764705882,
+      "books": {
+        "500": {
+          "trades": 661,
+          "hit_rate": 0.4568835098335855,
+          "profit_factor": 0.9007316485649199,
+          "avg_trade_pnl": -0.42924894723905777,
+          "capture_rate": 0.025718608169440244,
+          "unaffordable": 816,
+          "net_return": -0.1938169370210293
+        },
+        "25000": {
+          "trades": 1399,
+          "hit_rate": 0.4174410293066476,
+          "profit_factor": 0.8403499363689709,
+          "avg_trade_pnl": -20.268457420109897,
+          "capture_rate": 0.024303073624017155,
+          "unaffordable": 78,
+          "net_return": -0.9220315680950022
+        }
+      },
+      "plain": "delivery_spike_close: FAIL. Trades 1477. Hit rate 0.419. Profit factor 0.846. Average trade at \u20b910,00,000 \u20b9-788.935. At \u20b9500, 661 trades, hit rate 0.457, profit factor 0.901, average \u20b9-0.429 (816 signals did not fit). At \u20b925,000, 1399 trades, hit rate 0.417, profit factor 0.840, average \u20b9-20.268 (78 signals did not fit). Share of entries that closed 5\u201320% up 0.026. Account net -0.950."
+    },
+    {
+      "id": "delivery_spike_next_open",
+      "feature": "delivery_spike",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1444,
+      "hit_rate": 0.4245152354570637,
+      "profit_factor": 0.8023948978100146,
+      "avg_trade_pnl": -690.3075689180899,
+      "capture_rate": 0.024930747922437674,
+      "capture_hits": 36,
+      "unaffordable": 32,
+      "net_return": -0.996473493023677,
+      "max_drawdown": -0.9969942433231258,
+      "deflated_sharpe_probability": 2.404743071338089e-13,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.23529411764705882,
+      "books": {
+        "500": {
+          "trades": 32,
+          "hit_rate": 0.03125,
+          "profit_factor": 0.0015846375505234691,
+          "avg_trade_pnl": -15.965660696098634,
+          "capture_rate": 0.09375,
+          "unaffordable": 1444,
+          "net_return": -0.9960971563217472
+        },
+        "25000": {
+          "trades": 673,
+          "hit_rate": 0.37592867756315007,
+          "profit_factor": 0.7212748023710164,
+          "avg_trade_pnl": -37.30171001304635,
+          "capture_rate": 0.019316493313521546,
+          "unaffordable": 803,
+          "net_return": -0.9995360592419643
+        }
+      },
+      "plain": "delivery_spike_next_open: FAIL. Trades 1444. Hit rate 0.425. Profit factor 0.802. Average trade at \u20b910,00,000 \u20b9-690.308. At \u20b9500, 32 trades, hit rate 0.031, profit factor 0.002, average \u20b9-15.966 (1444 signals did not fit). At \u20b925,000, 673 trades, hit rate 0.376, profit factor 0.721, average \u20b9-37.302 (803 signals did not fit). Share of entries that closed 5\u201320% up 0.025. Account net -0.996."
+    },
+    {
+      "id": "volume_build_close",
+      "feature": "volume_build",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1471,
+      "hit_rate": 0.39632902787219576,
+      "profit_factor": 0.5947387147463089,
+      "avg_trade_pnl": -716.4414261949455,
+      "capture_rate": 0.028552005438477225,
+      "capture_hits": 42,
+      "unaffordable": 6,
+      "net_return": -0.9945718431561663,
+      "max_drawdown": -0.9945718431561663,
+      "deflated_sharpe_probability": 1.1102230246251565e-16,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "books": {
+        "500": {
+          "trades": 374,
+          "hit_rate": 0.43315508021390375,
+          "profit_factor": 0.7476375788651913,
+          "avg_trade_pnl": -0.906609185609101,
+          "capture_rate": 0.03208556149732621,
+          "unaffordable": 1103,
+          "net_return": -0.4394873712183027
+        },
+        "25000": {
+          "trades": 1233,
+          "hit_rate": 0.40145985401459855,
+          "profit_factor": 0.6046926004065727,
+          "avg_trade_pnl": -21.12208029198378,
+          "capture_rate": 0.025141930251419302,
+          "unaffordable": 244,
+          "net_return": -0.9761109407766879
+        }
+      },
+      "plain": "volume_build_close: FAIL. Trades 1471. Hit rate 0.396. Profit factor 0.595. Average trade at \u20b910,00,000 \u20b9-716.441. At \u20b9500, 374 trades, hit rate 0.433, profit factor 0.748, average \u20b9-0.907 (1103 signals did not fit). At \u20b925,000, 1233 trades, hit rate 0.401, profit factor 0.605, average \u20b9-21.122 (244 signals did not fit). Share of entries that closed 5\u201320% up 0.029. Account net -0.995."
+    },
+    {
+      "id": "volume_build_next_open",
+      "feature": "volume_build",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1352,
+      "hit_rate": 0.3801775147928994,
+      "profit_factor": 0.5782094124039118,
+      "avg_trade_pnl": -739.5423283394472,
+      "capture_rate": 0.028106508875739646,
+      "capture_hits": 38,
+      "unaffordable": 124,
+      "net_return": -0.9996573337288397,
+      "max_drawdown": -0.9996573770709418,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "books": {
+        "500": {
+          "trades": 27,
+          "hit_rate": 0.037037037037037035,
+          "profit_factor": 0.008167488206509551,
+          "avg_trade_pnl": -18.36100530286596,
+          "capture_rate": 0.037037037037037035,
+          "unaffordable": 1449,
+          "net_return": -0.9562355150519776
+        },
+        "25000": {
+          "trades": 467,
+          "hit_rate": 0.30620985010706636,
+          "profit_factor": 0.46528216648206744,
+          "avg_trade_pnl": -53.623451083697056,
+          "capture_rate": 0.023554603854389723,
+          "unaffordable": 1009,
+          "net_return": -0.9987583444006262
+        }
+      },
+      "plain": "volume_build_next_open: FAIL. Trades 1352. Hit rate 0.380. Profit factor 0.578. Average trade at \u20b910,00,000 \u20b9-739.542. At \u20b9500, 27 trades, hit rate 0.037, profit factor 0.008, average \u20b9-18.361 (1449 signals did not fit). At \u20b925,000, 467 trades, hit rate 0.306, profit factor 0.465, average \u20b9-53.623 (1009 signals did not fit). Share of entries that closed 5\u201320% up 0.028. Account net -1.000."
+    },
+    {
+      "id": "bulk_5d_close",
+      "feature": "bulk_5d",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1375,
+      "hit_rate": 0.38836363636363636,
+      "profit_factor": 0.5448201266562932,
+      "avg_trade_pnl": -754.100350290634,
+      "capture_rate": 0.04,
+      "capture_hits": 55,
+      "unaffordable": 102,
+      "net_return": -0.9993867884473021,
+      "max_drawdown": -0.9994125341805495,
+      "deflated_sharpe_probability": 4.0245584642661925e-14,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.29411764705882354,
+      "books": {
+        "500": {
+          "trades": 389,
+          "hit_rate": 0.37275064267352187,
+          "profit_factor": 0.6363981613987634,
+          "avg_trade_pnl": -1.305444447943681,
+          "capture_rate": 0.038560411311053984,
+          "unaffordable": 1088,
+          "net_return": -0.8997141193427771
+        },
+        "25000": {
+          "trades": 920,
+          "hit_rate": 0.3869565217391304,
+          "profit_factor": 0.5545234779624102,
+          "avg_trade_pnl": -28.139835258113223,
+          "capture_rate": 0.035869565217391305,
+          "unaffordable": 557,
+          "net_return": -0.9944659771398422
+        }
+      },
+      "plain": "bulk_5d_close: FAIL. Trades 1375. Hit rate 0.388. Profit factor 0.545. Average trade at \u20b910,00,000 \u20b9-754.100. At \u20b9500, 389 trades, hit rate 0.373, profit factor 0.636, average \u20b9-1.305 (1088 signals did not fit). At \u20b925,000, 920 trades, hit rate 0.387, profit factor 0.555, average \u20b9-28.140 (557 signals did not fit). Share of entries that closed 5\u201320% up 0.040. Account net -0.999."
+    },
+    {
+      "id": "bulk_5d_next_open",
+      "feature": "bulk_5d",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 965,
+      "hit_rate": 0.38860103626943004,
+      "profit_factor": 0.6230193455526056,
+      "avg_trade_pnl": -1036.342054469359,
+      "capture_rate": 0.029015544041450778,
+      "capture_hits": 28,
+      "unaffordable": 511,
+      "net_return": -1.0000041780494648,
+      "max_drawdown": -1.0000039628373647,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5882352941176471,
+      "books": {
+        "500": {
+          "trades": 30,
+          "hit_rate": 0.1,
+          "profit_factor": 0.0586940246705714,
+          "avg_trade_pnl": -17.16951778377775,
+          "capture_rate": 0.1,
+          "unaffordable": 1446,
+          "net_return": -1.01672409159541
+        },
+        "25000": {
+          "trades": 419,
+          "hit_rate": 0.3126491646778043,
+          "profit_factor": 0.49500652609439527,
+          "avg_trade_pnl": -59.76192250061063,
+          "capture_rate": 0.031026252983293555,
+          "unaffordable": 1057,
+          "net_return": -1.0001310744363265
+        }
+      },
+      "plain": "bulk_5d_next_open: FAIL. Trades 965. Hit rate 0.389. Profit factor 0.623. Average trade at \u20b910,00,000 \u20b9-1036.342. At \u20b9500, 30 trades, hit rate 0.100, profit factor 0.059, average \u20b9-17.170 (1446 signals did not fit). At \u20b925,000, 419 trades, hit rate 0.313, profit factor 0.495, average \u20b9-59.762 (1057 signals did not fit). Share of entries that closed 5\u201320% up 0.029. Account net -1.000."
+    },
+    {
+      "id": "announcement_any_close",
+      "feature": "announcement_any",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1457,
+      "hit_rate": 0.3925875085792725,
+      "profit_factor": 0.6802258464317543,
+      "avg_trade_pnl": -749.2155205164075,
+      "capture_rate": 0.024708304735758406,
+      "capture_hits": 36,
+      "unaffordable": 20,
+      "net_return": -0.9978177988007242,
+      "max_drawdown": -0.9979215883581334,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "books": {
+        "500": {
+          "trades": 305,
+          "hit_rate": 0.39672131147540984,
+          "profit_factor": 0.5835998941043913,
+          "avg_trade_pnl": -1.4660358614711975,
+          "capture_rate": 0.036065573770491806,
+          "unaffordable": 1172,
+          "net_return": -0.6974271534299271
+        },
+        "25000": {
+          "trades": 1085,
+          "hit_rate": 0.4046082949308756,
+          "profit_factor": 0.6858858075211972,
+          "avg_trade_pnl": -24.843850087950088,
+          "capture_rate": 0.02304147465437788,
+          "unaffordable": 392,
+          "net_return": -0.9769760630533824
+        }
+      },
+      "plain": "announcement_any_close: FAIL. Trades 1457. Hit rate 0.393. Profit factor 0.680. Average trade at \u20b910,00,000 \u20b9-749.216. At \u20b9500, 305 trades, hit rate 0.397, profit factor 0.584, average \u20b9-1.466 (1172 signals did not fit). At \u20b925,000, 1085 trades, hit rate 0.405, profit factor 0.686, average \u20b9-24.844 (392 signals did not fit). Share of entries that closed 5\u201320% up 0.025. Account net -0.998."
+    },
+    {
+      "id": "announcement_any_next_open",
+      "feature": "announcement_any",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1260,
+      "hit_rate": 0.39126984126984127,
+      "profit_factor": 0.6857811694038786,
+      "avg_trade_pnl": -793.5219750464696,
+      "capture_rate": 0.024603174603174603,
+      "capture_hits": 31,
+      "unaffordable": 216,
+      "net_return": -0.9996376514561243,
+      "max_drawdown": -0.9996670577987496,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.058823529411764705,
+      "books": {
+        "500": {
+          "trades": 31,
+          "hit_rate": 0.0,
+          "profit_factor": 0.0,
+          "avg_trade_pnl": -16.062331301430476,
+          "capture_rate": 0.03225806451612903,
+          "unaffordable": 1445,
+          "net_return": -0.9414589795984264
+        },
+        "25000": {
+          "trades": 590,
+          "hit_rate": 0.3254237288135593,
+          "profit_factor": 0.5900749478386806,
+          "avg_trade_pnl": -42.48704359877618,
+          "capture_rate": 0.023728813559322035,
+          "unaffordable": 886,
+          "net_return": -0.9988345294734567
+        }
+      },
+      "plain": "announcement_any_next_open: FAIL. Trades 1260. Hit rate 0.391. Profit factor 0.686. Average trade at \u20b910,00,000 \u20b9-793.522. At \u20b9500, 31 trades, hit rate 0.000, profit factor 0.000, average \u20b9-16.062 (1445 signals did not fit). At \u20b925,000, 590 trades, hit rate 0.325, profit factor 0.590, average \u20b9-42.487 (886 signals did not fit). Share of entries that closed 5\u201320% up 0.025. Account net -1.000."
+    },
+    {
+      "id": "announcement_results_close",
+      "feature": "announcement_results",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1038,
+      "hit_rate": 0.35741811175337185,
+      "profit_factor": 0.4088198181690035,
+      "avg_trade_pnl": -1000.0985300432283,
+      "capture_rate": 0.052986512524084775,
+      "capture_hits": 55,
+      "unaffordable": 162,
+      "net_return": -0.9997123544131784,
+      "max_drawdown": -0.9997172097725874,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "books": {
+        "500": {
+          "trades": 281,
+          "hit_rate": 0.29537366548042704,
+          "profit_factor": 0.4439520526444511,
+          "avg_trade_pnl": -1.8388853733645723,
+          "capture_rate": 0.03914590747330961,
+          "unaffordable": 919,
+          "net_return": -0.917104804694485
+        },
+        "25000": {
+          "trades": 677,
+          "hit_rate": 0.3397341211225997,
+          "profit_factor": 0.39454278813653615,
+          "avg_trade_pnl": -38.315200674672056,
+          "capture_rate": 0.04579025110782865,
+          "unaffordable": 523,
+          "net_return": -0.997232327053728
+        }
+      },
+      "plain": "announcement_results_close: FAIL. Trades 1038. Hit rate 0.357. Profit factor 0.409. Average trade at \u20b910,00,000 \u20b9-1000.099. At \u20b9500, 281 trades, hit rate 0.295, profit factor 0.444, average \u20b9-1.839 (919 signals did not fit). At \u20b925,000, 677 trades, hit rate 0.340, profit factor 0.395, average \u20b9-38.315 (523 signals did not fit). Share of entries that closed 5\u201320% up 0.053. Account net -1.000."
+    },
+    {
+      "id": "announcement_results_next_open",
+      "feature": "announcement_results",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 636,
+      "hit_rate": 0.3411949685534591,
+      "profit_factor": 0.4697647767346031,
+      "avg_trade_pnl": -1590.6288292662105,
+      "capture_rate": 0.05188679245283019,
+      "capture_hits": 33,
+      "unaffordable": 562,
+      "net_return": -0.9999979610897357,
+      "max_drawdown": -0.9999981946404015,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "books": {
+        "500": {
+          "trades": 29,
+          "hit_rate": 0.06896551724137931,
+          "profit_factor": 0.01080172397199409,
+          "avg_trade_pnl": -17.733251852817762,
+          "capture_rate": 0.10344827586206896,
+          "unaffordable": 1169,
+          "net_return": -1.0131567229381717
+        },
+        "25000": {
+          "trades": 322,
+          "hit_rate": 0.2732919254658385,
+          "profit_factor": 0.36004693166517643,
+          "avg_trade_pnl": -78.61443362395713,
+          "capture_rate": 0.062111801242236024,
+          "unaffordable": 876,
+          "net_return": -1.0002854345627261
+        }
+      },
+      "plain": "announcement_results_next_open: FAIL. Trades 636. Hit rate 0.341. Profit factor 0.470. Average trade at \u20b910,00,000 \u20b9-1590.629. At \u20b9500, 29 trades, hit rate 0.069, profit factor 0.011, average \u20b9-17.733 (1169 signals did not fit). At \u20b925,000, 322 trades, hit rate 0.273, profit factor 0.360, average \u20b9-78.614 (876 signals did not fit). Share of entries that closed 5\u201320% up 0.052. Account net -1.000."
+    },
+    {
+      "id": "announcement_board_close",
+      "feature": "announcement_board",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1419,
+      "hit_rate": 0.38618745595489784,
+      "profit_factor": 0.5927957345220006,
+      "avg_trade_pnl": -750.5494305810241,
+      "capture_rate": 0.031007751937984496,
+      "capture_hits": 44,
+      "unaffordable": 57,
+      "net_return": -0.9986283476848784,
+      "max_drawdown": -0.9986395509053465,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.058823529411764705,
+      "books": {
+        "500": {
+          "trades": 263,
+          "hit_rate": 0.3612167300380228,
+          "profit_factor": 0.5214707609782747,
+          "avg_trade_pnl": -1.7119308880729938,
+          "capture_rate": 0.049429657794676805,
+          "unaffordable": 1213,
+          "net_return": -0.7189767881696839
+        },
+        "25000": {
+          "trades": 970,
+          "hit_rate": 0.37422680412371134,
+          "profit_factor": 0.5767918471398814,
+          "avg_trade_pnl": -27.2830410304691,
+          "capture_rate": 0.02577319587628866,
+          "unaffordable": 506,
+          "net_return": -0.9899041311979684
+        }
+      },
+      "plain": "announcement_board_close: FAIL. Trades 1419. Hit rate 0.386. Profit factor 0.593. Average trade at \u20b910,00,000 \u20b9-750.549. At \u20b9500, 263 trades, hit rate 0.361, profit factor 0.521, average \u20b9-1.712 (1213 signals did not fit). At \u20b925,000, 970 trades, hit rate 0.374, profit factor 0.577, average \u20b9-27.283 (506 signals did not fit). Share of entries that closed 5\u201320% up 0.031. Account net -0.999."
+    },
+    {
+      "id": "announcement_board_next_open",
+      "feature": "announcement_board",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1167,
+      "hit_rate": 0.37532133676092544,
+      "profit_factor": 0.5957962191931541,
+      "avg_trade_pnl": -857.4385516671153,
+      "capture_rate": 0.032562125107112254,
+      "capture_hits": 38,
+      "unaffordable": 308,
+      "net_return": -0.9998413022326353,
+      "max_drawdown": -0.9998413022326353,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.11764705882352941,
+      "books": {
+        "500": {
+          "trades": 30,
+          "hit_rate": 0.03333333333333333,
+          "profit_factor": 0.00387609290952097,
+          "avg_trade_pnl": -17.015780349990482,
+          "capture_rate": 0.06666666666666667,
+          "unaffordable": 1445,
+          "net_return": -0.9593454431790176
+        },
+        "25000": {
+          "trades": 486,
+          "hit_rate": 0.2962962962962963,
+          "profit_factor": 0.45334952339687745,
+          "avg_trade_pnl": -51.63166276132014,
+          "capture_rate": 0.026748971193415638,
+          "unaffordable": 989,
+          "net_return": -0.9991805748333138
+        }
+      },
+      "plain": "announcement_board_next_open: FAIL. Trades 1167. Hit rate 0.375. Profit factor 0.596. Average trade at \u20b910,00,000 \u20b9-857.439. At \u20b9500, 30 trades, hit rate 0.033, profit factor 0.004, average \u20b9-17.016 (1445 signals did not fit). At \u20b925,000, 486 trades, hit rate 0.296, profit factor 0.453, average \u20b9-51.632 (989 signals did not fit). Share of entries that closed 5\u201320% up 0.033. Account net -1.000."
+    },
+    {
+      "id": "rs_prior_close",
+      "feature": "rs_prior",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1459,
+      "hit_rate": 0.3701165181631254,
+      "profit_factor": 0.5760218292722342,
+      "avg_trade_pnl": -724.7675782536187,
+      "capture_rate": 0.025359835503769704,
+      "capture_hits": 37,
+      "unaffordable": 18,
+      "net_return": -0.9972512259302192,
+      "max_drawdown": -0.9972521208345638,
+      "deflated_sharpe_probability": 8.326672684688674e-16,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.058823529411764705,
+      "books": {
+        "500": {
+          "trades": 220,
+          "hit_rate": 0.35,
+          "profit_factor": 0.5156635816216667,
+          "avg_trade_pnl": -1.6954464593355805,
+          "capture_rate": 0.013636363636363636,
+          "unaffordable": 1257,
+          "net_return": -0.5701712035253099
+        },
+        "25000": {
+          "trades": 1053,
+          "hit_rate": 0.3741690408357075,
+          "profit_factor": 0.5818987630718733,
+          "avg_trade_pnl": -24.55789687190964,
+          "capture_rate": 0.02564102564102564,
+          "unaffordable": 424,
+          "net_return": -0.9704660431127069
+        }
+      },
+      "plain": "rs_prior_close: FAIL. Trades 1459. Hit rate 0.370. Profit factor 0.576. Average trade at \u20b910,00,000 \u20b9-724.768. At \u20b9500, 220 trades, hit rate 0.350, profit factor 0.516, average \u20b9-1.695 (1257 signals did not fit). At \u20b925,000, 1053 trades, hit rate 0.374, profit factor 0.582, average \u20b9-24.558 (424 signals did not fit). Share of entries that closed 5\u201320% up 0.025. Account net -0.997."
+    },
+    {
+      "id": "rs_prior_next_open",
+      "feature": "rs_prior",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1008,
+      "hit_rate": 0.32837301587301587,
+      "profit_factor": 0.577181702668488,
+      "avg_trade_pnl": -992.0877055194256,
+      "capture_rate": 0.017857142857142856,
+      "capture_hits": 18,
+      "unaffordable": 468,
+      "net_return": -0.999872093706404,
+      "max_drawdown": -0.9998727799322369,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.23529411764705882,
+      "books": {
+        "500": {
+          "trades": 30,
+          "hit_rate": 0.06666666666666667,
+          "profit_factor": 0.048243106925410784,
+          "avg_trade_pnl": -17.323578883851134,
+          "capture_rate": 0.03333333333333333,
+          "unaffordable": 1446,
+          "net_return": -0.9768842042874508
+        },
+        "25000": {
+          "trades": 492,
+          "hit_rate": 0.29065040650406504,
+          "profit_factor": 0.4897543396007709,
+          "avg_trade_pnl": -50.951976216843114,
+          "capture_rate": 0.02032520325203252,
+          "unaffordable": 984,
+          "net_return": -0.9995073341485378
+        }
+      },
+      "plain": "rs_prior_next_open: FAIL. Trades 1008. Hit rate 0.328. Profit factor 0.577. Average trade at \u20b910,00,000 \u20b9-992.088. At \u20b9500, 30 trades, hit rate 0.067, profit factor 0.048, average \u20b9-17.324 (1446 signals did not fit). At \u20b925,000, 492 trades, hit rate 0.291, profit factor 0.490, average \u20b9-50.952 (984 signals did not fit). Share of entries that closed 5\u201320% up 0.018. Account net -1.000."
+    },
+    {
+      "id": "rs_20_close",
+      "feature": "rs_20",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1475,
+      "hit_rate": 0.368135593220339,
+      "profit_factor": 0.5808847706960227,
+      "avg_trade_pnl": -716.8641407567245,
+      "capture_rate": 0.02576271186440678,
+      "capture_hits": 38,
+      "unaffordable": 2,
+      "net_return": -0.9960750879604157,
+      "max_drawdown": -0.9960872778282047,
+      "deflated_sharpe_probability": 1.021405182655144e-14,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.17647058823529413,
+      "books": {
+        "500": {
+          "trades": 355,
+          "hit_rate": 0.38873239436619716,
+          "profit_factor": 0.7798899294769747,
+          "avg_trade_pnl": -0.790796701964791,
+          "capture_rate": 0.028169014084507043,
+          "unaffordable": 1122,
+          "net_return": -0.32390645293019393
+        },
+        "25000": {
+          "trades": 1195,
+          "hit_rate": 0.37405857740585774,
+          "profit_factor": 0.6023109538991339,
+          "avg_trade_pnl": -21.620616056353796,
+          "capture_rate": 0.023430962343096235,
+          "unaffordable": 282,
+          "net_return": -0.9657090212510789
+        }
+      },
+      "plain": "rs_20_close: FAIL. Trades 1475. Hit rate 0.368. Profit factor 0.581. Average trade at \u20b910,00,000 \u20b9-716.864. At \u20b9500, 355 trades, hit rate 0.389, profit factor 0.780, average \u20b9-0.791 (1122 signals did not fit). At \u20b925,000, 1195 trades, hit rate 0.374, profit factor 0.602, average \u20b9-21.621 (282 signals did not fit). Share of entries that closed 5\u201320% up 0.026. Account net -0.996."
+    },
+    {
+      "id": "rs_20_next_open",
+      "feature": "rs_20",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 926,
+      "hit_rate": 0.3369330453563715,
+      "profit_factor": 0.5439745154028746,
+      "avg_trade_pnl": -1079.9724116744953,
+      "capture_rate": 0.012958963282937365,
+      "capture_hits": 12,
+      "unaffordable": 550,
+      "net_return": -0.9998930307471565,
+      "max_drawdown": -0.9998931957379056,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.35294117647058826,
+      "books": {
+        "500": {
+          "trades": 32,
+          "hit_rate": 0.0625,
+          "profit_factor": 0.06032706824320032,
+          "avg_trade_pnl": -15.624475269385604,
+          "capture_rate": 0.03125,
+          "unaffordable": 1444,
+          "net_return": -0.9218496653505307
+        },
+        "25000": {
+          "trades": 465,
+          "hit_rate": 0.2860215053763441,
+          "profit_factor": 0.4587336705829798,
+          "avg_trade_pnl": -53.85171609218075,
+          "capture_rate": 0.01935483870967742,
+          "unaffordable": 1011,
+          "net_return": -0.9981771413747001
+        }
+      },
+      "plain": "rs_20_next_open: FAIL. Trades 926. Hit rate 0.337. Profit factor 0.544. Average trade at \u20b910,00,000 \u20b9-1079.972. At \u20b9500, 32 trades, hit rate 0.062, profit factor 0.060, average \u20b9-15.624 (1444 signals did not fit). At \u20b925,000, 465 trades, hit rate 0.286, profit factor 0.459, average \u20b9-53.852 (1011 signals did not fit). Share of entries that closed 5\u201320% up 0.013. Account net -1.000."
+    },
+    {
+      "id": "prior_gap_close",
+      "feature": "prior_gap",
+      "exit": "close",
+      "cost": "india_equity_intraday_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1270,
+      "hit_rate": 0.36141732283464567,
+      "profit_factor": 0.4593148947449198,
+      "avg_trade_pnl": -817.026966894173,
+      "capture_rate": 0.024409448818897637,
+      "capture_hits": 31,
+      "unaffordable": 207,
+      "net_return": -0.9993803701474079,
+      "max_drawdown": -0.9994806934055741,
+      "deflated_sharpe_probability": 1.1102230246251565e-16,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.17647058823529413,
+      "books": {
+        "500": {
+          "trades": 239,
+          "hit_rate": 0.3054393305439331,
+          "profit_factor": 0.43306731472023785,
+          "avg_trade_pnl": -2.076838433890929,
+          "capture_rate": 0.02092050209205021,
+          "unaffordable": 1238,
+          "net_return": -0.8803603260310395
+        },
+        "25000": {
+          "trades": 843,
+          "hit_rate": 0.35112692763938314,
+          "profit_factor": 0.46493717139761626,
+          "avg_trade_pnl": -30.714707400031738,
+          "capture_rate": 0.027283511269276393,
+          "unaffordable": 634,
+          "net_return": -0.9942433626426846
+        }
+      },
+      "plain": "prior_gap_close: FAIL. Trades 1270. Hit rate 0.361. Profit factor 0.459. Average trade at \u20b910,00,000 \u20b9-817.027. At \u20b9500, 239 trades, hit rate 0.305, profit factor 0.433, average \u20b9-2.077 (1238 signals did not fit). At \u20b925,000, 843 trades, hit rate 0.351, profit factor 0.465, average \u20b9-30.715 (634 signals did not fit). Share of entries that closed 5\u201320% up 0.024. Account net -0.999."
+    },
+    {
+      "id": "prior_gap_next_open",
+      "feature": "prior_gap",
+      "exit": "next_open",
+      "cost": "india_equity_delivery_2026_04",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 844,
+      "hit_rate": 0.32582938388625593,
+      "profit_factor": 0.5069678908792602,
+      "avg_trade_pnl": -1184.933068277717,
+      "capture_rate": 0.018957345971563982,
+      "capture_hits": 16,
+      "unaffordable": 632,
+      "net_return": -0.9999990859827228,
+      "max_drawdown": -0.9999991369921439,
+      "deflated_sharpe_probability": 0.0,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "books": {
+        "500": {
+          "trades": 27,
+          "hit_rate": 0.0,
+          "profit_factor": 0.0,
+          "avg_trade_pnl": -19.007675523991434,
+          "capture_rate": 0.0,
+          "unaffordable": 1449,
+          "net_return": -1.0122484409725654
+        },
+        "25000": {
+          "trades": 412,
+          "hit_rate": 0.24271844660194175,
+          "profit_factor": 0.40844639854773185,
+          "avg_trade_pnl": -60.80241414372108,
+          "capture_rate": 0.01699029126213592,
+          "unaffordable": 1064,
+          "net_return": -1.000179671617432
+        }
+      },
+      "plain": "prior_gap_next_open: FAIL. Trades 844. Hit rate 0.326. Profit factor 0.507. Average trade at \u20b910,00,000 \u20b9-1184.933. At \u20b9500, 27 trades, hit rate 0.000, profit factor 0.000, average \u20b9-19.008 (1449 signals did not fit). At \u20b925,000, 412 trades, hit rate 0.243, profit factor 0.408, average \u20b9-60.802 (1064 signals did not fit). Share of entries that closed 5\u201320% up 0.019. Account net -1.000."
+    }
+  ],
+  "test_window_used": false,
+  "note": "Each rule is known at the previous close, except an announcement timestamped before 09:15, which may use that morning's open. The fill is the open. One rule sells that session's close and pays the intraday schedule. The other sells the next open and pays delivery costs, including DP. One name is bought, the highest turnover on the signal session. Size stays inside cash. The \u20b9500 and \u20b925,000 books repeat those signals and are not extra trials. The gate is judged at \u20b910,00,000. Deflated Sharpe counts these rules on top of the 719 trials already scored. The share of gainer days that opened at least 1% up is a description. Dated public events already in the catalogue are compared with gainer days and are not scored again."
+}

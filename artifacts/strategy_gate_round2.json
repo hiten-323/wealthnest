@@ -1,0 +1,5151 @@
+{
+  "generated_at": "2026-10-20T09:07:00.038638+05:30",
+  "original_trials": 7,
+  "new_idea_trials": 9,
+  "new_idea_ids": [
+    "sector_rotation_rs",
+    "nifty_trend_timing",
+    "dual_momentum",
+    "pullback_mean_reversion",
+    "high_52w_breakout",
+    "quality_momentum_monthly",
+    "results_gap_continuation",
+    "promoter_buying",
+    "etf_small_capital"
+  ],
+  "fallback_is_not_a_trial": true,
+  "gate_capital_inr": 1000000.0,
+  "validation": [
+    "2016-01-01",
+    "2021-12-31"
+  ],
+  "test_start": "2022-01-01",
+  "price_source": "prices_n200_2006_20261021.pkl",
+  "prices_were_not_adjusted_a_second_time": true,
+  "adjustment_check": {
+    "corporate_action_rows": {
+      "rows": 41328,
+      "parsed": 1417,
+      "skipped_series": 1399,
+      "skipped_purpose": 38512,
+      "skipped_ex_date": 0,
+      "actions": 1384,
+      "files": 21
+    },
+    "method": "Official EQ bhavcopy close divided by NSE split and bonus factors with an ex-date after that session, compared with the Yahoo close. A median gap near zero means the Yahoo close is already that split- and bonus-adjusted series. Those factors were not applied a second time.",
+    "days": [
+      {
+        "day": "2006-01-02",
+        "bhavcopy_rows": 760,
+        "symbols_compared": 76,
+        "median_abs_gap": 2.9871559431284235e-08,
+        "share_above_1pct": 0.27631578947368424,
+        "share_above_5pct": 0.2236842105263158
+      },
+      {
+        "day": "2008-10-10",
+        "bhavcopy_rows": 1206,
+        "symbols_compared": 107,
+        "median_abs_gap": 2.7281329597373206e-08,
+        "share_above_1pct": 0.2336448598130841,
+        "share_above_5pct": 0.14018691588785046
+      },
+      {
+        "day": "2012-07-02",
+        "bhavcopy_rows": 1456,
+        "symbols_compared": 129,
+        "median_abs_gap": 2.7084603795753447e-08,
+        "share_above_1pct": 0.17054263565891473,
+        "share_above_5pct": 0.12403100775193798
+      },
+      {
+        "day": "2016-01-04",
+        "bhavcopy_rows": 1474,
+        "symbols_compared": 132,
+        "median_abs_gap": 2.4737092347648114e-08,
+        "share_above_1pct": 0.13636363636363635,
+        "share_above_5pct": 0.11363636363636363
+      },
+      {
+        "day": "2017-09-06",
+        "bhavcopy_rows": 1511,
+        "symbols_compared": 141,
+        "median_abs_gap": 2.1845081372922075e-08,
+        "share_above_1pct": 0.12056737588652482,
+        "share_above_5pct": 0.10638297872340426
+      },
+      {
+        "day": "2018-09-03",
+        "bhavcopy_rows": 1511,
+        "symbols_compared": 151,
+        "median_abs_gap": 2.29632856391563e-08,
+        "share_above_1pct": 0.09933774834437085,
+        "share_above_5pct": 0.08609271523178808
+      },
+      {
+        "day": "2020-03-23",
+        "bhavcopy_rows": 1550,
+        "symbols_compared": 156,
+        "median_abs_gap": 2.387916856391809e-08,
+        "share_above_1pct": 0.08333333333333333,
+        "share_above_5pct": 0.0641025641025641
+      }
+    ],
+    "largest_gaps": [
+      {
+        "day": "2020-03-23",
+        "symbol": "IDFCFIRSTB",
+        "gap": 514.4958786030894,
+        "factor": 1.0
+      },
+      {
+        "day": "2020-03-23",
+        "symbol": "RECLTD",
+        "gap": 14.6500310033276,
+        "factor": 1.3333333333333333
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "VOLTAS",
+        "gap": 8.999168966755294,
+        "factor": 10.0
+      },
+      {
+        "day": "2017-09-06",
+        "symbol": "RECLTD",
+        "gap": 7.08019461043983,
+        "factor": 1.3333333333333333
+      },
+      {
+        "day": "2008-10-10",
+        "symbol": "ADANIENT",
+        "gap": 5.524219002230328,
+        "factor": 2.0
+      },
+      {
+        "day": "2012-07-02",
+        "symbol": "ADANIENT",
+        "gap": 5.524218805269715,
+        "factor": 1.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "ABB",
+        "gap": 4.507465142832109,
+        "factor": 5.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "TORNTPHARM",
+        "gap": 3.0000473700522488,
+        "factor": 4.0
+      },
+      {
+        "day": "2008-10-10",
+        "symbol": "BHARTIARTL",
+        "gap": 1.2191221054443862,
+        "factor": 1.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "SUPREMEIND",
+        "gap": 1.0000000553858057,
+        "factor": 10.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "DABUR",
+        "gap": 1.0,
+        "factor": 3.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "GLENMARK",
+        "gap": 1.0,
+        "factor": 2.0
+      },
+      {
+        "day": "2017-09-06",
+        "symbol": "ADANIENT",
+        "gap": 0.8351950271384693,
+        "factor": 1.0
+      },
+      {
+        "day": "2016-01-04",
+        "symbol": "ADANIENT",
+        "gap": 0.8351950130570296,
+        "factor": 1.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "RELIANCE",
+        "gap": 0.7505508739857982,
+        "factor": 8.0
+      },
+      {
+        "day": "2018-09-03",
+        "symbol": "MOTILALOFS",
+        "gap": 0.7500000070732593,
+        "factor": 4.0
+      },
+      {
+        "day": "2008-10-10",
+        "symbol": "MOTILALOFS",
+        "gap": 0.75,
+        "factor": 4.0
+      },
+      {
+        "day": "2016-01-04",
+        "symbol": "MOTILALOFS",
+        "gap": 0.75,
+        "factor": 4.0
+      },
+      {
+        "day": "2020-03-23",
+        "symbol": "MOTILALOFS",
+        "gap": 0.7499999937116054,
+        "factor": 4.0
+      },
+      {
+        "day": "2012-07-02",
+        "symbol": "MOTILALOFS",
+        "gap": 0.7499999926428209,
+        "factor": 4.0
+      },
+      {
+        "day": "2017-09-06",
+        "symbol": "MOTILALOFS",
+        "gap": 0.7499999898312868,
+        "factor": 4.0
+      },
+      {
+        "day": "2018-09-03",
+        "symbol": "SIEMENS",
+        "gap": 0.7035790509473159,
+        "factor": 1.0
+      },
+      {
+        "day": "2006-01-02",
+        "symbol": "SIEMENS",
+        "gap": 0.7035790417305833,
+        "factor": 10.0
+      },
+      {
+        "day": "2016-01-04",
+        "symbol": "SIEMENS",
+        "gap": 0.7035789819439142,
+        "factor": 1.0
+      },
+      {
+        "day": "2020-03-23",
+        "symbol": "SIEMENS",
+        "gap": 0.7035789778724391,
+        "factor": 1.0
+      }
+    ],
+    "renames_not_mapped": "The corporate-action symbol is the symbol on that day. A later rename does not inherit the factor. No rename map was invented."
+  },
+  "membership": {
+    "archives": [
+      {
+        "index": "nifty200",
+        "captured": "2017-11-13",
+        "symbols": 201
+      },
+      {
+        "index": "nifty200",
+        "captured": "2018-01-13",
+        "symbols": 201
+      },
+      {
+        "index": "nifty200",
+        "captured": "2018-03-15",
+        "symbols": 201
+      },
+      {
+        "index": "nifty200",
+        "captured": "2019-02-02",
+        "symbols": 201
+      },
+      {
+        "index": "nifty200",
+        "captured": "2023-08-11",
+        "symbols": 201
+      },
+      {
+        "index": "nifty200",
+        "captured": "2026-09-21",
+        "symbols": 200
+      },
+      {
+        "index": "nifty200",
+        "captured": "2026-10-09",
+        "symbols": 200
+      },
+      {
+        "index": "nifty500",
+        "captured": "2018-10-04",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2019-02-01",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2024-02-07",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2025-06-16",
+        "symbols": 503
+      },
+      {
+        "index": "nifty500",
+        "captured": "2025-08-15",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2025-08-21",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2026-01-07",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2026-05-02",
+        "symbols": 504
+      },
+      {
+        "index": "nifty500",
+        "captured": "2026-08-27",
+        "symbols": 500
+      },
+      {
+        "index": "nifty500",
+        "captured": "2026-09-21",
+        "symbols": 501
+      },
+      {
+        "index": "nifty500",
+        "captured": "2026-10-09",
+        "symbols": 501
+      }
+    ],
+    "earliest_nifty200_capture": "2017-11-13",
+    "earliest_nifty200_names": 201,
+    "overlap_with_current_nifty200": 114,
+    "used_for_the_rerun": false,
+    "reason": "The earliest archived Nifty 200 constituent file captured here is after the validation window opens, and there is no continuous file back to 2006. The seven-candidate rerun still uses the current Nifty 200 list. Survivorship remains."
+  },
+  "financials": {
+    "statements": 2026,
+    "first_published": "2018-05-25T11:16:58+05:30",
+    "last_published": "2021-11-27T13:41:36+05:30",
+    "symbols": 156,
+    "with_revenue": 2026,
+    "with_debt": 0,
+    "with_cash_flow": 261,
+    "loaded": true,
+    "merged": {
+      "statements": 7848,
+      "first_published": "2007-02-05T20:27:00+05:30",
+      "last_published": "2021-11-27T13:41:36+05:30",
+      "symbols": 174,
+      "with_revenue": 7847,
+      "with_debt": 0,
+      "with_cash_flow": 261,
+      "xbrl_statements_kept": 2026,
+      "legacy_html_statements_added": 5822,
+      "legacy_rows_on_disk": 5822,
+      "legacy_loaded": true
+    }
+  },
+  "announcements": {
+    "files": 200,
+    "rows": 86111,
+    "unparsed_timestamps": 0,
+    "by_type": {
+      "general_update": 26043,
+      "regulatory": 9243,
+      "analyst_meet": 14236,
+      "results": 6356,
+      "dividend": 3240,
+      "board_outcome": 2111,
+      "press_release": 9400,
+      "shareholder_meeting": 3017,
+      "cfo_change": 284,
+      "newspaper": 1549,
+      "credit_rating": 978,
+      "presentation": 1685,
+      "board_change": 1833,
+      "acquisition": 3015,
+      "clarification": 908,
+      "insolvency": 151,
+      "ceo_change": 476,
+      "trading_window": 289,
+      "auditor_change": 551,
+      "buyback": 435,
+      "order_win": 92,
+      "split": 46,
+      "pledge": 18,
+      "subsidiary_notice": 19,
+      "bonus": 129,
+      "auditor_resignation": 7
+    }
+  },
+  "yield": {
+    "first_dividend": "2013-01-31",
+    "last_dividend": "2025-09-30",
+    "dividend_rows": 153,
+    "dividend_sum_inr": 526.980419,
+    "credited_ex_dates": 129,
+    "ex_dates_not_on_a_cached_session": 24,
+    "coverage_sessions": 3123
+  },
+  "nifty_tri": {
+    "rows": 6792,
+    "first": "1999-06-30",
+    "last": "2026-10-19",
+    "first_tri": 1256.38,
+    "last_tri": 34787.78,
+    "source": "https://www.niftyindices.com/BackPage/getTotalReturnIndexString",
+    "field": "TotalReturnsIndex",
+    "ntr_field": "NTR_Value",
+    "note": "This is the Nifty 50 total-return index from Nifty Indices. It is not the tradeable NIFTYBEES price. Yahoo reported no NIFTYBEES dividends in the saved dividend file."
+  },
+  "original_seven": {
+    "trials": 7,
+    "enabled": [],
+    "candidates": [
+      {
+        "id": "positive_quarter_drift",
+        "family": "event",
+        "description": "Results filing only when the point-in-time quarter already shows positive net profit and positive revenue growth. This is not a surprise versus an analyst consensus; no consensus feed is wired.",
+        "needs_events": true,
+        "needs_financials": true,
+        "entry_signals": 2493,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.00048146108082730565,
+          "sharpe_haircut": 0.035816069284642975,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.7058823529411765,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.06543414350503496,
+          "cagr": 0.010887558250205043,
+          "max_drawdown": -0.05284885278049534,
+          "sharpe_rf0": 0.4872861455497517,
+          "profit_factor": 0.81313693616311,
+          "trades": 655,
+          "win_rate": 0.39541984732824426,
+          "avg_trade_pnl": -130.4273785480105,
+          "costs": 64509.4246764727,
+          "ending_equity": 1065434.143505035,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.1619285836755104,
+          "worst_trade": -5530.272664622804,
+          "worst_day": -0.008712007647922237,
+          "worst_month": -0.0177841119831188,
+          "longest_losing_streak": 11,
+          "loss_probability": 0.6045801526717557,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.04973843552312629,
+          "cagr": 0.05035253530351613,
+          "max_drawdown": -0.010204885902509897,
+          "sharpe_rf0": 2.4299949862723085,
+          "profit_factor": 1.6496361554905912,
+          "trades": 84,
+          "win_rate": 0.4880952380952381,
+          "costs": 7150.999812079258,
+          "ending_equity": 1046115.7231591514,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.09795292503505149,
+          "worst_trade": -2654.354576138431,
+          "worst_day": -0.00415777468555778,
+          "worst_month": -0.0039839018067423515,
+          "longest_losing_streak": 4,
+          "loss_probability": 0.5119047619047619,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.010306582502080941,
+            "trades": 34
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.0005490756932415852,
+            "trades": 9
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": -0.006977830043116029,
+            "trades": 26
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.008067315933578567,
+            "trades": 42
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.006125984029857978,
+            "trades": 15
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.005371631445133973,
+            "trades": 10
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.003958768158293768,
+            "trades": 13
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.004475752484809359,
+            "trades": 23
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.003465764962276907,
+            "trades": 14
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.02245290010267742,
+            "trades": 10
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.00433627175664153,
+            "trades": 17
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.017860702513324833,
+            "trades": 6
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.0009838114141573762,
+            "trades": 33
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.007388677659825094,
+            "trades": 19
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.00020485615386456324,
+            "trades": 11
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.010757560495702867,
+            "trades": 19
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.004339124217429657,
+            "trades": 20
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 837750.9731669745,
+          "terminal_p50": 913276.6495786724,
+          "max_drawdown_p95": -0.17355873080632472,
+          "loss_probability": 0.6045801526717557
+        },
+        "skips": {
+          "max_open_positions": 1678,
+          "chase_limit": 115,
+          "already_held": 34,
+          "opened_through_stop": 9,
+          "one_share_exceeds_risk_budget": 2
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9016.11332151785,
+            "net_return": -0.09838866784821498,
+            "trades": 150,
+            "costs": 2486.9082460846707,
+            "max_drawdown": -0.10773670198697238,
+            "profit_factor": 0.0855285544644158,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 96694.3174275116,
+            "net_return": -0.033056825724884,
+            "trades": 656,
+            "costs": 15283.776996931427,
+            "max_drawdown": -0.09161286923940781,
+            "profit_factor": 0.62803016881748,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1065434.143505035,
+            "net_return": 0.06543414350503496,
+            "trades": 655,
+            "costs": 64509.4246764727,
+            "max_drawdown": -0.05284885278049534,
+            "profit_factor": 0.81313693616311,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 826,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.15538292334956383,
+            "cagr": 0.024982777487963403,
+            "max_drawdown": -0.020822410399557345,
+            "sharpe_rf0": 1.691260957494284,
+            "profit_factor": 0.9056782103724997,
+            "trades": 235,
+            "win_rate": 0.3829787234042553,
+            "avg_trade_pnl": -66.99157952506587,
+            "costs": 25413.155270416013,
+            "ending_equity": 1155382.9233495637,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.0719798038309816,
+            "worst_trade": -3899.8829844407455,
+            "worst_day": -0.0059306680424484615,
+            "worst_month": -0.01815127268484884,
+            "longest_losing_streak": 10,
+            "loss_probability": 0.6170212765957447,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 0.02450953742208284,
+          "walk_forward_positive_fraction": 0.6470588235294118
+        },
+        "entry_signals_before": 826
+      },
+      {
+        "id": "material_order",
+        "family": "event",
+        "description": "Order-win filing only when the stated order value is at least 5% of point-in-time trailing revenue. Missing revenue or a missing order value does not trade.",
+        "needs_events": true,
+        "needs_financials": true,
+        "entry_signals": 2,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_trades_below_30",
+            "validation_profit_factor_not_above_1_3",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.2811891237400857,
+          "sharpe_haircut": 0.035653057918279975,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.9411764705882353,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.17984993523080828,
+          "cagr": 0.028658979556931863,
+          "max_drawdown": -0.0032322216530521475,
+          "sharpe_rf0": 3.077730317694014,
+          "profit_factor": null,
+          "trades": 2,
+          "win_rate": 1.0,
+          "avg_trade_pnl": 2244.251512287926,
+          "costs": 243.4023396490995,
+          "ending_equity": 1179849.9352308083,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0475127919497371,
+          "worst_trade": 1233.426460023079,
+          "worst_day": -0.002735522520385225,
+          "worst_month": -0.0001218201729968893,
+          "longest_losing_streak": 0,
+          "loss_probability": 0.0,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.01915455585585235,
+          "cagr": 0.019387556512296733,
+          "max_drawdown": 0.0,
+          "sharpe_rf0": 3.2069607153089263,
+          "profit_factor": null,
+          "trades": 0,
+          "win_rate": null,
+          "costs": 0,
+          "ending_equity": 1159650.9749673288,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.12853680470232542,
+          "worst_trade": null,
+          "worst_day": 0.0,
+          "worst_month": 0.0,
+          "longest_losing_streak": 0,
+          "loss_probability": null,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": 0.00667176013767623,
+            "trades": 0
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": 0.0031880049999999382,
+            "trades": 0
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.003343665999999912,
+            "trades": 0
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.005831073675353293,
+            "trades": 0
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.005416346115102666,
+            "trades": 0
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.005085319996696258,
+            "trades": 0
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.004578956391577682,
+            "trades": 0
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831097085,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.0018577815959583965,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.0037350549934529464,
+            "trades": 0
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.0038468163394660415,
+            "trades": 0
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.0018770470000000206,
+            "trades": 0
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.0,
+            "trades": 0
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.004085530489472244,
+            "trades": 0
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.0039287693504548304,
+            "trades": 0
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.003567393397409857,
+            "trades": 0
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": 0.0015867656494568116,
+            "trades": 0
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 1002466.8529200462,
+          "terminal_p50": 1004488.5030245759,
+          "max_drawdown_p95": 0.0,
+          "loss_probability": 0.0
+        },
+        "skips": {},
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 11766.662104891346,
+            "net_return": 0.17666621048913456,
+            "trades": 1,
+            "costs": 16.934068314358097,
+            "max_drawdown": -0.004504716316076074,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 117946.02628567834,
+            "net_return": 0.1794602628567834,
+            "trades": 2,
+            "costs": 52.597431584678546,
+            "max_drawdown": -0.003342576670320452,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1179849.9352308083,
+            "net_return": 0.17984993523080828,
+            "trades": 2,
+            "costs": 243.4023396490995,
+            "max_drawdown": -0.0032322216530521475,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 0,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_trades_below_30",
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.1751994390405014,
+            "cagr": 0.02796513327065031,
+            "max_drawdown": 0.0,
+            "sharpe_rf0": 3.116701871242887,
+            "profit_factor": null,
+            "trades": 0,
+            "win_rate": null,
+            "avg_trade_pnl": null,
+            "costs": 0.0,
+            "ending_equity": 1175199.4390405014,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.052163288140044,
+            "worst_trade": null,
+            "worst_day": 0.0,
+            "worst_month": 0.0,
+            "longest_losing_streak": 0,
+            "loss_probability": null,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 0.0009691928510648928,
+          "walk_forward_positive_fraction": 0.9411764705882353
+        },
+        "entry_signals_before": 0
+      },
+      {
+        "id": "rs_uptrend",
+        "family": "price",
+        "description": "Close above the 200-day average, 20-day above 50-day, positive 60-day slope, positive 60-day relative strength versus the Nifty, liquidity floor, and a strong_up or weak_up regime only.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 62256,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.09795880754170794,
+          "sharpe_haircut": 0.03616530735334809,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.47058823529411764,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.17985425314325854,
+          "cagr": 0.028659622727766232,
+          "max_drawdown": -0.041663838608875015,
+          "sharpe_rf0": 1.0312821099898084,
+          "profit_factor": 1.0424086698129804,
+          "trades": 504,
+          "win_rate": 0.37103174603174605,
+          "avg_trade_pnl": 38.14062552456368,
+          "costs": 49510.64399435205,
+          "ending_equity": 1179854.2531432586,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0475084740372869,
+          "worst_trade": -5040.137347994284,
+          "worst_day": -0.0113574758627345,
+          "worst_month": -0.025648664045975433,
+          "longest_losing_streak": 15,
+          "loss_probability": 0.628968253968254,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.07309931932419689,
+          "cagr": 0.07401185473256922,
+          "max_drawdown": -0.010436306375941728,
+          "sharpe_rf0": 2.507830980535486,
+          "profit_factor": 2.1575595880184872,
+          "trades": 58,
+          "win_rate": 0.4827586206896552,
+          "costs": 5160.676900306657,
+          "ending_equity": 1182563.8302339134,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.07459204123398089,
+          "worst_trade": -4375.287168977504,
+          "worst_day": -0.009177588763101707,
+          "worst_month": -0.005667646385392411,
+          "longest_losing_streak": 5,
+          "loss_probability": 0.5172413793103449,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.0006100600988402372,
+            "trades": 16
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.012367493794667728,
+            "trades": 21
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.0008725197397689843,
+            "trades": 19
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.0017464681638530433,
+            "trades": 14
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.0055407176692767734,
+            "trades": 4
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.024259596503692693,
+            "trades": 14
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.007903348605112215,
+            "trades": 17
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831097085,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.0031436895976224566,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.03361021335131009,
+            "trades": 13
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.03436157940750717,
+            "trades": 12
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.013078501152308908,
+            "trades": 14
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": -0.0018835128866204753,
+            "trades": 16
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": -0.001290574334151473,
+            "trades": 13
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": -0.0029656054048936564,
+            "trades": 28
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": -0.002489168162691513,
+            "trades": 23
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.001965607779281897,
+            "trades": 18
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 921619.4220173672,
+          "terminal_p50": 1021235.7200952559,
+          "max_drawdown_p95": -0.11277848423031075,
+          "loss_probability": 0.628968253968254
+        },
+        "skips": {
+          "max_open_positions": 59400,
+          "already_held": 2334,
+          "chase_limit": 16,
+          "opened_through_stop": 2
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9051.287938119429,
+            "net_return": -0.09487120618805711,
+            "trades": 168,
+            "costs": 2774.68126257189,
+            "max_drawdown": -0.10863926002360424,
+            "profit_factor": 0.209959033616909,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 111473.88522095766,
+            "net_return": 0.11473885220957647,
+            "trades": 504,
+            "costs": 11774.920967657781,
+            "max_drawdown": -0.055173807219297766,
+            "profit_factor": 0.9062358541389938,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1179854.2531432586,
+            "net_return": 0.17985425314325854,
+            "trades": 504,
+            "costs": 49510.64399435205,
+            "max_drawdown": -0.041663838608875015,
+            "profit_factor": 1.0424086698129804,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 62256,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.17985425314325854,
+            "cagr": 0.028659622727766232,
+            "max_drawdown": -0.041663838608875015,
+            "sharpe_rf0": 1.0312821099898084,
+            "profit_factor": 1.0424086698129804,
+            "trades": 504,
+            "win_rate": 0.37103174603174605,
+            "avg_trade_pnl": 38.14062552456368,
+            "costs": 49510.64399435205,
+            "ending_equity": 1179854.2531432586,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.0475084740372869,
+            "worst_trade": -5040.137347994284,
+            "worst_day": -0.0113574758627345,
+            "worst_month": -0.025648664045975433,
+            "longest_losing_streak": 15,
+            "loss_probability": 0.628968253968254,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 0.09795880754170794,
+          "walk_forward_positive_fraction": 0.47058823529411764
+        },
+        "entry_signals_before": 62256
+      },
+      {
+        "id": "trend_regime",
+        "family": "price",
+        "description": "Close above the 200-day average with a positive 60-day slope, liquidity floor, and the benchmark outside weak_down and high_vol. Relative strength is not required.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 96485,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.001613215963434722,
+          "sharpe_haircut": 0.035534360968243875,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.5294117647058824,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.05720886936419611,
+          "cagr": 0.009549948352100879,
+          "max_drawdown": -0.06086817647249343,
+          "sharpe_rf0": 0.3408286645083537,
+          "profit_factor": 0.835483190942969,
+          "trades": 839,
+          "win_rate": 0.367103694874851,
+          "avg_trade_pnl": -114.03565666050889,
+          "costs": 76390.02267108492,
+          "ending_equity": 1057208.8693641962,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.1701538578163493,
+          "worst_trade": -5875.93993617699,
+          "worst_day": -0.013046543271628241,
+          "worst_month": -0.02080050610037887,
+          "longest_losing_streak": 14,
+          "loss_probability": 0.6328963051251489,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.06557092464257819,
+          "cagr": 0.06638660044256328,
+          "max_drawdown": -0.01825333232302706,
+          "sharpe_rf0": 2.0987922520214015,
+          "profit_factor": 1.6845986176247383,
+          "trades": 81,
+          "win_rate": 0.4444444444444444,
+          "costs": 6611.89163733311,
+          "ending_equity": 1051186.1933928903,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.08212043591559959,
+          "worst_trade": -3900.7993138507018,
+          "worst_day": -0.00906363851900105,
+          "worst_month": -0.01598786238235561,
+          "longest_losing_streak": 6,
+          "loss_probability": 0.5555555555555556,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.02197909422814004,
+            "trades": 53
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.0018295067212820149,
+            "trades": 22
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.007792469455401685,
+            "trades": 21
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.006968230998115499,
+            "trades": 20
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.00475309435546456,
+            "trades": 4
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.009197780107298215,
+            "trades": 23
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.018193560717390755,
+            "trades": 28
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831094865,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": -0.000630007854137693,
+            "trades": 6
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.04607414372430818,
+            "trades": 14
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.0294910924602656,
+            "trades": 18
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.009531647903842533,
+            "trades": 13
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": -0.002205471174821505,
+            "trades": 16
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.006859337717237457,
+            "trades": 30
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": -0.0032811590811805402,
+            "trades": 42
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.0018299844425302414,
+            "trades": 34
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.003653504809591479,
+            "trades": 28
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 809060.884718293,
+          "terminal_p50": 899444.1800264292,
+          "max_drawdown_p95": -0.204482633801695,
+          "loss_probability": 0.6328963051251489
+        },
+        "skips": {
+          "max_open_positions": 93035,
+          "already_held": 2574,
+          "opened_through_stop": 2,
+          "chase_limit": 32
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9067.24520136302,
+            "net_return": -0.09327547986369789,
+            "trades": 160,
+            "costs": 2645.759726110971,
+            "max_drawdown": -0.11142526725699753,
+            "profit_factor": 0.19116725070508947,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 91963.84550428888,
+            "net_return": -0.08036154495711123,
+            "trades": 754,
+            "costs": 17004.698827917102,
+            "max_drawdown": -0.10427167116167058,
+            "profit_factor": 0.5850508854020214,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1057208.8693641962,
+            "net_return": 0.05720886936419611,
+            "trades": 839,
+            "costs": 76390.02267108492,
+            "max_drawdown": -0.06086817647249343,
+            "profit_factor": 0.835483190942969,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 96485,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.05720886936419611,
+            "cagr": 0.009549948352100879,
+            "max_drawdown": -0.06086817647249343,
+            "sharpe_rf0": 0.3408286645083537,
+            "profit_factor": 0.835483190942969,
+            "trades": 839,
+            "win_rate": 0.367103694874851,
+            "avg_trade_pnl": -114.03565666050889,
+            "costs": 76390.02267108492,
+            "ending_equity": 1057208.8693641962,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.1701538578163493,
+            "worst_trade": -5875.93993617699,
+            "worst_day": -0.013046543271628241,
+            "worst_month": -0.02080050610037887,
+            "longest_losing_streak": 14,
+            "loss_probability": 0.6328963051251489,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 0.001613215963434722,
+          "walk_forward_positive_fraction": 0.5294117647058824
+        },
+        "entry_signals_before": 96485
+      },
+      {
+        "id": "low_vol_quality",
+        "family": "price",
+        "description": "Close above the 200-day average, 20-day realised volatility under 0.25, point-in-time net profit positive, liquidity floor, benchmark outside weak_down and high_vol.",
+        "needs_events": false,
+        "needs_financials": true,
+        "entry_signals": 38174,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.001500399603699909,
+          "sharpe_haircut": 0.035483378813210294,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.6470588235294118,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.06336710841628945,
+          "cagr": 0.010552220695778658,
+          "max_drawdown": -0.09607801217001022,
+          "sharpe_rf0": 0.3962059394786783,
+          "profit_factor": 0.8503372509836645,
+          "trades": 933,
+          "win_rate": 0.35262593783494106,
+          "avg_trade_pnl": -92.99976996370569,
+          "costs": 109836.36878850446,
+          "ending_equity": 1063367.1084162896,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.163995618764256,
+          "worst_trade": -5563.663332181293,
+          "worst_day": -0.010821742799977496,
+          "worst_month": -0.014122402770059828,
+          "longest_losing_streak": 11,
+          "loss_probability": 0.647374062165059,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.03519213829568435,
+          "cagr": 0.03562360460493896,
+          "max_drawdown": -0.015573185886249563,
+          "sharpe_rf0": 1.215310642005974,
+          "profit_factor": 1.1784154643669746,
+          "trades": 108,
+          "win_rate": 0.37962962962962965,
+          "costs": 12318.5829410138,
+          "ending_equity": 994784.5426043711,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.11249922226249343,
+          "worst_trade": -3337.823685322151,
+          "worst_day": -0.010821742799977496,
+          "worst_month": -0.012435823727613537,
+          "longest_losing_streak": 6,
+          "loss_probability": 0.6203703703703703,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.013869906456713155,
+            "trades": 42
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": 0.0051936626171817935,
+            "trades": 23
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": -0.005897082671136866,
+            "trades": 32
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.005689111190492646,
+            "trades": 17
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": -0.0019707249353473344,
+            "trades": 5
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": -0.001868179551100968,
+            "trades": 45
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.01284969416287618,
+            "trades": 31
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831094865,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.004994888032862077,
+            "trades": 9
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.010567234708255269,
+            "trades": 20
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.021870235658125736,
+            "trades": 30
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.019149278634585487,
+            "trades": 15
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.007230071382078762,
+            "trades": 14
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.013867340048637322,
+            "trades": 26
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.012897921964188264,
+            "trades": 27
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.0214892737049035,
+            "trades": 30
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.00511195569813816,
+            "trades": 33
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 821960.7757792599,
+          "terminal_p50": 913694.4043153129,
+          "max_drawdown_p95": -0.1916616778809131,
+          "loss_probability": 0.647374062165059
+        },
+        "skips": {
+          "max_open_positions": 35290,
+          "already_held": 1931,
+          "chase_limit": 11,
+          "opened_through_stop": 6
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9154.177029333985,
+            "net_return": -0.08458229706660148,
+            "trades": 141,
+            "costs": 2362.456047656904,
+            "max_drawdown": -0.10879309029096507,
+            "profit_factor": 0.12440747048718051,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 95815.12399246066,
+            "net_return": -0.0418487600753934,
+            "trades": 679,
+            "costs": 16878.553510560152,
+            "max_drawdown": -0.105264097388032,
+            "profit_factor": 0.5701211828311241,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1063367.1084162896,
+            "net_return": 0.06336710841628945,
+            "trades": 933,
+            "costs": 109836.36878850446,
+            "max_drawdown": -0.09607801217001022,
+            "profit_factor": 0.8503372509836645,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 17053,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.15717560429640476,
+            "cagr": 0.025254310701976257,
+            "max_drawdown": -0.0650927729861811,
+            "sharpe_rf0": 1.1181944714794174,
+            "profit_factor": 0.9665379264018905,
+            "trades": 501,
+            "win_rate": 0.3592814371257485,
+            "avg_trade_pnl": -23.17541040323286,
+            "costs": 62740.889865458645,
+            "ending_equity": 1157175.6042964049,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.0701871228841406,
+            "worst_trade": -6164.667776500933,
+            "worst_day": -0.010865713712905012,
+            "worst_month": -0.013395927200322233,
+            "longest_losing_streak": 10,
+            "loss_probability": 0.6407185628742516,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 0.046881812220651464,
+          "walk_forward_positive_fraction": 0.5882352941176471
+        },
+        "entry_signals_before": 17053
+      },
+      {
+        "id": "buyback_uptrend",
+        "family": "event",
+        "description": "Buyback filing, close above the 200-day average, liquidity floor, strong_up or weak_up regime.",
+        "needs_events": true,
+        "needs_financials": false,
+        "entry_signals": 151,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.10761909365474259,
+          "sharpe_haircut": 0.036106816808422856,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.8823529411764706,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.17881227578381087,
+          "cagr": 0.028504359289915904,
+          "max_drawdown": -0.011212534745676406,
+          "sharpe_rf0": 2.182625103550692,
+          "profit_factor": 1.124327460283428,
+          "trades": 86,
+          "win_rate": 0.4186046511627907,
+          "avg_trade_pnl": 105.13406629132047,
+          "costs": 11232.721447461106,
+          "ending_equity": 1178812.2757838108,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0485504513967345,
+          "worst_trade": -4289.042705457632,
+          "worst_day": -0.0046154585389629466,
+          "worst_month": -0.0059639615272993884,
+          "longest_losing_streak": 5,
+          "loss_probability": 0.5813953488372093,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.029437717941572128,
+          "cagr": 0.02979762201349212,
+          "max_drawdown": -0.0033117353552263307,
+          "sharpe_rf0": 3.3744238108335853,
+          "profit_factor": 3.2734626255100703,
+          "trades": 9,
+          "win_rate": 0.5555555555555556,
+          "costs": 1006.3523656857157,
+          "ending_equity": 1153691.869999494,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.11825364261660565,
+          "worst_trade": -2544.9451999764783,
+          "worst_day": -0.0033117353552263307,
+          "worst_month": 0.0,
+          "longest_losing_streak": 2,
+          "loss_probability": 0.4444444444444444,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": 0.005979793948779344,
+            "trades": 2
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.00473827222163925,
+            "trades": 9
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.0011605110676249364,
+            "trades": 3
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.005831073675353293,
+            "trades": 0
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.00433391486118051,
+            "trades": 1
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.0161489170486806,
+            "trades": 2
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.004229298585606944,
+            "trades": 1
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831097085,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.0018577815959583965,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.0037350549934527244,
+            "trades": 0
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.006059712980448939,
+            "trades": 2
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.015846243418489836,
+            "trades": 8
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": -0.0030200592841901353,
+            "trades": 4
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.0040855304894724664,
+            "trades": 0
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.005153509292878944,
+            "trades": 1
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.0009617559415577848,
+            "trades": 1
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": 0.0015867656494568116,
+            "trades": 1
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 973217.1194933302,
+          "terminal_p50": 1008261.9514340886,
+          "max_drawdown_p95": -0.03801094547193905,
+          "loss_probability": 0.5813953488372093
+        },
+        "skips": {
+          "opened_through_stop": 1,
+          "chase_limit": 7,
+          "max_open_positions": 9,
+          "already_held": 48
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 10768.425921169026,
+            "net_return": 0.0768425921169027,
+            "trades": 53,
+            "costs": 891.8381772966555,
+            "max_drawdown": -0.017035388533645945,
+            "profit_factor": 0.14305474667385865,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 116331.75412955262,
+            "net_return": 0.16331754129552611,
+            "trades": 82,
+            "costs": 2200.950065563744,
+            "max_drawdown": -0.011360380807666659,
+            "profit_factor": 0.923218816972286,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1178812.2757838108,
+            "net_return": 0.17881227578381087,
+            "trades": 86,
+            "costs": 11232.721447461106,
+            "max_drawdown": -0.011212534745676406,
+            "profit_factor": 1.124327460283428,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 151,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.17881227578381087,
+            "cagr": 0.028504359289915904,
+            "max_drawdown": -0.011212534745676406,
+            "sharpe_rf0": 2.182625103550692,
+            "profit_factor": 1.124327460283428,
+            "trades": 86,
+            "win_rate": 0.4186046511627907,
+            "avg_trade_pnl": 105.13406629132047,
+            "costs": 11232.721447461106,
+            "ending_equity": 1178812.2757838108,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.0485504513967345,
+            "worst_trade": -4289.042705457632,
+            "worst_day": -0.0046154585389629466,
+            "worst_month": -0.0059639615272993884,
+            "longest_losing_streak": 5,
+            "loss_probability": 0.5813953488372093,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 0.10761909365474259,
+          "walk_forward_positive_fraction": 0.8823529411764706
+        },
+        "entry_signals_before": 151
+      },
+      {
+        "id": "dividend_uptrend",
+        "family": "event",
+        "description": "Dividend filing, close above the 200-day average, liquidity floor, strong_up or weak_up regime.",
+        "needs_events": true,
+        "needs_financials": false,
+        "entry_signals": 1003,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 7.194318564718305e-06,
+          "sharpe_haircut": 0.03551501119043743,
+          "trials": 7,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.5882352941176471,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.037532785683634495,
+          "cagr": 0.006314827499937614,
+          "max_drawdown": -0.03451663554196738,
+          "sharpe_rf0": 0.33224402621336074,
+          "profit_factor": 0.6401003232866826,
+          "trades": 339,
+          "win_rate": 0.31563421828908556,
+          "avg_trade_pnl": -342.91831801254193,
+          "costs": 37710.09989281296,
+          "ending_equity": 1037532.7856836346,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.189829941496911,
+          "worst_trade": -4383.283834481427,
+          "worst_day": -0.006720356398123739,
+          "worst_month": -0.015501672459631743,
+          "longest_losing_streak": 21,
+          "loss_probability": 0.6843657817109144,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.00973679495965496,
+          "cagr": 0.00985468189430394,
+          "max_drawdown": -0.019545751043762438,
+          "sharpe_rf0": 0.5887540067075397,
+          "profit_factor": 0.878165332222375,
+          "trades": 48,
+          "win_rate": 0.2916666666666667,
+          "costs": 5046.015889603605,
+          "ending_equity": 1024009.2857683937,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.13795456559852282,
+          "worst_trade": -2697.0928297384503,
+          "worst_day": -0.0049239685879460815,
+          "worst_month": -0.005758844938867358,
+          "longest_losing_streak": 12,
+          "loss_probability": 0.7083333333333334,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": 0.004879910907898077,
+            "trades": 8
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.008827486305332255,
+            "trades": 11
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": -0.00222985665397446,
+            "trades": 16
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.007970375221095338,
+            "trades": 12
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.0018988164733204638,
+            "trades": 3
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.005288994394610169,
+            "trades": 8
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.006377431704115422,
+            "trades": 11
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831094865,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.000611074026370062,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": -0.004549940084648485,
+            "trades": 18
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.0036168542856596098,
+            "trades": 11
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.020407384360848102,
+            "trades": 7
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": -0.0026431815859657704,
+            "trades": 11
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.0004970895079752236,
+            "trades": 6
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.0012499357764192975,
+            "trades": 11
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.013548990976025799,
+            "trades": 18
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.01105729379866316,
+            "trades": 24
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 821462.1400014837,
+          "terminal_p50": 882396.8746148502,
+          "max_drawdown_p95": -0.18394482251252128,
+          "loss_probability": 0.6843657817109144
+        },
+        "skips": {
+          "opened_through_stop": 2,
+          "max_open_positions": 587,
+          "chase_limit": 29,
+          "already_held": 43,
+          "one_share_exceeds_risk_budget": 3
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9091.22115488216,
+            "net_return": -0.09087788451178402,
+            "trades": 127,
+            "costs": 2118.393170044543,
+            "max_drawdown": -0.10769440996616142,
+            "profit_factor": 0.08605614973393089,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 96679.04898652367,
+            "net_return": -0.033209510134763254,
+            "trades": 343,
+            "costs": 8438.930033221892,
+            "max_drawdown": -0.07391423281278997,
+            "profit_factor": 0.4703405008043364,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1037532.7856836346,
+            "net_return": 0.037532785683634495,
+            "trades": 339,
+            "costs": 37710.09989281296,
+            "max_drawdown": -0.03451663554196738,
+            "profit_factor": 0.6401003232866826,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true,
+        "before": {
+          "entry_signals": 1003,
+          "gate_pass": false,
+          "gate_reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "validation": {
+            "net_return": 0.037532785683634495,
+            "cagr": 0.006314827499937614,
+            "max_drawdown": -0.03451663554196738,
+            "sharpe_rf0": 0.33224402621336074,
+            "profit_factor": 0.6401003232866826,
+            "trades": 339,
+            "win_rate": 0.31563421828908556,
+            "avg_trade_pnl": -342.91831801254193,
+            "costs": 37710.09989281296,
+            "ending_equity": 1037532.7856836346,
+            "benchmark_return": 1.2273627271805454,
+            "benchmark_relative_return": -1.189829941496911,
+            "worst_trade": -4383.283834481427,
+            "worst_day": -0.006720356398123739,
+            "worst_month": -0.015501672459631743,
+            "longest_losing_streak": 21,
+            "loss_probability": 0.6843657817109144,
+            "starting_equity": 1000000.0
+          },
+          "deflated_sharpe_probability": 7.194318564718305e-06,
+          "walk_forward_positive_fraction": 0.5882352941176471
+        },
+        "entry_signals_before": 1003
+      }
+    ],
+    "passers_including_test": [],
+    "validation_liquid_fund": {
+      "net_return": 0.17519943904050272,
+      "max_drawdown": 0.0,
+      "sessions": 1482,
+      "start": "2016-01-01",
+      "end": "2021-12-31"
+    },
+    "validation_nifty_price_index": {
+      "net_return": 1.2273627271805454,
+      "max_drawdown": -0.38439852452742096,
+      "sessions": 1476,
+      "start": "2016-01-04",
+      "end": "2021-12-31",
+      "start_close": 7791.2998046875,
+      "end_close": 17354.05078125
+    }
+  },
+  "new_ideas": {
+    "trials": 9,
+    "enabled": [],
+    "candidates": [
+      {
+        "id": "sector_rotation_rs",
+        "family": "allocation",
+        "description": "Once a month, if the previous Nifty close is above its 200-day average, hold the sector ETF with the highest 60-day return provided that return is positive. Otherwise hold the liquid ETF. The menu is BANKBEES, PSUBNKBEES, CONSUMBEES, and ITBEES, and a name is eligible only once it has 60 sessions.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 42,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_drawdown_worse_than_25pct",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.11086653454836792,
+          "sharpe_haircut": 0.039619992849625744,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.5882352941176471,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.19497212369054706,
+          "cagr": 0.030899618830531717,
+          "max_drawdown": -0.47302478388918345,
+          "sharpe_rf0": 0.24820672824346743,
+          "profit_factor": 1.3263856752003833,
+          "trades": 41,
+          "win_rate": 0.5365853658536586,
+          "avg_trade_pnl": 7837.064535395015,
+          "costs": 99118.72368254518,
+          "ending_equity": 1192732.2056829843,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0323906034899983,
+          "worst_trade": -199888.97946034896,
+          "worst_day": -0.10491722887888766,
+          "worst_month": -0.18290558425726722,
+          "longest_losing_streak": 4,
+          "loss_probability": 0.4634146341463415,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": -0.07899454219713797,
+          "cagr": -0.07990720909245097,
+          "max_drawdown": -0.23900744366819882,
+          "sharpe_rf0": -0.2653992163329411,
+          "profit_factor": 0.6185455423256581,
+          "trades": 7,
+          "win_rate": 0.42857142857142855,
+          "costs": 13194.296464570789,
+          "ending_equity": 835978.2925112987,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.22668590275531575,
+          "worst_trade": -168953.68761260272,
+          "worst_day": -0.081174090913952,
+          "worst_month": -0.1732124432034713,
+          "longest_losing_streak": 3,
+          "loss_probability": 0.5714285714285714,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.011034259885927322,
+            "trades": 1
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.05543547475861044,
+            "trades": 1
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.06254485798759157,
+            "trades": 2
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.06467742701774892,
+            "trades": 1
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.011284935151538944,
+            "trades": 1
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": -0.008157895976355745,
+            "trades": 2
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.08700752192162342,
+            "trades": 2
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031057029806320635,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.0018512327843103193,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": -0.05237026951008383,
+            "trades": 2
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.04795728746368888,
+            "trades": 1
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.1057022844089952,
+            "trades": 1
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.1322314037442438,
+            "trades": 1
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.1204401611992163,
+            "trades": 0
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.1102074383219398,
+            "trades": 2
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.21562295865947978,
+            "trades": 1
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.12129451125589064,
+            "trades": 1
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 474425.59797419887,
+          "terminal_p50": 1314379.281925099,
+          "max_drawdown_p95": -0.7082096969275371,
+          "loss_probability": 0.4634146341463415
+        },
+        "skips": {
+          "carried_cannot_sell": 4
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 207.66369364737233,
+            "net_return": -0.5846726127052553,
+            "trades": 28,
+            "costs": 467.50356280699395,
+            "max_drawdown": -0.7062063182385095,
+            "profit_factor": 0.27577239960871575,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 556.305930059919,
+            "net_return": -0.443694069940081,
+            "trades": 36,
+            "costs": 635.1651772101068,
+            "max_drawdown": -0.6672198496604587,
+            "profit_factor": 0.5588107397549109,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 11225.413188921091,
+            "net_return": 0.1244420618846358,
+            "trades": 41,
+            "costs": 1599.833183213131,
+            "max_drawdown": -0.4917050916799871,
+            "profit_factor": 1.2457996357896275,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 118682.89013030812,
+            "net_return": 0.1890398333987,
+            "trades": 41,
+            "costs": 10466.197575788894,
+            "max_drawdown": -0.47446960235784585,
+            "profit_factor": 1.3197201350406995,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1192732.2056829843,
+            "net_return": 0.19497212369054706,
+            "trades": 41,
+            "costs": 99118.72368254518,
+            "max_drawdown": -0.47302478388918345,
+            "profit_factor": 1.3263856752003833,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 10000.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "nifty_trend_timing",
+        "family": "allocation",
+        "description": "Hold NIFTYBEES when the previous Nifty close is above its 200-day average, and the liquid ETF otherwise. Switch only when that state changes. This is the same rule as the fallback allocator and is still one of the nine trials.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 52,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.406288041052155,
+          "sharpe_haircut": 0.040043029294626685,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.7647058823529411,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.6082598409626756,
+          "cagr": 0.08456462521491881,
+          "max_drawdown": -0.21897047436252237,
+          "sharpe_rf0": 0.7873038382238913,
+          "profit_factor": 0.8768642461378889,
+          "trades": 51,
+          "win_rate": 0.09803921568627451,
+          "avg_trade_pnl": -836.1922355507359,
+          "costs": 114534.63255382188,
+          "ending_equity": 1605245.234925267,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -0.6191028862178698,
+          "worst_trade": -25557.62689819408,
+          "worst_day": -0.05574199033843519,
+          "worst_month": -0.08018901262661493,
+          "longest_losing_streak": 21,
+          "loss_probability": 0.9019607843137255,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.22550155533746552,
+          "cagr": 0.22850771804873693,
+          "max_drawdown": -0.06675161919223849,
+          "sharpe_rf0": 1.8544537677016513,
+          "profit_factor": 6.931613697995077,
+          "trades": 2,
+          "win_rate": 0.5,
+          "costs": 4406.867753799617,
+          "ending_equity": 1274266.514629766,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": 0.07781019477928774,
+          "worst_trade": -3600.972913000034,
+          "worst_day": -0.030348050391150738,
+          "worst_month": -0.030111956501029047,
+          "longest_losing_streak": 1,
+          "loss_probability": 0.5,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.022757549270869704,
+            "trades": 10
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": 0.025191818667066324,
+            "trades": 0
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.0352476775966748,
+            "trades": 0
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.04027887461693558,
+            "trades": 1
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.008840745456796029,
+            "trades": 5
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.03571220651748819,
+            "trades": 0
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.05969018334234222,
+            "trades": 1
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031057078176446318,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.015514505637603149,
+            "trades": 1
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.030063425238537667,
+            "trades": 0
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.13617206797240722,
+            "trades": 0
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.14415863248088034,
+            "trades": 0
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.014933813957347608,
+            "trades": 0
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.05144410156253598,
+            "trades": 0
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.028238651867487974,
+            "trades": 0
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.1384772731870869,
+            "trades": 0
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.03599001117444156,
+            "trades": 0
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 653982.1614422897,
+          "terminal_p50": 935343.0870052058,
+          "max_drawdown_p95": -0.3548362680772432,
+          "loss_probability": 0.9019607843137255
+        },
+        "skips": {},
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 199.73324584039062,
+            "net_return": -0.6005335083192187,
+            "trades": 25,
+            "costs": 413.3275485847884,
+            "max_drawdown": -0.7477173359168164,
+            "profit_factor": 0.10040499220808759,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1031.8938363481216,
+            "net_return": 0.031893836348121596,
+            "trades": 26,
+            "costs": 460.3072287653667,
+            "max_drawdown": -0.36759093392442277,
+            "profit_factor": 0.33367609400900067,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 14759.873422037506,
+            "net_return": 0.4784865576451214,
+            "trades": 51,
+            "costs": 1879.2010808979487,
+            "max_drawdown": -0.2480568150371868,
+            "profit_factor": 0.7066620900733391,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 159348.7267942029,
+            "net_return": 0.5964557599805904,
+            "trades": 51,
+            "costs": 12122.669046379839,
+            "max_drawdown": -0.2214319891390939,
+            "profit_factor": 0.8592419367865607,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1605245.234925267,
+            "net_return": 0.6082598409626756,
+            "trades": 51,
+            "costs": 114534.63255382188,
+            "max_drawdown": -0.21897047436252237,
+            "profit_factor": 0.8768642461378889,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 1000.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "dual_momentum",
+        "family": "allocation",
+        "description": "Once a month, compare the 12-month return skipping the most recent month for NIFTYBEES and GOLDBEES. Hold the higher one when it is positive and above the liquid-fund return over the same span, if that liquid return is available. Otherwise hold the liquid ETF.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 11,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_trades_below_30",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.6023228313007778,
+          "sharpe_haircut": 0.039573526457699224,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.6470588235294118,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.9889133264442724,
+          "cagr": 0.12465096465023429,
+          "max_drawdown": -0.19500814299050007,
+          "sharpe_rf0": 0.9417739719014582,
+          "profit_factor": 4.719248678478049,
+          "trades": 10,
+          "win_rate": 0.4,
+          "avg_trade_pnl": 70468.53502002977,
+          "costs": 29512.241229366482,
+          "ending_equity": 1985185.2036813537,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -0.23844940073627297,
+          "worst_trade": -69955.87146617519,
+          "worst_day": -0.040366073358463095,
+          "worst_month": -0.06365635637114264,
+          "longest_losing_streak": 3,
+          "loss_probability": 0.6,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.2736490988973963,
+          "cagr": 0.27736629584953887,
+          "max_drawdown": -0.13992083914511366,
+          "sharpe_rf0": 1.282893058988873,
+          "profit_factor": null,
+          "trades": 0,
+          "win_rate": null,
+          "costs": 0,
+          "ending_equity": 1791150.4771070813,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": 0.12595773833921853,
+          "worst_trade": null,
+          "worst_day": -0.040366073358463095,
+          "worst_month": -0.038183594335350235,
+          "longest_losing_streak": 0,
+          "loss_probability": null,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.03933474190329633,
+            "trades": 1
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.058850337413383524,
+            "trades": 1
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.03524938064956884,
+            "trades": 0
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.03786363040234919,
+            "trades": 1
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.009253163319022928,
+            "trades": 0
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.03831318238809844,
+            "trades": 0
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.014019802243799617,
+            "trades": 0
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.18289952643699925,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.06504760616758798,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.018426755911307824,
+            "trades": 0
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": -0.025999548917470028,
+            "trades": 0
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": -0.0187168883234905,
+            "trades": 0
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": -0.05395918581430448,
+            "trades": 1
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.05144305957638684,
+            "trades": 0
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.028238143876340382,
+            "trades": 0
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.13847451516784282,
+            "trades": 0
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.03598932923155618,
+            "trades": 0
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 896380.3705889877,
+          "terminal_p50": 1620480.4060064661,
+          "max_drawdown_p95": -0.2278931356988647,
+          "loss_probability": 0.6
+        },
+        "skips": {},
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 778.2858273657203,
+            "net_return": 0.5565716547314405,
+            "trades": 8,
+            "costs": 137.7816689819675,
+            "max_drawdown": -0.247452473174116,
+            "profit_factor": 2.205497842950942,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1722.7800251522165,
+            "net_return": 0.7227800251522165,
+            "trades": 10,
+            "costs": 185.93649339399389,
+            "max_drawdown": -0.20245466392841793,
+            "profit_factor": 2.8336239030717727,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 19583.21814498545,
+            "net_return": 0.9616377427440141,
+            "trades": 10,
+            "costs": 446.5194617709101,
+            "max_drawdown": -0.1954898987182414,
+            "profit_factor": 4.478932183756272,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 198268.3313816063,
+            "net_return": 0.986376835408898,
+            "trades": 10,
+            "costs": 3089.437674810662,
+            "max_drawdown": -0.19501698043339177,
+            "profit_factor": 4.697008081849203,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1985185.2036813537,
+            "net_return": 0.9889133264442724,
+            "trades": 10,
+            "costs": 29512.241229366482,
+            "max_drawdown": -0.19500814299050007,
+            "profit_factor": 4.719248678478049,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "pullback_mean_reversion",
+        "family": "stock",
+        "description": "Buy the next open when the previous close is above the 200-day average, the 50-day average is above the 200-day, the close is at least 3% below the 20-day average, liquidity clears the existing floor, and the previous regime is strong_up or weak_up. Exits are the existing preservation exits.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 12121,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.004436927217496944,
+          "sharpe_haircut": 0.03946753112002635,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.47058823529411764,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.11192946887513244,
+          "cagr": 0.018291642470850356,
+          "max_drawdown": -0.04711472629770497,
+          "sharpe_rf0": 0.8361780835227618,
+          "profit_factor": 0.9222338782676979,
+          "trades": 1377,
+          "win_rate": 0.4103122730573711,
+          "avg_trade_pnl": -31.275526801162968,
+          "costs": 132970.80174255316,
+          "ending_equity": 1111929.4688751325,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.115433258305413,
+          "worst_trade": -5355.039162407307,
+          "worst_day": -0.007803523618940766,
+          "worst_month": -0.019572567345338743,
+          "longest_losing_streak": 13,
+          "loss_probability": 0.5896877269426289,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.060339925466706745,
+          "cagr": 0.061088681632031294,
+          "max_drawdown": -0.007869158221853745,
+          "sharpe_rf0": 2.979043088545662,
+          "profit_factor": 1.824291661954216,
+          "trades": 155,
+          "win_rate": 0.47096774193548385,
+          "costs": 14324.528743831637,
+          "ending_equity": 1085496.2928441684,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.08735143509147103,
+          "worst_trade": -2403.1898844362822,
+          "worst_day": -0.0035377254210827713,
+          "worst_month": -0.006061864334657163,
+          "longest_losing_streak": 6,
+          "loss_probability": 0.5290322580645161,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.004165291388163017,
+            "trades": 40
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.001977868694973406,
+            "trades": 47
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.010745770439492652,
+            "trades": 57
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.004203956162570299,
+            "trades": 36
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": -0.0002185009729509524,
+            "trades": 14
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.01566594158813084,
+            "trades": 66
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.003979429567005588,
+            "trades": 32
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831097085,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": -0.00035956611049126064,
+            "trades": 2
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.021627255091605013,
+            "trades": 38
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.02740394892585063,
+            "trades": 40
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.018937011190594655,
+            "trades": 42
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": -0.0010591742125938275,
+            "trades": 15
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": -0.0001348827191602897,
+            "trades": 17
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": -0.002924167854999493,
+            "trades": 70
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.003123307047862678,
+            "trades": 55
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": 0.0025329870228225637,
+            "trades": 60
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 878670.9533636649,
+          "terminal_p50": 955705.4137271784,
+          "max_drawdown_p95": -0.13791642335583468,
+          "loss_probability": 0.5896877269426289
+        },
+        "skips": {
+          "max_open_positions": 10374,
+          "already_held": 310,
+          "chase_limit": 47,
+          "one_share_exceeds_risk_budget": 4,
+          "opened_through_stop": 1,
+          "correlation_limit": 8
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9084.952856551481,
+            "net_return": -0.09150471434485186,
+            "trades": 140,
+            "costs": 2312.721793992783,
+            "max_drawdown": -0.1072583593701033,
+            "profit_factor": 0.03288111128708085,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 93771.55196544291,
+            "net_return": -0.06228448034557088,
+            "trades": 1229,
+            "costs": 28112.347412569023,
+            "max_drawdown": -0.10279097955246674,
+            "profit_factor": 0.6109954232377596,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1111929.4688751325,
+            "net_return": 0.11192946887513244,
+            "trades": 1377,
+            "costs": 132970.80174255316,
+            "max_drawdown": -0.04711472629770497,
+            "profit_factor": 0.9222338782676979,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "high_52w_breakout",
+        "family": "stock",
+        "description": "Buy the next open when the previous close is at or above the highest close of the prior 252 sessions, above the 200-day average, liquid, and the regime is strong_up or weak_up. Exits are the existing preservation exits.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 9543,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "walk_forward_positive_fraction_below_60pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.017437223787634015,
+          "sharpe_haircut": 0.0393685390455745,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.5882352941176471,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.1303507292260737,
+          "cagr": 0.021154235766624563,
+          "max_drawdown": -0.04591260378506756,
+          "sharpe_rf0": 0.7722353352955919,
+          "profit_factor": 0.9462526441374514,
+          "trades": 357,
+          "win_rate": 0.36694677871148457,
+          "avg_trade_pnl": -67.3277343053978,
+          "costs": 41246.92243226843,
+          "ending_equity": 1130350.7292260737,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0970119979544717,
+          "worst_trade": -5034.618309749933,
+          "worst_day": -0.012752261510112217,
+          "worst_month": -0.019634732103286923,
+          "longest_losing_streak": 14,
+          "loss_probability": 0.6330532212885154,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.06313204534028305,
+          "cagr": 0.06391648172413511,
+          "max_drawdown": -0.01800467077319845,
+          "sharpe_rf0": 2.2235399338557067,
+          "profit_factor": 1.5593577636519262,
+          "trades": 54,
+          "win_rate": 0.4074074074074074,
+          "costs": 5813.9736081387255,
+          "ending_equity": 1121774.7134101465,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.08455931521789473,
+          "worst_trade": -3183.4431389154297,
+          "worst_day": -0.009203187355124376,
+          "worst_month": -0.002784709017365272,
+          "longest_losing_streak": 7,
+          "loss_probability": 0.5925925925925926,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -1.6003259299290917e-05,
+            "trades": 10
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.007897359713073593,
+            "trades": 13
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": -0.007202772914246758,
+            "trades": 13
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.007804568276601587,
+            "trades": 8
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": -0.0007030438138744266,
+            "trades": 5
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.024530307468457524,
+            "trades": 9
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.0025824977505812807,
+            "trades": 15
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831097085,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.005735201557612424,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.013165937678633277,
+            "trades": 12
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.012742346638210389,
+            "trades": 14
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.02224179631316625,
+            "trades": 14
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.003540902101967669,
+            "trades": 14
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": -0.011008539917018334,
+            "trades": 12
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.020054831677691176,
+            "trades": 7
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.0116506401409604,
+            "trades": 14
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.025146517017695436,
+            "trades": 23
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 879129.8785670322,
+          "terminal_p50": 973353.9437773641,
+          "max_drawdown_p95": -0.14529028355749002,
+          "loss_probability": 0.6330532212885154
+        },
+        "skips": {
+          "max_open_positions": 8286,
+          "already_held": 883,
+          "chase_limit": 17
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9157.352228441809,
+            "net_return": -0.08426477715581915,
+            "trades": 187,
+            "costs": 3114.4003528382227,
+            "max_drawdown": -0.10903190402974405,
+            "profit_factor": 0.33364097230077194,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 109469.25493925429,
+            "net_return": 0.09469254939254279,
+            "trades": 353,
+            "costs": 8807.175006953132,
+            "max_drawdown": -0.048526783500903004,
+            "profit_factor": 0.8637970807594174,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1130350.7292260737,
+            "net_return": 0.1303507292260737,
+            "trades": 357,
+            "costs": 41246.92243226843,
+            "max_drawdown": -0.04591260378506756,
+            "profit_factor": 0.9462526441374514,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "quality_momentum_monthly",
+        "family": "stock",
+        "description": "On the first session of the month, enter up to three names with positive point-in-time net profit, a close above the 200-day average, and the highest 12-month return skipping the most recent month. The position cap stays at three. Exits are the existing preservation exits, including the 15-session time stop.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 216,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.10654785583272575,
+          "sharpe_haircut": 0.039557680247025086,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.8823529411764706,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.18502953356018104,
+          "cagr": 0.029429102787030592,
+          "max_drawdown": -0.012543155463533462,
+          "sharpe_rf0": 1.8263713347706299,
+          "profit_factor": 1.068586200523886,
+          "trades": 193,
+          "win_rate": 0.38860103626943004,
+          "avg_trade_pnl": 57.38918911385429,
+          "costs": 17041.398971756436,
+          "ending_equity": 1184199.3024523885,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0423331936203644,
+          "worst_trade": -3553.6205674292155,
+          "worst_day": -0.005397294941209441,
+          "worst_month": -0.005293480163564346,
+          "longest_losing_streak": 9,
+          "loss_probability": 0.6113989637305699,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.04583997038883014,
+          "cagr": 0.04640488104706941,
+          "max_drawdown": -0.00546693955950639,
+          "sharpe_rf0": 3.2981375469182024,
+          "profit_factor": 2.8984862827821636,
+          "trades": 27,
+          "win_rate": 0.48148148148148145,
+          "costs": 2237.566873163246,
+          "ending_equity": 1133787.5089112576,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.10185139016934763,
+          "worst_trade": -3471.2057041540706,
+          "worst_day": -0.0033962818656277927,
+          "worst_month": -0.0003395482935766303,
+          "longest_losing_streak": 5,
+          "loss_probability": 0.5185185185185185,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": 0.0038583315872529056,
+            "trades": 7
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.00013130887964796223,
+            "trades": 5
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.0008862554000916845,
+            "trades": 5
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": -0.0004534319203342019,
+            "trades": 8
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.0028411979460012393,
+            "trades": 5
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.003372347839681211,
+            "trades": 7
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.0038507447017634977,
+            "trades": 3
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0019642875425700534,
+            "trades": 6
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.004157484290818969,
+            "trades": 4
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.011063512377561091,
+            "trades": 2
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.013132646595695352,
+            "trades": 4
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.0043373398872583735,
+            "trades": 6
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.0008553157786608256,
+            "trades": 7
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.011539501156633936,
+            "trades": 6
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.0032719385369774923,
+            "trades": 6
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.008384146785390234,
+            "trades": 4
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": 0.011425779633634114,
+            "trades": 6
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 959451.9065306509,
+          "terminal_p50": 1009898.8855258628,
+          "max_drawdown_p95": -0.05931285368294631,
+          "loss_probability": 0.6113989637305699
+        },
+        "skips": {
+          "chase_limit": 20,
+          "one_share_exceeds_risk_budget": 2,
+          "opened_through_stop": 1
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 10252.615566298595,
+            "net_return": 0.025810168919411236,
+            "trades": 82,
+            "costs": 1351.77899093509,
+            "max_drawdown": -0.025255748883206586,
+            "profit_factor": 0.09315330819471185,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 115780.79504683625,
+            "net_return": 0.15861347813406934,
+            "trades": 190,
+            "costs": 4264.620735606464,
+            "max_drawdown": -0.013410349756181605,
+            "profit_factor": 0.9132837268895377,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1184199.3024523885,
+            "net_return": 0.18502953356018104,
+            "trades": 193,
+            "costs": 17041.398971756436,
+            "max_drawdown": -0.012543155463533462,
+            "profit_factor": 1.068586200523886,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "results_gap_continuation",
+        "family": "stock",
+        "description": "After a results filing, buy that session's open when it gaps up at least 1% and less than 10% versus the previous close, point-in-time net profit and revenue growth are positive, and the previous regime is not weak_down or high_vol. The fill is the same open that defines the gap. Exits are the existing preservation exits.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 630,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_profit_factor_not_above_1_3",
+            "validation_expectancy_not_positive",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.004259545481395344,
+          "sharpe_haircut": 0.03978582807568765,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.8235294117647058,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.13664694897158425,
+          "cagr": 0.022123776071055534,
+          "max_drawdown": -0.01909301898923077,
+          "sharpe_rf0": 1.4548947446324731,
+          "profit_factor": 0.8124307212626518,
+          "trades": 182,
+          "win_rate": 0.35714285714285715,
+          "avg_trade_pnl": -160.55006972399087,
+          "costs": 17383.579799168645,
+          "ending_equity": 1136646.9489715842,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0907157782089612,
+          "worst_trade": -4494.771052266833,
+          "worst_day": -0.005611140836976891,
+          "worst_month": -0.01192361647329665,
+          "longest_losing_streak": 13,
+          "loss_probability": 0.6428571428571429,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.025466578063225054,
+          "cagr": 0.025777325536384676,
+          "max_drawdown": -0.0056146459528136905,
+          "sharpe_rf0": 2.1843720615195865,
+          "profit_factor": 1.4258350908756887,
+          "trades": 21,
+          "win_rate": 0.42857142857142855,
+          "costs": 1827.1738748307982,
+          "ending_equity": 1133705.152031889,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.12222478249495272,
+          "worst_trade": -2881.2459629611253,
+          "worst_day": -0.0029322865757778205,
+          "worst_month": -0.0055801751695742086,
+          "longest_losing_streak": 8,
+          "loss_probability": 0.5714285714285714,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": 0.004375157384634676,
+            "trades": 9
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": 0.0032179234262834644,
+            "trades": 3
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.00827945672685848,
+            "trades": 8
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.009079455759821053,
+            "trades": 4
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.004847163971331447,
+            "trades": 4
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.0029757806110730645,
+            "trades": 3
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": 0.01064019450517617,
+            "trades": 3
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831094865,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": -0.004921118583163242,
+            "trades": 4
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.0019078841806297042,
+            "trades": 7
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.0033737908274054096,
+            "trades": 5
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.007775065249580493,
+            "trades": 2
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.0021972614417509195,
+            "trades": 7
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.0047999212436207195,
+            "trades": 7
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.005150641195837746,
+            "trades": 10
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": -0.0033824836264138014,
+            "trades": 8
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.00795566162485939,
+            "trades": 7
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 923150.0169041136,
+          "terminal_p50": 970088.8468216478,
+          "max_drawdown_p95": -0.08346557697210451,
+          "loss_probability": 0.6428571428571429
+        },
+        "skips": {
+          "chase_limit": 192,
+          "max_open_positions": 253,
+          "already_held": 3
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 9452.658551833745,
+            "net_return": -0.05473414481662553,
+            "trades": 121,
+            "costs": 2000.1503159324,
+            "max_drawdown": -0.0738804448646041,
+            "profit_factor": 0.11496122676728376,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 111394.86595404409,
+            "net_return": 0.11394865954044087,
+            "trades": 180,
+            "costs": 4178.519257950478,
+            "max_drawdown": -0.017304391798442453,
+            "profit_factor": 0.6768555634180229,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1136646.9489715842,
+            "net_return": 0.13664694897158425,
+            "trades": 182,
+            "costs": 17383.579799168645,
+            "max_drawdown": -0.01909301898923077,
+            "profit_factor": 0.8124307212626518,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "promoter_buying",
+        "family": "stock",
+        "description": "Buy the next open after a blurb that says a promoter, insider, or acquirer bought and does not also say sale, pledge, or disposal. The previous close must be above the 200-day average, with the liquidity floor and an uptrend regime. Annual shareholding notices are not buys. Exits are the existing preservation exits.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 61,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.3494029110461069,
+          "sharpe_haircut": 0.03920959036758606,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.8235294117647058,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.1985298858514042,
+          "cagr": 0.031423350245653126,
+          "max_drawdown": -0.006939134527621071,
+          "sharpe_rf0": 2.751212111672633,
+          "profit_factor": 1.7395717342188963,
+          "trades": 42,
+          "win_rate": 0.5,
+          "avg_trade_pnl": 581.3700711439899,
+          "costs": 4871.820908438841,
+          "ending_equity": 1198529.8858514042,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -1.0288328413291412,
+          "worst_trade": -4058.178193296541,
+          "worst_day": -0.004814242951201031,
+          "worst_month": -0.003776883948793608,
+          "longest_losing_streak": 6,
+          "loss_probability": 0.5,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.02013699654694312,
+          "cagr": 0.0203820669247472,
+          "max_drawdown": -0.006233907012674678,
+          "sharpe_rf0": 2.19538206922008,
+          "profit_factor": 0.8107228236376277,
+          "trades": 5,
+          "win_rate": 0.6,
+          "costs": 510.77617246218585,
+          "ending_equity": 1159083.4451828524,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": -0.12755436401123466,
+          "worst_trade": -4058.178193296541,
+          "worst_day": -0.003022018655844838,
+          "worst_month": -0.00022746592714129044,
+          "longest_losing_streak": 2,
+          "loss_probability": 0.4,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": 0.006671760137676452,
+            "trades": 0
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.0013248794775899686,
+            "trades": 2
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.0032151603139281004,
+            "trades": 2
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.005831073675353071,
+            "trades": 0
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": 0.006163424558431885,
+            "trades": 0
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": 0.004847090898949302,
+            "trades": 2
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.0016834954094573362,
+            "trades": 2
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.0031108617831094865,
+            "trades": 0
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.0018577815959583965,
+            "trades": 0
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.0037350549934529464,
+            "trades": 0
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.0038468163394660415,
+            "trades": 0
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.022371257386733845,
+            "trades": 5
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.0,
+            "trades": 1
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.002711887300136606,
+            "trades": 1
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.0035278561426299593,
+            "trades": 0
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.0035141124182851424,
+            "trades": 1
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": 0.0039172508735654255,
+            "trades": 2
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 993307.9740463899,
+          "terminal_p50": 1024435.7037417653,
+          "max_drawdown_p95": -0.02066148599911306,
+          "loss_probability": 0.5
+        },
+        "skips": {
+          "chase_limit": 3,
+          "already_held": 7,
+          "max_open_positions": 9
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 587.5997195202513,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 1175.1994390405025,
+            "net_return": 0.1751994390405025,
+            "trades": 0,
+            "costs": 0.0,
+            "max_drawdown": 0.0,
+            "profit_factor": null,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 11523.7555890079,
+            "net_return": 0.15237555890079002,
+            "trades": 28,
+            "costs": 468.8749791361598,
+            "max_drawdown": -0.010654780813669329,
+            "profit_factor": 0.5675293631119465,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 119104.70213515844,
+            "net_return": 0.19104702135158447,
+            "trades": 42,
+            "costs": 1070.3190183414956,
+            "max_drawdown": -0.006752638981790349,
+            "profit_factor": 1.5050747091528625,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1198529.8858514042,
+            "net_return": 0.1985298858514042,
+            "trades": 42,
+            "costs": 4871.820908438841,
+            "max_drawdown": -0.006939134527621071,
+            "profit_factor": 1.7395717342188963,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 500.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      },
+      {
+        "id": "etf_small_capital",
+        "family": "allocation",
+        "description": "Once a month, rank NIFTYBEES, GOLDBEES, SETFGOLD, ITBEES, PSUBNKBEES, PHARMABEES, and CONSUMBEES by 60-day return and hold the strongest positive one that one unit of cash can buy. Otherwise hold the liquid ETF when one unit fits, else cash.",
+        "needs_events": false,
+        "needs_financials": false,
+        "entry_signals": 66,
+        "gate": {
+          "pass": false,
+          "reasons": [
+            "validation_drawdown_worse_than_25pct",
+            "deflated_sharpe_below_95pct"
+          ],
+          "deflated_sharpe_probability": 0.18978306717716975,
+          "sharpe_haircut": 0.039692696045946406,
+          "trials": 9,
+          "walk_forward_windows": 17,
+          "walk_forward_positive_fraction": 0.6470588235294118,
+          "excess_observations": 1475
+        },
+        "validation": {
+          "net_return": 0.44381063946929666,
+          "cagr": 0.06476046834701776,
+          "max_drawdown": -0.5949181854070213,
+          "sharpe_rf0": 0.3776605149251213,
+          "profit_factor": 1.7022668133451309,
+          "trades": 46,
+          "win_rate": 0.4782608695652174,
+          "avg_trade_pnl": 13349.469241784323,
+          "costs": 92625.22368266885,
+          "ending_equity": 1418405.1942156903,
+          "benchmark_return": 1.2273627271805454,
+          "benchmark_relative_return": -0.7835520877112487,
+          "worst_trade": -151456.1300089059,
+          "worst_day": -0.10651460968156579,
+          "worst_month": -0.18290089415506794,
+          "longest_losing_streak": 4,
+          "loss_probability": 0.5217391304347826,
+          "starting_equity": 1000000.0
+        },
+        "validation_2020_inside_validation": {
+          "net_return": 0.37139371530911336,
+          "cagr": 0.37662201640833604,
+          "max_drawdown": -0.1524436071125449,
+          "sharpe_rf0": 1.3812564632878972,
+          "profit_factor": 2.5298702198878122,
+          "trades": 7,
+          "win_rate": 0.7142857142857143,
+          "costs": 10516.150856626618,
+          "ending_equity": 912103.2375270483,
+          "benchmark_return": 0.14769136055817778,
+          "benchmark_relative_return": 0.22370235475093558,
+          "worst_trade": -47768.14976577216,
+          "worst_day": -0.07520006081890251,
+          "worst_month": -0.038695049526914604,
+          "longest_losing_streak": 1,
+          "loss_probability": 0.2857142857142857,
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "sessions": 250
+        },
+        "walk_forward": [
+          {
+            "start": "2019-01-03",
+            "end": "2019-03-05",
+            "net_return": -0.029351761995031422,
+            "trades": 2
+          },
+          {
+            "start": "2019-03-06",
+            "end": "2019-05-10",
+            "net_return": -0.14207956463694948,
+            "trades": 2
+          },
+          {
+            "start": "2019-05-13",
+            "end": "2019-07-10",
+            "net_return": 0.07178035281436101,
+            "trades": 2
+          },
+          {
+            "start": "2019-07-11",
+            "end": "2019-09-12",
+            "net_return": 0.09169462541491469,
+            "trades": 1
+          },
+          {
+            "start": "2019-09-13",
+            "end": "2019-11-18",
+            "net_return": -0.004515841179765889,
+            "trades": 1
+          },
+          {
+            "start": "2019-11-19",
+            "end": "2020-01-16",
+            "net_return": -0.0074894066091052425,
+            "trades": 2
+          },
+          {
+            "start": "2020-01-17",
+            "end": "2020-03-18",
+            "net_return": -0.10248577213462473,
+            "trades": 2
+          },
+          {
+            "start": "2020-03-19",
+            "end": "2020-05-22",
+            "net_return": 0.16687220919398316,
+            "trades": 1
+          },
+          {
+            "start": "2020-05-26",
+            "end": "2020-07-22",
+            "net_return": 0.1088387710168095,
+            "trades": 2
+          },
+          {
+            "start": "2020-07-23",
+            "end": "2020-09-18",
+            "net_return": 0.030062653966863362,
+            "trades": 0
+          },
+          {
+            "start": "2020-09-21",
+            "end": "2020-11-19",
+            "net_return": 0.04318077994161329,
+            "trades": 1
+          },
+          {
+            "start": "2020-11-20",
+            "end": "2021-01-20",
+            "net_return": 0.3074991555079294,
+            "trades": 1
+          },
+          {
+            "start": "2021-01-21",
+            "end": "2021-03-23",
+            "net_return": 0.15278418306184616,
+            "trades": 0
+          },
+          {
+            "start": "2021-03-24",
+            "end": "2021-05-27",
+            "net_return": 0.12044094997208421,
+            "trades": 0
+          },
+          {
+            "start": "2021-05-28",
+            "end": "2021-07-27",
+            "net_return": 0.11021220413492583,
+            "trades": 2
+          },
+          {
+            "start": "2021-07-28",
+            "end": "2021-09-27",
+            "net_return": 0.21562630213367395,
+            "trades": 1
+          },
+          {
+            "start": "2021-09-28",
+            "end": "2021-11-29",
+            "net_return": -0.12129194900718399,
+            "trades": 1
+          }
+        ],
+        "bootstrap_validation_trades": {
+          "draws": 2000,
+          "seed": 7,
+          "terminal_p05": 816559.5311277886,
+          "terminal_p50": 1607246.437368044,
+          "max_drawdown_p95": -0.513266102649415,
+          "loss_probability": 0.5217391304347826
+        },
+        "skips": {
+          "carried_cannot_sell": 4
+        },
+        "capital_grid": [
+          {
+            "starting_equity": 500.0,
+            "ending_equity": 1.9698469511493775,
+            "net_return": -0.9959922244461962,
+            "trades": 28,
+            "costs": 462.1274483901339,
+            "max_drawdown": -0.9966645807493761,
+            "profit_factor": 0.09292364320821443,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000.0,
+            "ending_equity": 189.58872022577103,
+            "net_return": -0.8071350066677878,
+            "trades": 45,
+            "costs": 768.8963095666064,
+            "max_drawdown": -0.8773238294831907,
+            "profit_factor": 0.25492017657208854,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 10000.0,
+            "ending_equity": 12974.367992866803,
+            "net_return": 0.3206184571691362,
+            "trades": 46,
+            "costs": 1612.125144809961,
+            "max_drawdown": -0.6127256691098214,
+            "profit_factor": 1.5368977172657767,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 100000.0,
+            "ending_equity": 140734.3700359796,
+            "net_return": 0.4325510201569214,
+            "trades": 46,
+            "costs": 9885.234182714586,
+            "max_drawdown": -0.5965227586633592,
+            "profit_factor": 1.687070583028401,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          },
+          {
+            "starting_equity": 1000000.0,
+            "ending_equity": 1418405.1942156903,
+            "net_return": 0.44381063946929666,
+            "trades": 46,
+            "costs": 92625.22368266885,
+            "max_drawdown": -0.5949181854070213,
+            "profit_factor": 1.7022668133451309,
+            "copied_from_gate_capital_because_there_were_no_entries": false
+          }
+        ],
+        "minimum_capital_ending_above_start": 10000.0,
+        "minimum_capital_note": "Smallest tested capital whose validation ending equity is above the start. This is not a gate pass.",
+        "validation_liquid_fund": {
+          "net_return": 0.17519943904050272,
+          "max_drawdown": 0.0,
+          "sessions": 1482,
+          "start": "2016-01-01",
+          "end": "2021-12-31"
+        },
+        "validation_nifty_price_index": {
+          "net_return": 1.2273627271805454,
+          "max_drawdown": -0.38439852452742096,
+          "sessions": 1476,
+          "start": "2016-01-04",
+          "end": "2021-12-31",
+          "start_close": 7791.2998046875,
+          "end_close": 17354.05078125
+        },
+        "test_period_omitted": true
+      }
+    ],
+    "passers_including_test": []
+  },
+  "fallback": {
+    "rule": "Previous session Nifty close above the 200-day average: hold whole NIFTYBEES units. Otherwise hold whole LIQUIDBEES units. Switch only when that state changes. Residual cash that cannot buy one unit stays cash. A mutual-fund liquid SIP can hold that residual; this study does not invent an SIP return.",
+    "selected_because": "Owner instruction. It is the default allocator when the stock gate enables nothing. It was not chosen by comparing it with the candidates.",
+    "stock_gate_enabled": [],
+    "new_ideas_enabled": [],
+    "default_because_stock_gate_empty": true,
+    "would_pass_the_same_hurdles_at_one_trial": {
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "deflated_sharpe_probability": 0.9003720045995511,
+      "sharpe_haircut": 0.0,
+      "trials": 1,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "excess_observations": 1475
+    },
+    "validation_at_gate_capital": {
+      "net_return": 0.6082598409626756,
+      "cagr": 0.08456462521491881,
+      "max_drawdown": -0.21897047436252237,
+      "sharpe_rf0": 0.7873038382238913,
+      "profit_factor": 0.8768642461378889,
+      "trades": 51,
+      "win_rate": 0.09803921568627451,
+      "avg_trade_pnl": -836.1922355507359,
+      "costs": 114534.63255382188,
+      "ending_equity": 1605245.234925267,
+      "benchmark_return": 1.2273627271805454,
+      "benchmark_relative_return": -0.6191028862178698,
+      "worst_trade": -25557.62689819408,
+      "worst_day": -0.05574199033843519,
+      "worst_month": -0.08018901262661493,
+      "longest_losing_streak": 21,
+      "loss_probability": 0.9019607843137255,
+      "starting_equity": 1000000.0
+    },
+    "validation_open_position": {
+      "open_symbol": "NIFTYBEES.NS",
+      "open_qty": 8548,
+      "residual_cash": 16.372315403833362,
+      "ending_equity": 1605245.234925267
+    },
+    "validation_by_capital": [
+      {
+        "starting_equity": 500.0,
+        "ending_equity": 199.73324584039062,
+        "net_return": -0.6005335083192187,
+        "trades": 25,
+        "costs": 413.3275485847884,
+        "max_drawdown": -0.7477173359168164,
+        "profit_factor": 0.10040499220808759,
+        "open_symbol": "NIFTYBEES.NS",
+        "open_qty": 1,
+        "residual_cash": 11.943252554257812
+      },
+      {
+        "starting_equity": 1000.0,
+        "ending_equity": 1031.8938363481216,
+        "net_return": 0.031893836348121596,
+        "trades": 26,
+        "costs": 460.3072287653667,
+        "max_drawdown": -0.36759093392442277,
+        "profit_factor": 0.33367609400900067,
+        "open_symbol": "NIFTYBEES.NS",
+        "open_qty": 5,
+        "residual_cash": 92.94386991745743
+      },
+      {
+        "starting_equity": 10000.0,
+        "ending_equity": 14759.873422037506,
+        "net_return": 0.4784865576451214,
+        "trades": 51,
+        "costs": 1879.2010808979487,
+        "max_drawdown": -0.2480568150371868,
+        "profit_factor": 0.7066620900733391,
+        "open_symbol": "NIFTYBEES.NS",
+        "open_qty": 78,
+        "residual_cash": 112.25394571914781
+      },
+      {
+        "starting_equity": 100000.0,
+        "ending_equity": 159348.7267942029,
+        "net_return": 0.5964557599805904,
+        "trades": 51,
+        "costs": 12122.669046379839,
+        "max_drawdown": -0.2214319891390939,
+        "profit_factor": 0.8592419367865607,
+        "open_symbol": "NIFTYBEES.NS",
+        "open_qty": 848,
+        "residual_cash": 102.81248756227028
+      },
+      {
+        "starting_equity": 1000000.0,
+        "ending_equity": 1605245.234925267,
+        "net_return": 0.6082598409626756,
+        "trades": 51,
+        "costs": 114534.63255382188,
+        "max_drawdown": -0.21897047436252237,
+        "profit_factor": 0.8768642461378889,
+        "open_symbol": "NIFTYBEES.NS",
+        "open_qty": 8548,
+        "residual_cash": 16.372315403833362
+      }
+    ],
+    "tradeable_etf_path": {
+      "start": "2009-01-02",
+      "end": "2026-10-19",
+      "note": "NIFTYBEES and LIQUIDBEES history in this cache starts in 2009. The 2007 Nifty path below has no ETF and no costs. The post-2021 portion is the pre-registered rule's path, not a selection input.",
+      "by_capital": [
+        {
+          "starting_equity": 500.0,
+          "ending_equity": 197.8916774289661,
+          "net_return": -0.6042166451420679,
+          "trades": 48,
+          "costs": 804.84489783032,
+          "max_drawdown": -0.8609023240136713,
+          "profit_factor": 0.5722609522878462,
+          "open_symbol": null,
+          "open_qty": 0,
+          "residual_cash": 197.8916774289661
+        },
+        {
+          "starting_equity": 1000.0,
+          "ending_equity": 668.9386370420007,
+          "net_return": -0.33106136295799937,
+          "trades": 86,
+          "costs": 1528.9605357208102,
+          "max_drawdown": -0.6615287825390649,
+          "profit_factor": 0.7715254196697994,
+          "open_symbol": null,
+          "open_qty": 0,
+          "residual_cash": 668.9386370420007
+        },
+        {
+          "starting_equity": 1000000.0,
+          "ending_equity": 2665706.2822396606,
+          "net_return": 1.6657062822396607,
+          "trades": 139,
+          "costs": 541531.1535528194,
+          "max_drawdown": -0.2777855407578128,
+          "profit_factor": 1.7383726344584705,
+          "open_symbol": "LIQUIDBEES.NS",
+          "open_qty": 2665,
+          "residual_cash": 732.9582650513903
+        }
+      ],
+      "position_at_last_session": {
+        "500": {
+          "open_symbol": null,
+          "open_qty": 0,
+          "residual_cash": 197.8916774289661,
+          "ending_equity": 197.8916774289661
+        },
+        "1000": {
+          "open_symbol": null,
+          "open_qty": 0,
+          "residual_cash": 668.9386370420007,
+          "ending_equity": 668.9386370420007
+        },
+        "1000000": {
+          "open_symbol": "LIQUIDBEES.NS",
+          "open_qty": 2665,
+          "residual_cash": 732.9582650513903,
+          "ending_equity": 2665706.2822396606
+        }
+      }
+    },
+    "index_point_path_from_2007": {
+      "start": "2007-09-17",
+      "end": "2026-10-19",
+      "sessions": 4683,
+      "sessions_in_the_index": 3193,
+      "starting_equity": 1000000.0,
+      "ending_equity": 3617305.786532045,
+      "net_return": 2.617305786532045,
+      "max_drawdown": -0.19740918691304965,
+      "costs": 0.0,
+      "note": "Nifty price-index points when the previous close is above the 200-day average, otherwise the observed liquid-fund yield, otherwise unchanged cash. No ETF, no costs, no whole-unit constraint."
+    },
+    "nifty_price_index": {
+      "from_2007_09_17": {
+        "net_return": 4.092487672246615,
+        "max_drawdown": -0.5985591399335757,
+        "sessions": 4683,
+        "start": "2007-09-17",
+        "end": "2026-10-19",
+        "start_close": 4494.64990234375,
+        "end_close": 22888.94921875
+      },
+      "validation": {
+        "net_return": 1.2273627271805454,
+        "max_drawdown": -0.38439852452742096,
+        "sessions": 1476,
+        "start": "2016-01-04",
+        "end": "2021-12-31",
+        "start_close": 7791.2998046875,
+        "end_close": 17354.05078125
+      },
+      "from_2022": {
+        "net_return": 0.29861226693355913,
+        "max_drawdown": -0.1646593406030693,
+        "sessions": 1184,
+        "start": "2022-01-03",
+        "end": "2026-10-19",
+        "start_close": 17625.69921875,
+        "end_close": 22888.94921875
+      }
+    },
+    "nifty_tri": {
+      "validation": {
+        "start": "2016-01-01",
+        "end": "2021-12-31",
+        "sessions": 1486,
+        "start_level": 10598.0,
+        "end_level": 24908.71,
+        "net_return": 1.3503217588224192,
+        "max_drawdown": -0.38265399051940385
+      },
+      "from_2007_09_17": {
+        "start": "2007-09-17",
+        "end": "2026-10-19",
+        "sessions": 4729,
+        "start_level": 5454.74,
+        "end_level": 34787.78,
+        "net_return": 5.377532201351485,
+        "max_drawdown": -0.5949516478714204
+      },
+      "from_2022": {
+        "start": "2022-01-03",
+        "end": "2026-10-19",
+        "sessions": 1189,
+        "start_level": 25298.63,
+        "end_level": 34787.78,
+        "net_return": 0.37508552834679176,
+        "max_drawdown": -0.1584248767127875
+      },
+      "ntr_validation": {
+        "start": "2016-01-01",
+        "end": "2021-12-31",
+        "sessions": 1486,
+        "start_level": 10061.72,
+        "end_level": 22763.01,
+        "net_return": 1.2623378507849554,
+        "max_drawdown": -0.3826542861244193
+      }
+    },
+    "fresh_account_at_last_close": {
+      "500": {
+        "available": true,
+        "asof": "2026-10-19",
+        "nifty_close": 22888.94921875,
+        "dma200": 24174.482998046875,
+        "above_dma200": false,
+        "target": "LIQUIDBEES.NS",
+        "target_last_close": 999.989990234375,
+        "starting_equity": 500.0,
+        "quantity": 0,
+        "residual_cash": 500.0,
+        "niftybees_last_close": 261.20001220703125,
+        "liquidbees_last_close": 999.989990234375,
+        "liquidbees_units_this_equity_could_buy": 0,
+        "price_is": "last close, indicative, not a simulated fill"
+      },
+      "1000": {
+        "available": true,
+        "asof": "2026-10-19",
+        "nifty_close": 22888.94921875,
+        "dma200": 24174.482998046875,
+        "above_dma200": false,
+        "target": "LIQUIDBEES.NS",
+        "target_last_close": 999.989990234375,
+        "starting_equity": 1000.0,
+        "quantity": 0,
+        "residual_cash": 1000.0,
+        "niftybees_last_close": 261.20001220703125,
+        "liquidbees_last_close": 999.989990234375,
+        "liquidbees_units_this_equity_could_buy": 0,
+        "price_is": "last close, indicative, not a simulated fill"
+      }
+    },
+    "cost_schedule": "india_equity_delivery_2026_04",
+    "cost_note": "ETF trades were charged the equity-delivery schedule, including 0.1% STT on each side and \u20b915.93 DP on each sell. That is harsher than an ETF-specific STT."
+  },
+  "paid_data_still_required": [
+    {
+      "gap": "Point-in-time Nifty 200 and Nifty 500 membership from 2006 through the first archived constituent file.",
+      "free_source_tried": "Wayback Machine copies of niftyindices.com IndexConstituent files, and the current nsearchives lists.",
+      "what_remains": "The earliest archived Nifty 200 constituent file captured here is after the validation window opens, and there is no continuous file back to 2006. The seven-candidate rerun still uses the current Nifty 200 list. Survivorship remains.",
+      "vendor": "NSE Indices historical constituent service, CMIE Prowess, Capitaline, or Bloomberg.",
+      "cost": "A public price was not retrieved in this run."
+    },
+    {
+      "gap": "Security renames, so a corporate action under an old symbol adjusts the current symbol.",
+      "free_source_tried": "NSE yearly corporate-action CSV. The symbol column is the symbol on the ex-date.",
+      "what_remains": "The corporate-action symbol is the symbol on that day. A later rename does not inherit the factor. No rename map was invented.",
+      "vendor": "CMIE Prowess, Capitaline, or Bloomberg security master.",
+      "cost": "A public price was not retrieved in this run."
+    },
+    {
+      "gap": "Balance-sheet debt and cash-flow history. Legacy HTML pages parsed here have revenue, net profit, and EPS only.",
+      "free_source_tried": "NSE XBRL from 2018-05-25 and the older NSE results HTML archive.",
+      "what_remains": "Merged statements 7848. Debt figures 0. Cash-flow figures 261.",
+      "vendor": "CMIE Prowess, Capitaline, or Bloomberg.",
+      "cost": "A public price was not retrieved in this run."
+    },
+    {
+      "gap": "NIFTYBEES cash distributions. The index TRI was retrieved; the ETF dividend file has no rows.",
+      "free_source_tried": "Yahoo dividends for NIFTYBEES, saved earlier, and the Nifty Indices TRI endpoint.",
+      "what_remains": "The tradeable ETF backtest does not credit a NIFTYBEES dividend.",
+      "vendor": "The AMC distribution history, or CMIE Prowess / Bloomberg.",
+      "cost": "A public price was not retrieved in this run."
+    },
+    {
+      "gap": "BSE corporate announcements.",
+      "free_source_tried": "BSE AnnSubCategoryGetData returned HTTP 403 on the earlier run. It was not retried into this tape.",
+      "what_remains": "No BSE rows were added.",
+      "vendor": "BSE, if the public endpoint accepts the caller, or a paid filing vendor.",
+      "cost": "A public price was not retrieved in this run."
+    }
+  ],
+  "guarantee": "None. A passing gate is a historical measurement on this sample, not a promise of future profit.",
+  "allocation_book": "The allocation book keeps a holding when that instrument is still the first listed target with a bar. Residual cash below the price of one more unit does not close it, and a session with no bar for the listed targets does not force a sale. A held ETF with no print that session is marked at its previous close. CONSUMBEES has no Yahoo bar on 149 Nifty sessions inside its own span. NIFTYBEES has no Yahoo bar on 2025-10-24. That day's NSE UDiFF bhavcopy close was 291.04 and was not substituted. An earlier pass sold and rebought the same ETF whenever residual cash could not buy another unit. Those figures were discarded. The original seven and the five stock ideas were not rerun.",
+  "etf_bar_repairs": {
+    "bars": [
+      {
+        "day": "2019-12-19",
+        "replaced": true,
+        "vendor_close": 32.95100021362305,
+        "bhavcopy_open": 331.63,
+        "bhavcopy_high": 331.75,
+        "bhavcopy_low": 327.34,
+        "bhavcopy_close": 329.51,
+        "median_close": 327.6340026855469,
+        "symbol": "BANKBEES.NS"
+      },
+      {
+        "day": "2019-12-20",
+        "replaced": true,
+        "vendor_close": 33.090999603271484,
+        "bhavcopy_open": 329.55,
+        "bhavcopy_high": 331.55,
+        "bhavcopy_low": 329.45,
+        "bhavcopy_close": 330.91,
+        "median_close": 327.760009765625,
+        "symbol": "BANKBEES.NS"
+      },
+      {
+        "day": "2019-12-19",
+        "replaced": true,
+        "vendor_close": 2.7720000743865967,
+        "bhavcopy_open": 32.9,
+        "bhavcopy_high": 32.9,
+        "bhavcopy_low": 27.5,
+        "bhavcopy_close": 27.72,
+        "median_close": 27.75,
+        "symbol": "PSUBNKBEES.NS"
+      },
+      {
+        "day": "2019-12-20",
+        "replaced": true,
+        "vendor_close": 2.8299999237060547,
+        "bhavcopy_open": 29.7,
+        "bhavcopy_high": 29.9,
+        "bhavcopy_low": 27.9,
+        "bhavcopy_close": 28.3,
+        "median_close": 27.75,
+        "symbol": "PSUBNKBEES.NS"
+      },
+      {
+        "day": "2019-12-19",
+        "replaced": true,
+        "vendor_close": 0.33550000190734863,
+        "bhavcopy_open": 30.2,
+        "bhavcopy_high": 36.3,
+        "bhavcopy_low": 30.1,
+        "bhavcopy_close": 33.55,
+        "median_close": 33.50299835205078,
+        "symbol": "GOLDBEES.NS"
+      },
+      {
+        "day": "2019-12-20",
+        "replaced": true,
+        "vendor_close": 0.33649998903274536,
+        "bhavcopy_open": 33.8,
+        "bhavcopy_high": 33.9,
+        "bhavcopy_low": 33.55,
+        "bhavcopy_close": 33.65,
+        "median_close": 33.59600067138672,
+        "symbol": "GOLDBEES.NS"
+      },
+      {
+        "day": "2022-01-06",
+        "replaced": true,
+        "vendor_close": 0.4235000014305115,
+        "bhavcopy_open": 42.65,
+        "bhavcopy_high": 42.65,
+        "bhavcopy_low": 42.05,
+        "bhavcopy_close": 42.35,
+        "median_close": 42.439998626708984,
+        "symbol": "SETFGOLD.NS"
+      },
+      {
+        "day": "2022-01-07",
+        "replaced": true,
+        "vendor_close": 0.42149999737739563,
+        "bhavcopy_open": 44.9,
+        "bhavcopy_high": 44.9,
+        "bhavcopy_low": 42.05,
+        "bhavcopy_close": 42.15,
+        "median_close": 42.470001220703125,
+        "symbol": "SETFGOLD.NS"
+      },
+      {
+        "day": "2019-12-19",
+        "replaced": true,
+        "vendor_close": 13.020000457763672,
+        "bhavcopy_open": 129.2,
+        "bhavcopy_high": 130.33,
+        "bhavcopy_low": 129.05,
+        "bhavcopy_close": 130.2,
+        "median_close": 128.61599731445312,
+        "symbol": "NIFTYBEES.NS"
+      },
+      {
+        "day": "2019-12-20",
+        "replaced": true,
+        "vendor_close": 13.034000396728516,
+        "bhavcopy_open": 134.95,
+        "bhavcopy_high": 134.95,
+        "bhavcopy_low": 129.78,
+        "bhavcopy_close": 130.34,
+        "median_close": 128.69000244140625,
+        "symbol": "NIFTYBEES.NS"
+      }
+    ],
+    "bhavcopy": [
+      {
+        "day": "2019-12-19",
+        "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/DEC/cm19DEC2019bhav.csv.zip",
+        "rows": 1501
+      },
+      {
+        "day": "2019-12-20",
+        "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/DEC/cm20DEC2019bhav.csv.zip",
+        "rows": 1500
+      },
+      {
+        "day": "2022-01-06",
+        "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JAN/cm06JAN2022bhav.csv.zip",
+        "rows": 1687
+      },
+      {
+        "day": "2022-01-07",
+        "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JAN/cm07JAN2022bhav.csv.zip",
+        "rows": 1683
+      }
+    ]
+  }
+}
