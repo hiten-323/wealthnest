@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-17T18:24:04.650268+05:30",
+  "id": "close_near_high_next_open",
+  "threshold": 0.95,
+  "trials": 778,
+  "prior_trials": 777,
+  "new_trials": 1,
+  "gate_relaxed": false,
+  "orders_sent": false,
+  "enabled": [],
+  "pass": false,
+  "reasons": [
+    "validation_profit_factor_not_above_1_3",
+    "validation_expectancy_not_positive",
+    "deflated_sharpe_below_95pct"
+  ],
+  "trades": 1177,
+  "hit_rate": 0.37638062871707734,
+  "profit_factor": 0.6252704307172553,
+  "avg_trade_pnl": -56.602699163142766,
+  "avg_trade_pct": -0.003739513279524214,
+  "net_return": 0.2797614642430659,
+  "max_drawdown": -0.010542498780579335,
+  "walk_forward_windows": 17,
+  "walk_forward_positive_fraction": 1.0,
+  "deflated_sharpe_probability": 1.6707701888662996e-10,
+  "cost_model": "india_equity_intraday_2026_04",
+  "holdout": {
+    "trades": 182,
+    "hit_rate": 0.4230769230769231,
+    "avg_trade_pnl": -2.360855976773274,
+    "profit_factor": 0.6467089167930244,
+    "pass": false
+  },
+  "tickets": {
+    "500": {
+      "trades": 251,
+      "avg_trade_pnl": -1.241174240694287,
+      "hit_rate": 0.35856573705179284
+    },
+    "25000": {
+      "trades": 1035,
+      "avg_trade_pnl": -23.663435339230617,
+      "hit_rate": 0.3719806763285024
+    }
+  },
+  "note": "The signal is a close at least 95% of that bar's high, known at the close. The buy is the next open and the sell is that session's close. One liquid EQ name per day, the highest signal-day turnover. Costs are the intraday square-off schedule. This is one new trial on top of 777."
+}

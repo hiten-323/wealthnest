@@ -1,0 +1,56 @@
+# Evidence confluence
+
+Generated 2026-10-20T13:55:12.120614+05:30.
+
+Trials counted toward deflated Sharpe: 18.
+Enabled for paper: [].
+Test window used: False. The cash bhavcopy cache ends 2021-12-31. The untouched window from 2022-01-01 was not loaded.
+
+The gate is the unchanged 2016–2021 hurdle at ₹10,00,000 with the ₹15.93 DP schedule. A zero-DP column is a cost sensitivity and is not a trial. Rules built only on the current Nifty 200 filing cache are marked not enableable.
+
+## Results
+
+- `delivery_spike` enableable: FAIL validation_profit_factor_not_above_1_3, deflated_sharpe_below_95pct. Signals 103232. Trades 1520. Hit rate 0.447368. Avg win 1610.520146. Avg loss -1235.770019. Net 0.213345. PF 1.055014. Max DD -0.049973. DSR p 0.077614. Walk-forward 17 windows, positive 0.705882. Under ₹50 entries 18895, under ₹20 7591. DP-off net 0.244654.
+- `low_vol_tilt` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_positive_fraction_below_60pct, deflated_sharpe_below_95pct. Signals 430023. Trades 1049. Hit rate 0.392755. Avg win 977.710786. Avg loss -1005.979119. Net -0.092245. PF 0.628607. Max DD -0.101341. DSR p 0.000000. Walk-forward 17 windows, positive 0.588235. Under ₹50 entries 24607, under ₹20 6046. DP-off net -0.087624.
+- `relative_strength` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_stitched_net_not_positive, deflated_sharpe_below_95pct. Signals 600051. Trades 729. Hit rate 0.410151. Avg win 1189.983006. Avg loss -1351.658682. Net -0.078472. PF 0.612176. Max DD -0.110758. DSR p 0.000000. Walk-forward 17 windows, positive 0.705882. Under ₹50 entries 86365, under ₹20 29719. DP-off net -0.090432.
+- `sector_top` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_positive_fraction_below_60pct, deflated_sharpe_below_95pct. Signals 9595. Trades 327. Hit rate 0.379205. Avg win 1369.642470. Avg loss -1785.307259. Net -0.034728. PF 0.468619. Max DD -0.112799. DSR p 0.000000. Walk-forward 17 windows, positive 0.588235. Under ₹50 entries 440, under ₹20 48. DP-off net -0.034497.
+- `promoter_open_market_bhav` enableable: FAIL validation_profit_factor_not_above_1_3, deflated_sharpe_below_95pct. Signals 1008. Trades 580. Hit rate 0.494828. Avg win 1648.102629. Avg loss -1339.016152. Net 0.256165. PF 1.205626. Max DD -0.019368. DSR p 0.281950. Walk-forward 17 windows, positive 0.823529. Under ₹50 entries 200, under ₹20 40. DP-off net 0.266782.
+- `rs_avoid_calendar` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_stitched_net_not_positive, deflated_sharpe_below_95pct. Signals 597672. Trades 707. Hit rate 0.407355. Avg win 1140.161817. Avg loss -1350.815753. Net -0.090357. PF 0.580161. Max DD -0.110931. DSR p 0.000000. Walk-forward 17 windows, positive 0.705882. Under ₹50 entries 85990, under ₹20 29597. DP-off net -0.077635.
+- `confluence_min_4` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_positive_fraction_below_60pct, walk_forward_stitched_net_not_positive, deflated_sharpe_below_95pct. Signals 1405. Trades 403. Hit rate 0.384615. Avg win 1581.218893. Avg loss -1877.534459. Net -0.069119. PF 0.526361. Max DD -0.101722. DSR p 0.000000. Walk-forward 17 windows, positive 0.529412. Under ₹50 entries 4, under ₹20 4. DP-off net -0.065951.
+- `confluence_min_5` enableable: FAIL validation_trades_below_30, validation_profit_factor_not_above_1_3, deflated_sharpe_below_95pct. Signals 5. Trades 5. Hit rate 0.400000. Avg win 4013.173436. Avg loss -2266.169921. Net 0.176243. PF 1.180604. Max DD -0.003270. DSR p 0.044705. Walk-forward 17 windows, positive 0.941176. Under ₹50 entries 0, under ₹20 0. DP-off net 0.176325.
+- `confluence_min_6` enableable: FAIL validation_trades_below_30, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct. Signals 0. Trades 0. Hit rate n/a. Avg win n/a. Avg loss n/a. Net 0.175199. PF n/a. Max DD 0.000000. DSR p 0.000181. Walk-forward 17 windows, positive 0.941176. Under ₹50 entries 0, under ₹20 0. DP-off net 0.175199.
+- `confluence_min_4_fixed_stop` enableable: FAIL validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct. Signals 1405. Trades 173. Hit rate 0.277457. Avg win 3905.426142. Avg loss -2514.251459. Net 0.022662. PF 0.596473. Max DD -0.103787. DSR p 0.000248. Walk-forward 17 windows, positive 0.647059. Under ₹50 entries 4, under ₹20 4. DP-off net 0.023961.
+- `confluence_min_4_no_partial` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_positive_fraction_below_60pct, walk_forward_stitched_net_not_positive, deflated_sharpe_below_95pct. Signals 1405. Trades 315. Hit rate 0.292063. Avg win 2511.350575. Avg loss -2056.431800. Net -0.079691. PF 0.503821. Max DD -0.103349. DSR p 0.000000. Walk-forward 17 windows, positive 0.529412. Under ₹50 entries 4, under ₹20 4. DP-off net -0.077856.
+- `confluence_min_4_time15` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, walk_forward_positive_fraction_below_60pct, walk_forward_stitched_net_not_positive, deflated_sharpe_below_95pct. Signals 1405. Trades 433. Hit rate 0.378753. Avg win 1626.718847. Avg loss -1832.058023. Net -0.073653. PF 0.541333. Max DD -0.103276. DSR p 0.000000. Walk-forward 17 windows, positive 0.470588. Under ₹50 entries 4, under ₹20 4. DP-off net -0.072107.
+- `lowprice_breakout_nifty` enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct. Signals 4467. Trades 442. Hit rate 0.418552. Avg win 2161.523824. Avg loss -2192.774365. Net -0.015084. PF 0.709585. Max DD -0.101483. DSR p 0.000003. Walk-forward 17 windows, positive 0.647059. Under ₹50 entries 4465, under ₹20 1535. DP-off net -0.010709.
+- `lowprice_promoter_open_market` enableable: FAIL validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct. Signals 200. Trades 151. Hit rate 0.443709. Avg win 1670.799986. Avg loss -1463.130034. Net 0.164292. PF 0.910829. Max DD -0.012744. DSR p 0.013940. Walk-forward 17 windows, positive 0.823529. Under ₹50 entries 200, under ₹20 40. DP-off net 0.166896.
+- `lowprice_ensemble_agree` enableable: FAIL validation_trades_below_30, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct. Signals 5. Trades 5. Hit rate 0.400000. Avg win 2767.683305. Avg loss -2623.059062. Net 0.172801. PF 0.703424. Max DD -0.002604. DSR p 0.012924. Walk-forward 17 windows, positive 0.941176. Under ₹50 entries 5, under ₹20 1. DP-off net 0.172889.
+- `buyback_announcement` not enableable: FAIL validation_trades_below_30, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct, survivorship_universe_not_enableable. Signals 28. Trades 21. Hit rate 0.190476. Avg win 1463.830781. Avg loss -1184.076817. Net 0.158659. PF 0.290885. Max DD -0.005316. DSR p 0.000090. Walk-forward 17 windows, positive 0.941176. Under ₹50 entries 2, under ₹20 0. DP-off net 0.159035.
+- `earnings_consistency` not enableable: FAIL validation_profit_factor_not_above_1_3, deflated_sharpe_below_95pct, survivorship_universe_not_enableable. Signals 113. Trades 78. Hit rate 0.474359. Avg win 1944.180241. Avg loss -1746.313720. Net 0.173871. PF 1.004690. Max DD -0.014918. DSR p 0.028556. Walk-forward 17 windows, positive 0.764706. Under ₹50 entries 2, under ₹20 0. DP-off net 0.175191.
+- `rs_avoid_results` not enableable: FAIL validation_net_not_positive, validation_profit_factor_not_above_1_3, validation_expectancy_not_positive, deflated_sharpe_below_95pct, survivorship_universe_not_enableable. Signals 79254. Trades 912. Hit rate 0.407895. Avg win 1510.026520. Avg loss -1478.038827. Net -0.097362. PF 0.703798. Max DD -0.110073. DSR p 0.000000. Walk-forward 17 windows, positive 0.647059. Under ₹50 entries 2743, under ₹20 672. DP-off net -0.088135.
+
+Liquid-fund book over the same sessions: net 0.175199, trades 0.
+Nifty price index over the validation sessions: net 1.227363.
+
+## What was not tested
+
+- bulk_and_block: NSE historical bulk-deals and block-deals for 04-Jan-2021 to 08-Jan-2021 returned HTTP 200 and an HTML shell, not deals. The current snapshot endpoint is one session (19 Oct 2026). BSE BulkDeal returned HTTP 403. No institutional-buyer trial was run.
+- amc_portfolios: AMFI monthly-portfolio page returned HTTP 404. portal amjan2016repo.xls returned HTTP 404. No scheme-count trial was run.
+- shareholding_pattern: NSE corporate-share-holdings for INFY returned HTTP 404. No MF/DII/FII holding-change trial was run.
+- news_sentiment: No point-in-time sentiment source was available. No sentiment trial was run.
+- analyst_estimates: No point-in-time estimate or upgrade file was available. Analyst-meet announcements are not estimate changes. No upgrade trial was run.
+- pledge_reduction: Pledge blurbs do not say whether the encumbrance was created or released. No pledge-reduction trial was run.
+- fii_dii_cash: fiidiiTradeReact returns the latest cash session only. fo/fii_stats XLS files are FII derivatives statistics, not cash-market DII flow, and were not used as a trial.
+- surveillance_lists: ASM/GSM history was not retrieved. BE, BZ, BL, and BT on that day's bhavcopy are excluded. Names that stayed in EQ are not.
+- circuits: The bhavcopy has no price band. A 20% gap and a one-price bar are the book's existing proxy, not an official circuit.
+- open_market_buyback: Most buyback blurbs do not say open market or tender. The rule is the announcement, not a confirmed open-market buyback.
+- sector_gap: Nifty 200 membership files used for industry are 13 Nov 2017, 13 Jan 2018, 15 Mar 2018, and 2 Feb 2019. Nothing before the first file, and no file between Feb 2019 and the validation end. Later files are after 2021 and were not used.
+
+## Coverage
+
+Bhavcopy rows 2830640, symbols 2495. Delivery files 1523.
+Promoter notes: {"pit_rows": 258364, "json_only": 6311, "xbrl_cached": 1412, "xbrl_uncached_omitted": 13731, "xbrl_unparsed": 0, "qualified": 1906, "sast_rows": 29341, "sast_pdf_read": 557, "sast_pdf_rejected": 1324, "missing_market_cap": 2132}.
+Buyback notes: {"files": 200, "equity_buyback_blurbs": 175, "symbols": 33}.
+Earnings notes: {"statements": 2026, "first_published": "2018-05-25T11:16:58+05:30", "last_published": "2021-11-27T13:41:36+05:30", "symbols": 156, "with_revenue": 2026, "with_debt": 0, "with_cash_flow": 261, "loaded": true, "streak_signals": 129, "symbols_with_a_streak": 73}.
+Results filings: {"filings": 3898}.
+Membership snapshots: [{"asof": "2017-11-13", "names": 201}, {"asof": "2018-01-13", "names": 201}, {"asof": "2018-03-15", "names": 201}, {"asof": "2019-02-02", "names": 201}].
