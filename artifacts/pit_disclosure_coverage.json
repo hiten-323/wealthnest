@@ -1,0 +1,18 @@
+{
+  "status": "tested",
+  "source": "NSE PIT disclosure JSON on disk",
+  "rows_labelled": 268084,
+  "rows_rejected": 0,
+  "priced_in_unknown": 268084,
+  "by_year": {
+    "2015": 3729,
+    "2016": 45609,
+    "2017": 56841,
+    "2018": 58542,
+    "2019": 38371,
+    "2020": 30667,
+    "2021": 34325
+  },
+  "announcement_corpus": "not_on_this_machine",
+  "note": "Every cached PIT row received a record. Corporate-announcement files are not in this cache, so those filings were not labelled."
+}
