@@ -1,0 +1,3846 @@
+{
+  "generated_at": "2026-11-16T00:24:52.149892+05:30",
+  "symbols": [
+    "BAJFINANCE",
+    "BHARTIARTL",
+    "ICICIBANK"
+  ],
+  "sessions": 3050,
+  "first_session": "2014-07-01",
+  "last_session": "2026-11-13",
+  "holdout_sessions": 1200,
+  "tried": 40,
+  "passed": 0,
+  "enabled": [],
+  "trials": 777,
+  "prior_trials": 737,
+  "new_trials": 40,
+  "gate_relaxed": false,
+  "orders_sent": false,
+  "brokerage_inr": 0.0,
+  "dp_inr": 15.93,
+  "cost_model": "india_equity_delivery_2026_04",
+  "min_trades": 30,
+  "buy_and_hold": {
+    "BAJFINANCE": {
+      "validation": {
+        "dropped_jumps": 2,
+        "price_multiple": 14.608668110941927,
+        "tickets": {
+          "500": {
+            "qty": 0,
+            "pnl": null,
+            "tax": null,
+            "net": null
+          },
+          "25000": {
+            "qty": 4,
+            "pnl": 326812.53583170916,
+            "tax": 50982.75558974663,
+            "net": 275829.7802419625,
+            "net_pct": 11.454132845940146,
+            "costs": 408.96779421948514
+          }
+        }
+      },
+      "holdout": {
+        "dropped_jumps": 1,
+        "price_multiple": 1.5390948603428616,
+        "tickets": {
+          "500": {
+            "qty": 0,
+            "pnl": null,
+            "tax": null,
+            "net": null
+          },
+          "25000": {
+            "qty": 3,
+            "pnl": 11169.18784366865,
+            "tax": 2323.191071483079,
+            "net": 8845.99677218557,
+            "net_pct": 0.42245203851619617,
+            "costs": 74.18071703885933
+          }
+        }
+      }
+    },
+    "BHARTIARTL": {
+      "validation": {
+        "dropped_jumps": 0,
+        "price_multiple": 2.0082232011747303,
+        "tickets": {
+          "500": {
+            "qty": 1,
+            "pnl": 324.9879475529212,
+            "tax": 50.698119818255705,
+            "net": 274.2898277346655,
+            "net_pct": 0.8062890400448632,
+            "costs": 17.04167785236077
+          },
+          "25000": {
+            "qty": 73,
+            "pnl": 24871.080171363254,
+            "tax": 3879.8885067326673,
+            "net": 20991.191664630587,
+            "net_pct": 0.8452696753936144,
+            "costs": 97.08248322233635
+          }
+        }
+      },
+      "holdout": {
+        "dropped_jumps": 0,
+        "price_multiple": 3.0464342543034952,
+        "tickets": {
+          "500": {
+            "qty": 0,
+            "pnl": null,
+            "tax": null,
+            "net": null
+          },
+          "25000": {
+            "qty": 36,
+            "pnl": 50477.66352956359,
+            "tax": 10499.354014149229,
+            "net": 39978.30951541437,
+            "net_pct": 1.613451272754607,
+            "costs": 123.55068989563102
+          }
+        }
+      }
+    },
+    "ICICIBANK": {
+      "validation": {
+        "dropped_jumps": 0,
+        "price_multiple": 2.814258555133073,
+        "tickets": {
+          "500": {
+            "qty": 1,
+            "pnl": 456.3652692066258,
+            "tax": 71.19298199623363,
+            "net": 385.17228721039214,
+            "net_pct": 1.4730304447445233,
+            "costs": 17.002825217326894
+          },
+          "25000": {
+            "qty": 95,
+            "pnl": 44852.12057462944,
+            "tax": 6996.930809642193,
+            "net": 37855.18976498725,
+            "net_pct": 1.5239071713585712,
+            "costs": 117.84839564605501
+          }
+        }
+      },
+      "holdout": {
+        "dropped_jumps": 0,
+        "price_multiple": 2.070877468288225,
+        "tickets": {
+          "500": {
+            "qty": 0,
+            "pnl": null,
+            "tax": null,
+            "net": null
+          },
+          "25000": {
+            "qty": 33,
+            "pnl": 26108.19347100149,
+            "tax": 5430.50424196831,
+            "net": 20677.68922903318,
+            "net_pct": 0.8426866731327716,
+            "costs": 97.70818366521864
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "dip_3_hold_5_500",
+      "rule": "dip_3_hold_5",
+      "entry": "dip_3",
+      "exit": "hold_5",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 30,
+      "hit_rate": 0.0,
+      "avg_trade_pnl": -18.243576475120552,
+      "avg_trade_pct": -0.058545472,
+      "profit_factor": 0.0,
+      "net_return": -0.10816032163258948,
+      "max_drawdown": -0.2809554363848925,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 0.0,
+      "tax": 0.0,
+      "costs": 498.62073925361665,
+      "unaffordable": 386,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 142,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 14,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -18.38966974184763,
+          "avg_trade_pct": -0.05201144071428571,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.38342676652337637,
+          "tax": 0.0,
+          "unaffordable": 122,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 16,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -18.115744866734357,
+          "avg_trade_pct": -0.064262749375,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.5449481428761827,
+          "tax": 0.0,
+          "unaffordable": 122,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -25749.57850004929,
+        "trades": 416,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_3_hold_5_500: FAIL. Trades 30. Hit rate 0.000. Profit factor 0.000. Average trade \u20b9-18.244 (-0.059 of the fill). Drawdown -0.281. Walk-forward positive 0.882. Deflated Sharpe 0.000. Tax \u20b90.000. Holdout trades 0, holdout average \u20b9\u2014. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_3_hold_5_25000",
+      "rule": "dip_3_hold_5",
+      "entry": "dip_3",
+      "exit": "hold_5",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 416,
+      "hit_rate": 0.49038461538461536,
+      "avg_trade_pnl": -69.23463674194433,
+      "avg_trade_pct": -0.003333337379807692,
+      "profit_factor": 0.790181497732529,
+      "net_return": -0.19916728379908577,
+      "max_drawdown": -0.2592233931239005,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "deflated_sharpe_probability": 2.30225838293574e-06,
+      "tax": 19972.75968992241,
+      "costs": 26158.205194726783,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 265,
+        "hit_rate": 0.4377358490566038,
+        "avg_trade_pnl": -90.67857996622025,
+        "avg_trade_pct": -0.0048014448679245285,
+        "profit_factor": 0.6249496037565248,
+        "net_return": -0.08784681222202295,
+        "max_drawdown": -0.3039376212932363,
+        "tax": 8797.290193486871,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 142,
+          "hit_rate": 0.5774647887323944,
+          "avg_trade_pnl": 4.384791187882717,
+          "avg_trade_pct": 0.0008713576760563381,
+          "profit_factor": 1.012323698909507,
+          "max_drawdown": -0.3204289569542099,
+          "tax": 9426.551275772574,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 136,
+          "hit_rate": 0.4338235294117647,
+          "avg_trade_pnl": -147.6757404959959,
+          "avg_trade_pct": -0.008651627426470588,
+          "profit_factor": 0.5231748268827962,
+          "max_drawdown": -0.6556306553165931,
+          "tax": 4051.5773418408735,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 138,
+          "hit_rate": 0.45652173913043476,
+          "avg_trade_pnl": -67.68368497009234,
+          "avg_trade_pct": -0.0024186942753623183,
+          "profit_factor": 0.7906938082526257,
+          "max_drawdown": -0.2770669290955927,
+          "tax": 6494.631072308964,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -25749.57850004929,
+        "trades": 416,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_3_hold_5_25000: FAIL. Trades 416. Hit rate 0.490. Profit factor 0.790. Average trade \u20b9-69.235 (-0.003 of the fill). Drawdown -0.259. Walk-forward positive 0.529. Deflated Sharpe 2.30e-06. Tax \u20b919972.760. Holdout trades 265, holdout average \u20b9-90.679. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_3_hold_10_500",
+      "rule": "dip_3_hold_10",
+      "entry": "dip_3",
+      "exit": "hold_10",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 31,
+      "hit_rate": 0.1935483870967742,
+      "avg_trade_pnl": -15.882328032321732,
+      "avg_trade_pct": -0.04913180064516129,
+      "profit_factor": 0.08646592221673673,
+      "net_return": -0.0696179624730513,
+      "max_drawdown": -0.26432225740753934,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 1.537048266442298e-12,
+      "tax": 8.532120422894932,
+      "costs": 515.2436485790794,
+      "unaffordable": 217,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 85,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 14,
+          "hit_rate": 0.07142857142857142,
+          "avg_trade_pnl": -17.817759879959674,
+          "avg_trade_pct": -0.05022159857142857,
+          "profit_factor": 0.03069560373985174,
+          "max_drawdown": -0.38490925047577407,
+          "tax": 1.460088857118927,
+          "unaffordable": 67,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 17,
+          "hit_rate": 0.29411764705882354,
+          "avg_trade_pnl": -14.288442981325785,
+          "avg_trade_pct": -0.04823432,
+          "profit_factor": 0.13743226393041202,
+          "max_drawdown": -0.4674209631361902,
+          "tax": 7.072031565776005,
+          "unaffordable": 65,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 19.878518728832212,
+        "trades": 248,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_3_hold_10_500: FAIL. Trades 31. Hit rate 0.194. Profit factor 0.086. Average trade \u20b9-15.882 (-0.049 of the fill). Drawdown -0.264. Walk-forward positive 0.882. Deflated Sharpe 1.54e-12. Tax \u20b98.532. Holdout trades 0, holdout average \u20b9\u2014. Break-even ticket \u20b910971 (average \u20b919.879 across 248 trades)."
+    },
+    {
+      "id": "dip_3_hold_10_25000",
+      "rule": "dip_3_hold_10",
+      "entry": "dip_3",
+      "exit": "hold_10",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 248,
+      "hit_rate": 0.5282258064516129,
+      "avg_trade_pnl": 54.47017812247446,
+      "avg_trade_pct": 0.0032575282258064516,
+      "profit_factor": 1.0902633763183223,
+      "net_return": 0.3691517035956813,
+      "max_drawdown": -0.1950239737903473,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5882352941176471,
+      "deflated_sharpe_probability": 0.0013876957842761106,
+      "tax": 30052.68710991319,
+      "costs": 20141.375885713373,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 166,
+        "hit_rate": 0.4819277108433735,
+        "avg_trade_pnl": -80.67657066185501,
+        "avg_trade_pct": -0.00392442078313253,
+        "profit_factor": 0.7605686527317582,
+        "net_return": 0.023908522980623514,
+        "max_drawdown": -0.2783234497837702,
+        "tax": 9486.804026701588,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 85,
+          "hit_rate": 0.5411764705882353,
+          "avg_trade_pnl": 100.28404670248561,
+          "avg_trade_pct": 0.0050810902352941174,
+          "profit_factor": 1.1654562586604618,
+          "max_drawdown": -0.2827145609732371,
+          "tax": 11071.66480411134,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 81,
+          "hit_rate": 0.5432098765432098,
+          "avg_trade_pnl": 104.41987862607965,
+          "avg_trade_pct": 0.004792836666666666,
+          "profit_factor": 1.1699868625252043,
+          "max_drawdown": -0.2600220544843276,
+          "tax": 10725.301677157418,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 82,
+          "hit_rate": 0.5,
+          "avg_trade_pnl": -42.360365415244665,
+          "avg_trade_pct": -0.00014933463414634139,
+          "profit_factor": 0.9282054106277784,
+          "max_drawdown": -0.3229084213120663,
+          "tax": 8255.720628644433,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 19.878518728832212,
+        "trades": 248,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_3_hold_10_25000: FAIL. Trades 248. Hit rate 0.528. Profit factor 1.090. Average trade \u20b954.470 (0.003 of the fill). Drawdown -0.195. Walk-forward positive 0.588. Deflated Sharpe 0.001. Tax \u20b930052.687. Holdout trades 166, holdout average \u20b9-80.677. Break-even ticket \u20b910971 (average \u20b919.879 across 248 trades)."
+    },
+    {
+      "id": "dip_3_hold_20_500",
+      "rule": "dip_3_hold_20",
+      "entry": "dip_3",
+      "exit": "hold_20",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 28,
+      "hit_rate": 0.17857142857142858,
+      "avg_trade_pnl": -17.461048861779272,
+      "avg_trade_pct": -0.05524253964285714,
+      "profit_factor": 0.03356547241936733,
+      "net_return": -0.07420998206698626,
+      "max_drawdown": -0.22687889049974597,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 1.9141521701016018e-11,
+      "tax": 3.1028698351385313,
+      "costs": 465.8448882946815,
+      "unaffordable": 117,
+      "set_aside": {
+        "BAJFINANCE": 2,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 49,
+          "set_aside": 2,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 13,
+          "hit_rate": 0.07692307692307693,
+          "avg_trade_pnl": -17.926655246603715,
+          "avg_trade_pct": -0.05109579384615385,
+          "profit_factor": 0.011577959215396734,
+          "max_drawdown": -0.36513742256398407,
+          "tax": 0.49882370628155737,
+          "unaffordable": 33,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 15,
+          "hit_rate": 0.26666666666666666,
+          "avg_trade_pnl": -17.057523328264757,
+          "avg_trade_pct": -0.058836386,
+          "profit_factor": 0.0527579069028707,
+          "max_drawdown": -0.4690107762028325,
+          "tax": 2.604046128856974,
+          "unaffordable": 35,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 119.99251343879895,
+        "trades": 145,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_3_hold_20_500: FAIL. Trades 28. Hit rate 0.179. Profit factor 0.034. Average trade \u20b9-17.461 (-0.055 of the fill). Drawdown -0.227. Walk-forward positive 0.882. Deflated Sharpe 1.91e-11. Tax \u20b93.103. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket \u20b910971 (average \u20b9119.993 across 145 trades)."
+    },
+    {
+      "id": "dip_3_hold_20_25000",
+      "rule": "dip_3_hold_20",
+      "entry": "dip_3",
+      "exit": "hold_20",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 145,
+      "hit_rate": 0.6,
+      "avg_trade_pnl": 574.1605407694622,
+      "avg_trade_pct": 0.014020080689655172,
+      "profit_factor": 1.6417612133412374,
+      "net_return": 1.2818216289512483,
+      "max_drawdown": -0.21998275267775613,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "deflated_sharpe_probability": 0.03249339916803545,
+      "tax": 39290.422111860826,
+      "costs": 14994.137766567423,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 2,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 101,
+        "hit_rate": 0.5148514851485149,
+        "avg_trade_pnl": 60.927136017370664,
+        "avg_trade_pct": 0.002334861287128713,
+        "profit_factor": 1.1410045707267222,
+        "net_return": 0.23322690118315803,
+        "max_drawdown": -0.18670570101386397,
+        "tax": 11070.149266521665,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 49,
+          "hit_rate": 0.7346938775510204,
+          "avg_trade_pnl": 1605.7330697402201,
+          "avg_trade_pct": 0.03308344795918367,
+          "profit_factor": 2.4397047676882733,
+          "max_drawdown": -0.2926778400557579,
+          "tax": 24601.13488581316,
+          "unaffordable": 0,
+          "set_aside": 2,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 46,
+          "hit_rate": 0.5,
+          "avg_trade_pnl": -59.06753885370189,
+          "avg_trade_pct": 0.00036234978260869555,
+          "profit_factor": 0.9228633184477825,
+          "max_drawdown": -0.4034892897185264,
+          "tax": 5996.97378128232,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 50,
+          "hit_rate": 0.56,
+          "avg_trade_pnl": 145.78929563143032,
+          "avg_trade_pct": 0.007903093199999999,
+          "profit_factor": 1.1829182315533464,
+          "max_drawdown": -0.46910371306659826,
+          "tax": 8692.313444765348,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 119.99251343879895,
+        "trades": 145,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_3_hold_20_25000: FAIL. Trades 145. Hit rate 0.600. Profit factor 1.642. Average trade \u20b9574.161 (0.014 of the fill). Drawdown -0.220. Walk-forward positive 0.647. Deflated Sharpe 0.032. Tax \u20b939290.422. Holdout trades 101, holdout average \u20b960.927. Break-even ticket \u20b910971 (average \u20b9119.993 across 145 trades)."
+    },
+    {
+      "id": "dip_3_bracket_6_4_500",
+      "rule": "dip_3_bracket_6_4",
+      "entry": "dip_3",
+      "exit": "bracket_6_4",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 26,
+      "hit_rate": 0.15384615384615385,
+      "avg_trade_pnl": -19.80767333465537,
+      "avg_trade_pct": -0.063307,
+      "profit_factor": 0.02575626187009145,
+      "net_return": -0.08821652491651188,
+      "max_drawdown": -0.27143000932808947,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "deflated_sharpe_probability": 1.6653345369377348e-16,
+      "tax": 2.4879227638953867,
+      "costs": 432.6357801371446,
+      "unaffordable": 296,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 121,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 14,
+          "hit_rate": 0.2857142857142857,
+          "avg_trade_pnl": -16.60009797942108,
+          "avg_trade_pct": -0.04682722,
+          "profit_factor": 0.05534237217249946,
+          "max_drawdown": -0.36047511756264317,
+          "tax": 2.4879227638953867,
+          "unaffordable": 92,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 12,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -23.549844582428715,
+          "avg_trade_pct": -0.08253341,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.5318562885363709,
+          "tax": 0.0,
+          "unaffordable": 83,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -47679.47193915973,
+        "trades": 322,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_3_bracket_6_4_500: FAIL. Trades 26. Hit rate 0.154. Profit factor 0.026. Average trade \u20b9-19.808 (-0.063 of the fill). Drawdown -0.271. Walk-forward positive 0.941. Deflated Sharpe 1.67e-16. Tax \u20b92.488. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_3_bracket_6_4_25000",
+      "rule": "dip_3_bracket_6_4",
+      "entry": "dip_3",
+      "exit": "bracket_6_4",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 322,
+      "hit_rate": 0.4440993788819876,
+      "avg_trade_pnl": -124.32982237121898,
+      "avg_trade_pct": -0.005562953695652174,
+      "profit_factor": 0.7488303269471425,
+      "net_return": -0.3755412134394348,
+      "max_drawdown": -0.42284116883941747,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.4117647058823529,
+      "deflated_sharpe_probability": 2.1257779092564988e-08,
+      "tax": 21971.445197959736,
+      "costs": 19083.540254473075,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 150,
+        "hit_rate": 0.47333333333333333,
+        "avg_trade_pnl": -60.72807316738754,
+        "avg_trade_pct": -0.0032969882666666664,
+        "profit_factor": 0.860950552169841,
+        "net_return": 0.17086364928428988,
+        "max_drawdown": -0.2533934722726495,
+        "tax": 12475.885509819951,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 121,
+          "hit_rate": 0.45454545454545453,
+          "avg_trade_pnl": -84.2970761381465,
+          "avg_trade_pct": -0.00350231173553719,
+          "profit_factor": 0.8306251290430753,
+          "max_drawdown": -0.48213216173364637,
+          "tax": 9211.924707942553,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 106,
+          "hit_rate": 0.4339622641509434,
+          "avg_trade_pnl": -155.2940558221739,
+          "avg_trade_pct": -0.007301951698113208,
+          "profit_factor": 0.7006887142740089,
+          "max_drawdown": -0.5823001735829276,
+          "tax": 7089.651677045856,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 95,
+          "hit_rate": 0.4421052631578947,
+          "avg_trade_pnl": -140.76933340701424,
+          "avg_trade_pct": -0.006247205157894736,
+          "profit_factor": 0.697257336085415,
+          "max_drawdown": -0.4527072491548074,
+          "tax": 5669.868812971328,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -47679.47193915973,
+        "trades": 322,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_3_bracket_6_4_25000: FAIL. Trades 322. Hit rate 0.444. Profit factor 0.749. Average trade \u20b9-124.330 (-0.006 of the fill). Drawdown -0.423. Walk-forward positive 0.412. Deflated Sharpe 2.13e-08. Tax \u20b921971.445. Holdout trades 150, holdout average \u20b9-60.728. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_5_hold_5_500",
+      "rule": "dip_5_hold_5",
+      "entry": "dip_5",
+      "exit": "hold_5",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 29,
+      "hit_rate": 0.034482758620689655,
+      "avg_trade_pnl": -18.79277658194534,
+      "avg_trade_pct": -0.0613421575862069,
+      "profit_factor": 0.022035662268710923,
+      "net_return": -0.10681170856053113,
+      "max_drawdown": -0.2990217137209922,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 0.0,
+      "tax": 2.243917624790611,
+      "costs": 481.8129782516245,
+      "unaffordable": 256,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 93,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 13,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -19.777554167343887,
+          "avg_trade_pct": -0.056347260769230766,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.41318611856026155,
+          "tax": 0.0,
+          "unaffordable": 86,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 16,
+          "hit_rate": 0.0625,
+          "avg_trade_pnl": -17.99264479380902,
+          "avg_trade_pct": -0.06540051125,
+          "profit_factor": 0.04091062630059394,
+          "max_drawdown": -0.5393259784466322,
+          "tax": 2.243917624790611,
+          "unaffordable": 77,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -11421.760173886103,
+        "trades": 285,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_5_hold_5_500: FAIL. Trades 29. Hit rate 0.034. Profit factor 0.022. Average trade \u20b9-18.793 (-0.061 of the fill). Drawdown -0.299. Walk-forward positive 0.882. Deflated Sharpe 0.000. Tax \u20b92.244. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_5_hold_5_25000",
+      "rule": "dip_5_hold_5",
+      "entry": "dip_5",
+      "exit": "hold_5",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 285,
+      "hit_rate": 0.47719298245614034,
+      "avg_trade_pnl": -57.18492372192878,
+      "avg_trade_pct": -0.001768719298245614,
+      "profit_factor": 0.8530883134169756,
+      "net_return": 0.01488642582695654,
+      "max_drawdown": -0.20423452607206816,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "deflated_sharpe_probability": 3.625582508443026e-05,
+      "tax": 17425.95943876977,
+      "costs": 19608.087096980234,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 152,
+        "hit_rate": 0.4473684210526316,
+        "avg_trade_pnl": -60.369925287204104,
+        "avg_trade_pct": -0.0034103074342105265,
+        "profit_factor": 0.7597087368080383,
+        "net_return": 0.17570787804004206,
+        "max_drawdown": -0.19445428273428744,
+        "tax": 6311.9176336278,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 93,
+          "hit_rate": 0.5376344086021505,
+          "avg_trade_pnl": -60.27811677146337,
+          "avg_trade_pct": -0.0019795312903225807,
+          "profit_factor": 0.8597372248312336,
+          "max_drawdown": -0.3390154407778565,
+          "tax": 6328.448406119958,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 99,
+          "hit_rate": 0.42424242424242425,
+          "avg_trade_pnl": -77.56244990468147,
+          "avg_trade_pct": -0.0026236955555555557,
+          "profit_factor": 0.7989428027710883,
+          "max_drawdown": -0.2557097936802768,
+          "tax": 5618.404919720368,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 93,
+          "hit_rate": 0.4731182795698925,
+          "avg_trade_pnl": -32.3995253810768,
+          "avg_trade_pct": -0.0006477712903225805,
+          "profit_factor": 0.9080709407168682,
+          "max_drawdown": -0.19179031152711634,
+          "tax": 5479.106112929442,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -11421.760173886103,
+        "trades": 285,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_5_hold_5_25000: FAIL. Trades 285. Hit rate 0.477. Profit factor 0.853. Average trade \u20b9-57.185 (-0.002 of the fill). Drawdown -0.204. Walk-forward positive 0.647. Deflated Sharpe 3.63e-05. Tax \u20b917425.959. Holdout trades 152, holdout average \u20b9-60.370. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_5_hold_10_500",
+      "rule": "dip_5_hold_10",
+      "entry": "dip_5",
+      "exit": "hold_10",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 32,
+      "hit_rate": 0.15625,
+      "avg_trade_pnl": -15.6318136973579,
+      "avg_trade_pct": -0.0492639878125,
+      "profit_factor": 0.04642954388784167,
+      "net_return": -0.07297823943235515,
+      "max_drawdown": -0.2355375220716851,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "deflated_sharpe_probability": 1.1757261830780408e-13,
+      "tax": 4.450572198858164,
+      "costs": 531.6752261165951,
+      "unaffordable": 153,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 60,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 12,
+          "hit_rate": 0.08333333333333333,
+          "avg_trade_pnl": -21.15132188000582,
+          "avg_trade_pct": -0.05999699083333334,
+          "profit_factor": 0.00522208502081119,
+          "max_drawdown": -0.38700973866627253,
+          "tax": 0.24347335238503529,
+          "unaffordable": 52,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 20,
+          "hit_rate": 0.2,
+          "avg_trade_pnl": -12.320108787769147,
+          "avg_trade_pct": -0.042824186,
+          "profit_factor": 0.08545336369654113,
+          "max_drawdown": -0.44314236767044346,
+          "tax": 4.207098846473128,
+          "unaffordable": 41,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 38.113689558432526,
+        "trades": 185,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_5_hold_10_500: FAIL. Trades 32. Hit rate 0.156. Profit factor 0.046. Average trade \u20b9-15.632 (-0.049 of the fill). Drawdown -0.236. Walk-forward positive 0.941. Deflated Sharpe 1.18e-13. Tax \u20b94.451. Holdout trades 0, holdout average \u20b9\u2014. Break-even ticket \u20b910971 (average \u20b938.114 across 185 trades)."
+    },
+    {
+      "id": "dip_5_hold_10_25000",
+      "rule": "dip_5_hold_10",
+      "entry": "dip_5",
+      "exit": "hold_10",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 185,
+      "hit_rate": 0.5297297297297298,
+      "avg_trade_pnl": 161.8605945041652,
+      "avg_trade_pct": 0.005544345135135135,
+      "profit_factor": 1.2570816602711647,
+      "net_return": 0.6556250918651305,
+      "max_drawdown": -0.22949652932103215,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "deflated_sharpe_probability": 0.00704719500747214,
+      "tax": 26988.450220438375,
+      "costs": 16029.228131291311,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 102,
+        "hit_rate": 0.5686274509803921,
+        "avg_trade_pnl": 11.411278888669745,
+        "avg_trade_pct": -0.0009615542156862746,
+        "profit_factor": 1.0376431690387529,
+        "net_return": 0.2953981695983612,
+        "max_drawdown": -0.15340616391248663,
+        "tax": 6992.947068692771,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 60,
+          "hit_rate": 0.6166666666666667,
+          "avg_trade_pnl": 250.9591001380683,
+          "avg_trade_pct": 0.010238088333333334,
+          "profit_factor": 1.3211153809138962,
+          "max_drawdown": -0.31516148541640776,
+          "tax": 11425.908306091796,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 64,
+          "hit_rate": 0.390625,
+          "avg_trade_pnl": -137.0430290536058,
+          "avg_trade_pct": -0.004305566562499999,
+          "profit_factor": 0.7454293472732524,
+          "max_drawdown": -0.3608132599767352,
+          "tax": 4724.533826600698,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 61,
+          "hit_rate": 0.5901639344262295,
+          "avg_trade_pnl": 387.8265218756924,
+          "avg_trade_pct": 0.011261882131147542,
+          "profit_factor": 1.6733690564212749,
+          "max_drawdown": -0.2349070567268332,
+          "tax": 10838.00808774588,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 38.113689558432526,
+        "trades": 185,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_5_hold_10_25000: FAIL. Trades 185. Hit rate 0.530. Profit factor 1.257. Average trade \u20b9161.861 (0.006 of the fill). Drawdown -0.229. Walk-forward positive 0.706. Deflated Sharpe 0.007. Tax \u20b926988.450. Holdout trades 102, holdout average \u20b911.411. Break-even ticket \u20b910971 (average \u20b938.114 across 185 trades)."
+    },
+    {
+      "id": "dip_5_hold_20_500",
+      "rule": "dip_5_hold_20",
+      "entry": "dip_5",
+      "exit": "hold_20",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 29,
+      "hit_rate": 0.1724137931034483,
+      "avg_trade_pnl": -15.667062105740005,
+      "avg_trade_pct": -0.04423054206896551,
+      "profit_factor": 0.16102473840978124,
+      "net_return": -0.041876212797458456,
+      "max_drawdown": -0.15752679091162292,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 9.217330232402787e-10,
+      "tax": 16.001300973042927,
+      "costs": 483.8947850934177,
+      "unaffordable": 84,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 37,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 11,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -21.439735387627437,
+          "avg_trade_pct": -0.060653170909090906,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.349929690286653,
+          "tax": 0.0,
+          "unaffordable": 26,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 18,
+          "hit_rate": 0.2777777777777778,
+          "avg_trade_pnl": -12.139317322364352,
+          "avg_trade_pct": -0.034194491111111114,
+          "profit_factor": 0.28524565838728133,
+          "max_drawdown": -0.4246545178938742,
+          "tax": 16.001300973042927,
+          "unaffordable": 21,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 160.6478776779923,
+        "trades": 113,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_5_hold_20_500: FAIL. Trades 29. Hit rate 0.172. Profit factor 0.161. Average trade \u20b9-15.667 (-0.044 of the fill). Drawdown -0.158. Walk-forward positive 0.824. Deflated Sharpe 9.22e-10. Tax \u20b916.001. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket \u20b910971 (average \u20b9160.648 across 113 trades)."
+    },
+    {
+      "id": "dip_5_hold_20_25000",
+      "rule": "dip_5_hold_20",
+      "entry": "dip_5",
+      "exit": "hold_20",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 113,
+      "hit_rate": 0.6106194690265486,
+      "avg_trade_pnl": 571.333210026912,
+      "avg_trade_pct": 0.018036313185840706,
+      "profit_factor": 1.614380068954185,
+      "net_return": 1.1045810009412875,
+      "max_drawdown": -0.20093979434193787,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "deflated_sharpe_probability": 0.029270058012819677,
+      "tax": 31268.840902786927,
+      "costs": 11636.870719172211,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 66,
+        "hit_rate": 0.5606060606060606,
+        "avg_trade_pnl": 173.27365838061613,
+        "avg_trade_pct": 0.005499848787878788,
+        "profit_factor": 1.3744468581291471,
+        "net_return": 0.32065380222597906,
+        "max_drawdown": -0.17811795924223273,
+        "tax": 9206.554294201665,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 37,
+          "hit_rate": 0.7027027027027027,
+          "avg_trade_pnl": 1211.1833425696989,
+          "avg_trade_pct": 0.03157338891891892,
+          "profit_factor": 2.157450493299647,
+          "max_drawdown": -0.23754579025429923,
+          "tax": 15398.742013935438,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 37,
+          "hit_rate": 0.4864864864864865,
+          "avg_trade_pnl": 32.934435278500985,
+          "avg_trade_pct": 0.005100923783783784,
+          "profit_factor": 1.0383504467364004,
+          "max_drawdown": -0.2787931120797824,
+          "tax": 6077.878068890065,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 39,
+          "hit_rate": 0.6410256410256411,
+          "avg_trade_pnl": 475.084485965581,
+          "avg_trade_pct": 0.01746548256410256,
+          "profit_factor": 1.5356511963427877,
+          "max_drawdown": -0.45200964328269844,
+          "tax": 9792.220819961423,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10971,
+        "average": 160.6478776779923,
+        "trades": 113,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_5_hold_20_25000: FAIL. Trades 113. Hit rate 0.611. Profit factor 1.614. Average trade \u20b9571.333 (0.018 of the fill). Drawdown -0.201. Walk-forward positive 0.647. Deflated Sharpe 0.029. Tax \u20b931268.841. Holdout trades 66, holdout average \u20b9173.274. Break-even ticket \u20b910971 (average \u20b9160.648 across 113 trades)."
+    },
+    {
+      "id": "dip_5_bracket_6_4_500",
+      "rule": "dip_5_bracket_6_4",
+      "entry": "dip_5",
+      "exit": "bracket_6_4",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 25,
+      "hit_rate": 0.08,
+      "avg_trade_pnl": -21.04798684467085,
+      "avg_trade_pct": -0.0671950336,
+      "profit_factor": 0.01169353853853671,
+      "net_return": -0.08957252775864921,
+      "max_drawdown": -0.26363840507970737,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "deflated_sharpe_probability": 0.0,
+      "tax": 1.1376790497855458,
+      "costs": 415.3553756669862,
+      "unaffordable": 217,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 91,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 11,
+          "hit_rate": 0.18181818181818182,
+          "avg_trade_pnl": -23.600718461587018,
+          "avg_trade_pct": -0.06673014545454546,
+          "profit_factor": 0.02342041681944004,
+          "max_drawdown": -0.39479942314892125,
+          "tax": 1.1376790497855458,
+          "unaffordable": 70,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 14,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -19.04226914566529,
+          "avg_trade_pct": -0.06756030285714286,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.4983370993892168,
+          "tax": 0.0,
+          "unaffordable": 56,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -67637.49215427689,
+        "trades": 242,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_5_bracket_6_4_500: FAIL. Trades 25. Hit rate 0.080. Profit factor 0.012. Average trade \u20b9-21.048 (-0.067 of the fill). Drawdown -0.264. Walk-forward positive 0.941. Deflated Sharpe 0.000. Tax \u20b91.138. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_5_bracket_6_4_25000",
+      "rule": "dip_5_bracket_6_4",
+      "entry": "dip_5",
+      "exit": "bracket_6_4",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 242,
+      "hit_rate": 0.4049586776859504,
+      "avg_trade_pnl": -154.81964957361808,
+      "avg_trade_pct": -0.007589185371900827,
+      "profit_factor": 0.6939138388030648,
+      "net_return": -0.30824888600832934,
+      "max_drawdown": -0.3984949019255497,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.4117647058823529,
+      "deflated_sharpe_probability": 1.547529515644186e-08,
+      "tax": 15644.006916333557,
+      "costs": 14215.82984418223,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 97,
+        "hit_rate": 0.5154639175257731,
+        "avg_trade_pnl": -6.01252176780552,
+        "avg_trade_pct": -0.0007354615463917525,
+        "profit_factor": 0.9870587071455035,
+        "net_return": 0.327947725379625,
+        "max_drawdown": -0.20463555360910968,
+        "tax": 9702.217519911756,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 91,
+          "hit_rate": 0.4175824175824176,
+          "avg_trade_pnl": -129.17360159656116,
+          "avg_trade_pct": -0.0058005167032967025,
+          "profit_factor": 0.7556271366868987,
+          "max_drawdown": -0.4182474821016515,
+          "tax": 6692.460929209934,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 81,
+          "hit_rate": 0.345679012345679,
+          "avg_trade_pnl": -239.73798737645873,
+          "avg_trade_pct": -0.01350970962962963,
+          "profit_factor": 0.48869259061981524,
+          "max_drawdown": -0.6205731854797354,
+          "tax": 3418.1979530126337,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 70,
+          "hit_rate": 0.45714285714285713,
+          "avg_trade_pnl": -89.89686391479066,
+          "avg_trade_pct": -0.0030635622857142857,
+          "profit_factor": 0.8267598749409456,
+          "max_drawdown": -0.36014178019843757,
+          "tax": 5533.34803411099,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -67637.49215427689,
+        "trades": 242,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_5_bracket_6_4_25000: FAIL. Trades 242. Hit rate 0.405. Profit factor 0.694. Average trade \u20b9-154.820 (-0.008 of the fill). Drawdown -0.398. Walk-forward positive 0.412. Deflated Sharpe 1.55e-08. Tax \u20b915644.007. Holdout trades 97, holdout average \u20b9-6.013. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_8_hold_5_500",
+      "rule": "dip_8_hold_5",
+      "entry": "dip_8",
+      "exit": "hold_5",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 26,
+      "hit_rate": 0.038461538461538464,
+      "avg_trade_pnl": -19.807377638417428,
+      "avg_trade_pct": -0.06175896730769231,
+      "profit_factor": 0.005723476580625423,
+      "net_return": -0.06872143367508032,
+      "max_drawdown": -0.22070520136263005,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 0.0,
+      "tax": 0.5479427770148243,
+      "costs": 432.9416658218387,
+      "unaffordable": 126,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 50,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 12,
+          "hit_rate": 0.08333333333333333,
+          "avg_trade_pnl": -21.562173784297887,
+          "avg_trade_pct": -0.06112478166666666,
+          "profit_factor": 0.011327439405708632,
+          "max_drawdown": -0.35408278088634904,
+          "tax": 0.5479427770148243,
+          "unaffordable": 44,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 14,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -18.303266656234175,
+          "avg_trade_pct": -0.062302554999999996,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.45489549033994725,
+          "tax": 0.0,
+          "unaffordable": 32,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 17551,
+        "average": 1.0414600952759678,
+        "trades": 152,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_8_hold_5_500: FAIL. Trades 26. Hit rate 0.038. Profit factor 0.006. Average trade \u20b9-19.807 (-0.062 of the fill). Drawdown -0.221. Walk-forward positive 0.882. Deflated Sharpe 0.000. Tax \u20b90.548. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket \u20b917551 (average \u20b91.041 across 152 trades)."
+    },
+    {
+      "id": "dip_8_hold_5_25000",
+      "rule": "dip_8_hold_5",
+      "entry": "dip_8",
+      "exit": "hold_5",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 152,
+      "hit_rate": 0.5328947368421053,
+      "avg_trade_pnl": -12.488324193942596,
+      "avg_trade_pct": 0.0005177030263157896,
+      "profit_factor": 0.9753239451880824,
+      "net_return": 0.2917439704457361,
+      "max_drawdown": -0.16973718568970075,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 0.0004884185336766489,
+      "tax": 13827.092822050243,
+      "costs": 12197.272960429267,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 42,
+        "hit_rate": 0.40476190476190477,
+        "avg_trade_pnl": -138.63157914546846,
+        "avg_trade_pct": -0.005747685476190476,
+        "profit_factor": 0.5070558263743986,
+        "net_return": 0.13861349142102442,
+        "max_drawdown": -0.07844645185151977,
+        "tax": 1230.9841499023453,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 50,
+          "hit_rate": 0.62,
+          "avg_trade_pnl": 55.74158137238481,
+          "avg_trade_pct": 0.0039393738,
+          "profit_factor": 1.0916334931770553,
+          "max_drawdown": -0.2641159637367705,
+          "tax": 6108.659107139078,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 56,
+          "hit_rate": 0.4642857142857143,
+          "avg_trade_pnl": -9.592422264247071,
+          "avg_trade_pct": 0.00034617785714285775,
+          "profit_factor": 0.9807786690012055,
+          "max_drawdown": -0.26999125442226424,
+          "tax": 5060.85851112036,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 46,
+          "hit_rate": 0.5217391304347826,
+          "avg_trade_pnl": -90.17671085436258,
+          "avg_trade_pct": -0.002992691086956522,
+          "profit_factor": 0.7765431647768375,
+          "max_drawdown": -0.21078183020881613,
+          "tax": 2657.5752037908055,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 17551,
+        "average": 1.0414600952759678,
+        "trades": 152,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_8_hold_5_25000: FAIL. Trades 152. Hit rate 0.533. Profit factor 0.975. Average trade \u20b9-12.488 (0.001 of the fill). Drawdown -0.170. Walk-forward positive 0.824. Deflated Sharpe 0.000. Tax \u20b913827.093. Holdout trades 42, holdout average \u20b9-138.632. Break-even ticket \u20b917551 (average \u20b91.041 across 152 trades)."
+    },
+    {
+      "id": "dip_8_hold_10_500",
+      "rule": "dip_8_hold_10",
+      "entry": "dip_8",
+      "exit": "hold_10",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 29,
+      "hit_rate": 0.1724137931034483,
+      "avg_trade_pnl": -15.183315634386712,
+      "avg_trade_pct": -0.04666413793103448,
+      "profit_factor": 0.15734654603556938,
+      "net_return": -0.013802825481377456,
+      "max_drawdown": -0.18318983777709807,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 4.571175271639305e-09,
+      "tax": 15.167552075384208,
+      "costs": 484.081656321831,
+      "unaffordable": 71,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 31,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 15,
+          "hit_rate": 0.2,
+          "avg_trade_pnl": -11.303541956351252,
+          "avg_trade_pct": -0.030834226000000003,
+          "profit_factor": 0.2870253294750007,
+          "max_drawdown": -0.25775003399401164,
+          "tax": 12.616360336607585,
+          "unaffordable": 22,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 14,
+          "hit_rate": 0.14285714285714285,
+          "avg_trade_pnl": -19.34021600371042,
+          "avg_trade_pct": -0.06362475785714286,
+          "profit_factor": 0.049034702118453295,
+          "max_drawdown": -0.4571588596862167,
+          "tax": 2.5511917387766223,
+          "unaffordable": 18,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 14633,
+        "average": 0.26825510066256525,
+        "trades": 100,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_8_hold_10_500: FAIL. Trades 29. Hit rate 0.172. Profit factor 0.157. Average trade \u20b9-15.183 (-0.047 of the fill). Drawdown -0.183. Walk-forward positive 0.824. Deflated Sharpe 4.57e-09. Tax \u20b915.168. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket \u20b914633 (average \u20b90.268 across 100 trades)."
+    },
+    {
+      "id": "dip_8_hold_10_25000",
+      "rule": "dip_8_hold_10",
+      "entry": "dip_8",
+      "exit": "hold_10",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 100,
+      "hit_rate": 0.5,
+      "avg_trade_pnl": -85.23056436548794,
+      "avg_trade_pct": 0.00023574279999999934,
+      "profit_factor": 0.8968177603345334,
+      "net_return": 0.17074127881268653,
+      "max_drawdown": -0.21325525275385038,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "deflated_sharpe_probability": 0.00018351227588508934,
+      "tax": 13648.569647475248,
+      "costs": 7721.108184073674,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 32,
+        "hit_rate": 0.5,
+        "avg_trade_pnl": -15.917820405979844,
+        "avg_trade_pct": -0.0009040634375000002,
+        "profit_factor": 0.9524606758127725,
+        "net_return": 0.3248676057175406,
+        "max_drawdown": -0.056945067559060036,
+        "tax": 2125.334223410957,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 31,
+          "hit_rate": 0.5161290322580645,
+          "avg_trade_pnl": -143.68985733856277,
+          "avg_trade_pct": 0.001838737741935483,
+          "profit_factor": 0.8677055191671296,
+          "max_drawdown": -0.3653205247853719,
+          "tax": 5369.449823703238,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 37,
+          "hit_rate": 0.4864864864864865,
+          "avg_trade_pnl": -103.28748369956195,
+          "avg_trade_pct": -0.00280001972972973,
+          "profit_factor": 0.8426385706902555,
+          "max_drawdown": -0.2948572510776415,
+          "tax": 3782.0514825258247,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 32,
+          "hit_rate": 0.5,
+          "avg_trade_pnl": -7.719811317798619,
+          "avg_trade_pct": 0.0021929418749999994,
+          "profit_factor": 0.9899767172979489,
+          "max_drawdown": -0.24852057748135548,
+          "tax": 4497.068341246187,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 14633,
+        "average": 0.26825510066256525,
+        "trades": 100,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_8_hold_10_25000: FAIL. Trades 100. Hit rate 0.500. Profit factor 0.897. Average trade \u20b9-85.231 (0.000 of the fill). Drawdown -0.213. Walk-forward positive 0.765. Deflated Sharpe 0.000. Tax \u20b913648.570. Holdout trades 32, holdout average \u20b9-15.918. Break-even ticket \u20b914633 (average \u20b90.268 across 100 trades)."
+    },
+    {
+      "id": "dip_8_hold_20_500",
+      "rule": "dip_8_hold_20",
+      "entry": "dip_8",
+      "exit": "hold_20",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 32,
+      "hit_rate": 0.34375,
+      "avg_trade_pnl": -8.088715617577787,
+      "avg_trade_pct": -0.0221930659375,
+      "profit_factor": 0.545167397551559,
+      "net_return": 0.11026993838735377,
+      "max_drawdown": -0.1268591072798858,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 3.920475608487628e-06,
+      "tax": 57.33185098746317,
+      "costs": 536.3861337750261,
+      "unaffordable": 33,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 20,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 15,
+          "hit_rate": 0.3333333333333333,
+          "avg_trade_pnl": -12.095815438887097,
+          "avg_trade_pct": -0.026576235333333333,
+          "profit_factor": 0.4831238009554873,
+          "max_drawdown": -0.30193120903327153,
+          "tax": 31.345879623193124,
+          "unaffordable": 9,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 17,
+          "hit_rate": 0.35294117647058826,
+          "avg_trade_pnl": -4.5530393046578075,
+          "avg_trade_pct": -0.018325563529411764,
+          "profit_factor": 0.645043512240879,
+          "max_drawdown": -0.28728579170267854,
+          "tax": 25.98597136427005,
+          "unaffordable": 4,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10145,
+        "average": 32.09037739515442,
+        "trades": 65,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_8_hold_20_500: FAIL. Trades 32. Hit rate 0.344. Profit factor 0.545. Average trade \u20b9-8.089 (-0.022 of the fill). Drawdown -0.127. Walk-forward positive 0.824. Deflated Sharpe 3.92e-06. Tax \u20b957.332. Holdout trades 0, holdout average \u20b9\u2014. Break-even ticket \u20b910145 (average \u20b932.090 across 65 trades)."
+    },
+    {
+      "id": "dip_8_hold_20_25000",
+      "rule": "dip_8_hold_20",
+      "entry": "dip_8",
+      "exit": "hold_20",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 65,
+      "hit_rate": 0.5230769230769231,
+      "avg_trade_pnl": -2.7179813091509915,
+      "avg_trade_pct": 0.004360398615384616,
+      "profit_factor": 0.9976002566449886,
+      "net_return": 0.27251950089534227,
+      "max_drawdown": -0.22644504019533152,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "deflated_sharpe_probability": 0.0006180282978774931,
+      "tax": 13533.716073124913,
+      "costs": 5361.972456970001,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 23,
+        "hit_rate": 0.4782608695652174,
+        "avg_trade_pnl": 26.887196614560686,
+        "avg_trade_pct": 0.0010505486956521749,
+        "profit_factor": 1.0704083528121944,
+        "net_return": 0.2517873695411701,
+        "max_drawdown": -0.07558807042017734,
+        "tax": 2035.5482775567227,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 20,
+          "hit_rate": 0.55,
+          "avg_trade_pnl": 539.8912973002506,
+          "avg_trade_pct": 0.022641634,
+          "profit_factor": 1.5128905420798109,
+          "max_drawdown": -0.2665540727628949,
+          "tax": 5855.8924897379975,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 24,
+          "hit_rate": 0.4166666666666667,
+          "avg_trade_pnl": -156.28081693801684,
+          "avg_trade_pct": -0.002439970833333333,
+          "profit_factor": 0.849006203578255,
+          "max_drawdown": -0.30847781280029496,
+          "tax": 3896.526721182377,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 21,
+          "hit_rate": 0.6190476190476191,
+          "avg_trade_pnl": -343.9883392660678,
+          "avg_trade_pct": -0.0052784509523809515,
+          "profit_factor": 0.73946504056876,
+          "max_drawdown": -0.4592312095785305,
+          "tax": 3781.2968622045396,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 10145,
+        "average": 32.09037739515442,
+        "trades": 65,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "dip_8_hold_20_25000: FAIL. Trades 65. Hit rate 0.523. Profit factor 0.998. Average trade \u20b9-2.718 (0.004 of the fill). Drawdown -0.226. Walk-forward positive 0.529. Deflated Sharpe 0.001. Tax \u20b913533.716. Holdout trades 23, holdout average \u20b926.887. Break-even ticket \u20b910145 (average \u20b932.090 across 65 trades)."
+    },
+    {
+      "id": "dip_8_bracket_6_4_500",
+      "rule": "dip_8_bracket_6_4",
+      "entry": "dip_8",
+      "exit": "bracket_6_4",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 24,
+      "hit_rate": 0.08333333333333333,
+      "avg_trade_pnl": -22.23260220511116,
+      "avg_trade_pct": -0.0698262225,
+      "profit_factor": 0.005644240800235508,
+      "net_return": -0.08216827893505263,
+      "max_drawdown": -0.1954515173516984,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 0.0,
+      "tax": 0.553452242317515,
+      "costs": 398.9510339803506,
+      "unaffordable": 122,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 55,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 10,
+          "hit_rate": 0.1,
+          "avg_trade_pnl": -26.08312580150395,
+          "avg_trade_pct": -0.074292361,
+          "profit_factor": 0.011326235651087667,
+          "max_drawdown": -0.3541458454159927,
+          "tax": 0.5460181652260543,
+          "unaffordable": 39,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 14,
+          "hit_rate": 0.07142857142857142,
+          "avg_trade_pnl": -19.482228207687736,
+          "avg_trade_pct": -0.06663612357142858,
+          "profit_factor": 0.0001491354033695451,
+          "max_drawdown": -0.45030544942187967,
+          "tax": 0.007434077091460665,
+          "unaffordable": 28,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -125471.02417125154,
+        "trades": 146,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_8_bracket_6_4_500: FAIL. Trades 24. Hit rate 0.083. Profit factor 0.006. Average trade \u20b9-22.233 (-0.070 of the fill). Drawdown -0.195. Walk-forward positive 0.882. Deflated Sharpe 0.000. Tax \u20b90.553. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "dip_8_bracket_6_4_25000",
+      "rule": "dip_8_bracket_6_4",
+      "entry": "dip_8",
+      "exit": "bracket_6_4",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 146,
+      "hit_rate": 0.3493150684931507,
+      "avg_trade_pnl": -293.07128004615817,
+      "avg_trade_pct": -0.013321776643835617,
+      "profit_factor": 0.5177433160244566,
+      "net_return": -0.3231907193116891,
+      "max_drawdown": -0.3615320497183315,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "deflated_sharpe_probability": 1.7690904297040788e-11,
+      "tax": 8452.264989399013,
+      "costs": 9026.90573954022,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 33,
+        "hit_rate": 0.45454545454545453,
+        "avg_trade_pnl": -96.8553757373024,
+        "avg_trade_pct": -0.004072841212121213,
+        "profit_factor": 0.8096936589144762,
+        "net_return": 0.2770799845567862,
+        "max_drawdown": -0.08400665263442209,
+        "tax": 2842.1926264629105,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 55,
+          "hit_rate": 0.34545454545454546,
+          "avg_trade_pnl": -286.38866299356647,
+          "avg_trade_pct": -0.013046624727272728,
+          "profit_factor": 0.54642658679894,
+          "max_drawdown": -0.544097889683959,
+          "tax": 3483.721101521683,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 49,
+          "hit_rate": 0.32653061224489793,
+          "avg_trade_pnl": -333.3853576745674,
+          "avg_trade_pct": -0.016311058775510204,
+          "profit_factor": 0.3991429401594518,
+          "max_drawdown": -0.46286454500641083,
+          "tax": 2001.4416754783285,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 42,
+          "hit_rate": 0.38095238095238093,
+          "avg_trade_pnl": -254.78923561997956,
+          "avg_trade_pct": -0.01019459880952381,
+          "profit_factor": 0.6008590905940435,
+          "max_drawdown": -0.3407115057047918,
+          "tax": 2967.1022123990024,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -125471.02417125154,
+        "trades": 146,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "dip_8_bracket_6_4_25000: FAIL. Trades 146. Hit rate 0.349. Profit factor 0.518. Average trade \u20b9-293.071 (-0.013 of the fill). Drawdown -0.362. Walk-forward positive 0.529. Deflated Sharpe 1.77e-11. Tax \u20b98452.265. Holdout trades 33, holdout average \u20b9-96.855. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_hold_5_500",
+      "rule": "rsi_35_hold_5",
+      "entry": "rsi_35",
+      "exit": "hold_5",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 13,
+      "hit_rate": 0.23076923076923078,
+      "avg_trade_pnl": -11.94225360250983,
+      "avg_trade_pct": -0.026546313076923074,
+      "profit_factor": 0.31056374175218027,
+      "net_return": 0.2536207084434676,
+      "max_drawdown": -0.03821575593941984,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 3.0962284985891486e-06,
+      "tax": 12.811578572391532,
+      "costs": 220.0983132602364,
+      "unaffordable": 14,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 10,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 8,
+          "hit_rate": 0.25,
+          "avg_trade_pnl": -15.983419843354584,
+          "avg_trade_pct": -0.03542437625,
+          "profit_factor": 0.1548911344669409,
+          "max_drawdown": -0.14126565403162472,
+          "tax": 4.314865016231316,
+          "unaffordable": 2,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 5,
+          "hit_rate": 0.2,
+          "avg_trade_pnl": -5.476387617158219,
+          "avg_trade_pct": -0.012341412,
+          "profit_factor": 0.629373466178774,
+          "max_drawdown": -0.06750333405620623,
+          "tax": 8.496713556160216,
+          "unaffordable": 2,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -25481.050295107158,
+        "trades": 27,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_hold_5_500: FAIL. Trades 13. Hit rate 0.231. Profit factor 0.311. Average trade \u20b9-11.942 (-0.027 of the fill). Drawdown -0.038. Walk-forward positive 0.824. Deflated Sharpe 3.10e-06. Tax \u20b912.812. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_hold_5_25000",
+      "rule": "rsi_35_hold_5",
+      "entry": "rsi_35",
+      "exit": "hold_5",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 27,
+      "hit_rate": 0.5185185185185185,
+      "avg_trade_pnl": -105.39283931262806,
+      "avg_trade_pct": -0.0030623633333333334,
+      "profit_factor": 0.8260827476761977,
+      "net_return": 0.32923297221444003,
+      "max_drawdown": -0.06672852253711625,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 0.0003045306192183128,
+      "tax": 2483.091305574275,
+      "costs": 2185.5119658667177,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 21,
+        "hit_rate": 0.5238095238095238,
+        "avg_trade_pnl": 81.81371621355558,
+        "avg_trade_pct": 0.0036859385714285717,
+        "profit_factor": 1.6511562448136181,
+        "net_return": 0.3644844990923981,
+        "max_drawdown": -0.031077965918437034,
+        "tax": 860.3448950050127,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 10,
+          "hit_rate": 0.6,
+          "avg_trade_pnl": -569.4903156046148,
+          "avg_trade_pct": -0.020079454,
+          "profit_factor": 0.3885601026474368,
+          "max_drawdown": -0.19991178883215488,
+          "tax": 664.1179752017415,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 10,
+          "hit_rate": 0.4,
+          "avg_trade_pnl": -55.942202872398944,
+          "avg_trade_pct": -0.0012947879999999998,
+          "profit_factor": 0.8772003781468405,
+          "max_drawdown": -0.1331739406535314,
+          "tax": 735.0954552451129,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 7,
+          "hit_rate": 0.5714285714285714,
+          "avg_trade_pnl": 486.95978904702577,
+          "avg_trade_pct": 0.01872265857142857,
+          "profit_factor": 2.3676708924674603,
+          "max_drawdown": -0.05703341335243428,
+          "tax": 1083.8778751274203,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -25481.050295107158,
+        "trades": 27,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_hold_5_25000: FAIL. Trades 27. Hit rate 0.519. Profit factor 0.826. Average trade \u20b9-105.393 (-0.003 of the fill). Drawdown -0.067. Walk-forward positive 0.882. Deflated Sharpe 0.000. Tax \u20b92483.091. Holdout trades 21, holdout average \u20b981.814. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_hold_10_500",
+      "rule": "rsi_35_hold_10",
+      "entry": "rsi_35",
+      "exit": "hold_10",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 10,
+      "hit_rate": 0.1,
+      "avg_trade_pnl": -21.647036949088697,
+      "avg_trade_pct": -0.046437742,
+      "profit_factor": 0.21076461057643558,
+      "net_return": 0.20854935906917116,
+      "max_drawdown": -0.0947378383349411,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 2.932962164414743e-06,
+      "tax": 10.563418107937583,
+      "costs": 169.24846138294967,
+      "unaffordable": 10,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 7,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 5,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -22.410430301497037,
+          "avg_trade_pct": -0.049739149999999996,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.15077372351244633,
+          "tax": 0.0,
+          "unaffordable": 2,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 5,
+          "hit_rate": 0.2,
+          "avg_trade_pnl": -20.883643596680358,
+          "avg_trade_pct": -0.043136334,
+          "profit_factor": 0.35634278113364154,
+          "max_drawdown": -0.19022092950310487,
+          "tax": 10.563418107937583,
+          "unaffordable": 1,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -22122.32390083611,
+        "trades": 20,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_hold_10_500: FAIL. Trades 10. Hit rate 0.100. Profit factor 0.211. Average trade \u20b9-21.647 (-0.046 of the fill). Drawdown -0.095. Walk-forward positive 0.824. Deflated Sharpe 2.93e-06. Tax \u20b910.563. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_hold_10_25000",
+      "rule": "rsi_35_hold_10",
+      "entry": "rsi_35",
+      "exit": "hold_10",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 20,
+      "hit_rate": 0.6,
+      "avg_trade_pnl": -215.42673093601198,
+      "avg_trade_pct": -0.002707682,
+      "profit_factor": 0.7628321162393487,
+      "net_return": 0.2980193943681688,
+      "max_drawdown": -0.11876790948200255,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 0.00021748847654023962,
+      "tax": 2548.1630606864906,
+      "costs": 1623.7133580337966,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 19,
+        "hit_rate": 0.5789473684210527,
+        "avg_trade_pnl": 83.68146826435657,
+        "avg_trade_pct": 0.003967386842105263,
+        "profit_factor": 1.347467281843823,
+        "net_return": 0.362205437609884,
+        "max_drawdown": -0.04133084466422399,
+        "tax": 1287.1200969222054,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 7,
+          "hit_rate": 0.7142857142857143,
+          "avg_trade_pnl": -8.112698952636922,
+          "avg_trade_pct": 0.004132047142857142,
+          "profit_factor": 0.9912711908592832,
+          "max_drawdown": -0.19256639056500546,
+          "tax": 1186.93918483158,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 7,
+          "hit_rate": 0.42857142857142855,
+          "avg_trade_pnl": -290.18895430861966,
+          "avg_trade_pct": -0.010448594285714286,
+          "profit_factor": 0.4539390715589455,
+          "max_drawdown": -0.17683381391893116,
+          "tax": 312.0529468931272,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 6,
+          "hit_rate": 0.6666666666666666,
+          "avg_trade_pnl": -370.0705076485738,
+          "avg_trade_pct": -0.0016563016666666652,
+          "profit_factor": 0.7203754831938624,
+          "max_drawdown": -0.21735191439038737,
+          "tax": 1049.1709289617834,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -22122.32390083611,
+        "trades": 20,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_hold_10_25000: FAIL. Trades 20. Hit rate 0.600. Profit factor 0.763. Average trade \u20b9-215.427 (-0.003 of the fill). Drawdown -0.119. Walk-forward positive 0.824. Deflated Sharpe 0.000. Tax \u20b92548.163. Holdout trades 19, holdout average \u20b983.681. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_hold_20_500",
+      "rule": "rsi_35_hold_20",
+      "entry": "rsi_35",
+      "exit": "hold_20",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 8,
+      "hit_rate": 0.375,
+      "avg_trade_pnl": -34.83577746328817,
+      "avg_trade_pct": -0.0706269625,
+      "profit_factor": 0.23005126464329534,
+      "net_return": 0.16136771439209396,
+      "max_drawdown": -0.1460000214273255,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 6.126631578728947e-06,
+      "tax": 15.284980519081927,
+      "costs": 135.67519418722372,
+      "unaffordable": 9,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 7,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 4,
+          "hit_rate": 0.25,
+          "avg_trade_pnl": -28.046686236207666,
+          "avg_trade_pct": -0.059155135,
+          "profit_factor": 0.22696550437224106,
+          "max_drawdown": -0.15167833591442592,
+          "tax": 6.088140695495684,
+          "unaffordable": 1,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 4,
+          "hit_rate": 0.5,
+          "avg_trade_pnl": -41.624868690368665,
+          "avg_trade_pct": -0.08209879,
+          "profit_factor": 0.23211658429125268,
+          "max_drawdown": -0.3291080658434614,
+          "tax": 9.196839823586243,
+          "unaffordable": 1,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -194593.792555767,
+        "trades": 17,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_hold_20_500: FAIL. Trades 8. Hit rate 0.375. Profit factor 0.230. Average trade \u20b9-34.836 (-0.071 of the fill). Drawdown -0.146. Walk-forward positive 0.824. Deflated Sharpe 6.13e-06. Tax \u20b915.285. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_hold_20_25000",
+      "rule": "rsi_35_hold_20",
+      "entry": "rsi_35",
+      "exit": "hold_20",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 17,
+      "hit_rate": 0.47058823529411764,
+      "avg_trade_pnl": -838.3808107408082,
+      "avg_trade_pct": -0.020001850588235295,
+      "profit_factor": 0.5062606589271348,
+      "net_return": 0.14887988524287898,
+      "max_drawdown": -0.20860949549547458,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "deflated_sharpe_probability": 4.1619139057091914e-05,
+      "tax": 2686.908360137714,
+      "costs": 1342.5146074560532,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 15,
+        "hit_rate": 0.4,
+        "avg_trade_pnl": 167.18766420218432,
+        "avg_trade_pct": 0.007527072,
+        "profit_factor": 1.5218229735138085,
+        "net_return": 0.16869424473062944,
+        "max_drawdown": -0.04338597185679005,
+        "tax": 1412.774972691015,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 7,
+          "hit_rate": 0.5714285714285714,
+          "avg_trade_pnl": -40.10339087506869,
+          "avg_trade_pct": 0.0031496585714285703,
+          "profit_factor": 0.9597596898569799,
+          "max_drawdown": -0.2082570799984741,
+          "tax": 1232.0204827317498,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 5,
+          "hit_rate": 0.2,
+          "avg_trade_pnl": -887.3626850187615,
+          "avg_trade_pct": -0.030363694000000004,
+          "profit_factor": 0.3882578725316115,
+          "max_drawdown": -0.17656264652111986,
+          "tax": 520.4813824252366,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 5,
+          "hit_rate": 0.6,
+          "avg_trade_pnl": -1906.9873242748902,
+          "avg_trade_pct": -0.04205212,
+          "profit_factor": 0.3485934738790814,
+          "max_drawdown": -0.4467175504890585,
+          "tax": 934.4064949807281,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -194593.792555767,
+        "trades": 17,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_hold_20_25000: FAIL. Trades 17. Hit rate 0.471. Profit factor 0.506. Average trade \u20b9-838.381 (-0.020 of the fill). Drawdown -0.209. Walk-forward positive 0.765. Deflated Sharpe 4.16e-05. Tax \u20b92686.908. Holdout trades 15, holdout average \u20b9167.188. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_bracket_6_4_500",
+      "rule": "rsi_35_bracket_6_4",
+      "entry": "rsi_35",
+      "exit": "bracket_6_4",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 13,
+      "hit_rate": 0.38461538461538464,
+      "avg_trade_pnl": -17.225703800609697,
+      "avg_trade_pct": -0.03816762230769231,
+      "profit_factor": 0.16096480917205336,
+      "net_return": 0.20073978995205066,
+      "max_drawdown": -0.08073869464180572,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 2.379856867129604e-10,
+      "tax": 7.861935930545844,
+      "costs": 219.13226687738052,
+      "unaffordable": 15,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 11,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 8,
+          "hit_rate": 0.25,
+          "avg_trade_pnl": -24.183916088933778,
+          "avg_trade_pct": -0.054489833749999994,
+          "profit_factor": 0.12619128307185606,
+          "max_drawdown": -0.22089716898537104,
+          "tax": 5.105572756352164,
+          "unaffordable": 3,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 5,
+          "hit_rate": 0.6,
+          "avg_trade_pnl": -6.092564139291167,
+          "avg_trade_pct": -0.012052084000000001,
+          "profit_factor": 0.3302414788296911,
+          "max_drawdown": -0.07030867421171327,
+          "tax": 2.7563631741936803,
+          "unaffordable": 1,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -69004.59626118974,
+        "trades": 28,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_bracket_6_4_500: FAIL. Trades 13. Hit rate 0.385. Profit factor 0.161. Average trade \u20b9-17.226 (-0.038 of the fill). Drawdown -0.081. Walk-forward positive 0.882. Deflated Sharpe 2.38e-10. Tax \u20b97.862. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "rsi_35_bracket_6_4_25000",
+      "rule": "rsi_35_bracket_6_4",
+      "entry": "rsi_35",
+      "exit": "bracket_6_4",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 28,
+      "hit_rate": 0.39285714285714285,
+      "avg_trade_pnl": -250.69906829750883,
+      "avg_trade_pct": -0.007427669285714285,
+      "profit_factor": 0.68275896227931,
+      "net_return": 0.2720377884069589,
+      "max_drawdown": -0.08805013269551831,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "deflated_sharpe_probability": 2.7539922803465622e-05,
+      "tax": 2772.468776487319,
+      "costs": 2255.206447342973,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 18,
+        "hit_rate": 0.4444444444444444,
+        "avg_trade_pnl": -38.509054879549424,
+        "avg_trade_pct": -0.0011034816666666673,
+        "profit_factor": 0.9078860362462083,
+        "net_return": 0.3215987242302518,
+        "max_drawdown": -0.038558111891127456,
+        "tax": 1460.4603588638279,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 11,
+          "hit_rate": 0.36363636363636365,
+          "avg_trade_pnl": -392.7998139947962,
+          "avg_trade_pct": -0.012000992727272725,
+          "profit_factor": 0.5386521800009907,
+          "max_drawdown": -0.16349256643101928,
+          "tax": 924.5350320774415,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 11,
+          "hit_rate": 0.2727272727272727,
+          "avg_trade_pnl": -546.295512933115,
+          "avg_trade_pct": -0.017885777272727273,
+          "profit_factor": 0.4413541653922004,
+          "max_drawdown": -0.15769867817989802,
+          "tax": 870.1234235678522,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 6,
+          "hit_rate": 0.6666666666666666,
+          "avg_trade_pnl": 551.7457806461292,
+          "avg_trade_pct": 0.020129955,
+          "profit_factor": 2.65149849045585,
+          "max_drawdown": -0.06374347691310034,
+          "tax": 977.810320842025,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -69004.59626118974,
+        "trades": 28,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "rsi_35_bracket_6_4_25000: FAIL. Trades 28. Hit rate 0.393. Profit factor 0.683. Average trade \u20b9-250.699 (-0.007 of the fill). Drawdown -0.088. Walk-forward positive 0.765. Deflated Sharpe 2.75e-05. Tax \u20b92772.469. Holdout trades 18, holdout average \u20b9-38.509. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "pullback_50_hold_5_500",
+      "rule": "pullback_50_hold_5",
+      "entry": "pullback_50",
+      "exit": "hold_5",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 32,
+      "hit_rate": 0.1875,
+      "avg_trade_pnl": -13.626985048522137,
+      "avg_trade_pct": -0.0433420725,
+      "profit_factor": 0.15316161201928213,
+      "net_return": -0.01286252870772353,
+      "max_drawdown": -0.21360344922176655,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "deflated_sharpe_probability": 4.594813418634658e-11,
+      "tax": 14.527035842104917,
+      "costs": 533.065675710604,
+      "unaffordable": 84,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 31,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 18,
+          "hit_rate": 0.2777777777777778,
+          "avg_trade_pnl": -10.140858340831794,
+          "avg_trade_pct": -0.028975615555555556,
+          "profit_factor": 0.2838095207653788,
+          "max_drawdown": -0.3359146860914971,
+          "tax": 13.333215978530326,
+          "unaffordable": 21,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 14,
+          "hit_rate": 0.07142857142857142,
+          "avg_trade_pnl": -18.109147958409718,
+          "avg_trade_pct": -0.061813231428571425,
+          "profit_factor": 0.025121657962170068,
+          "max_drawdown": -0.4447940180797014,
+          "tax": 1.1938198635745907,
+          "unaffordable": 32,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 26718,
+        "average": 0.1860720809758558,
+        "trades": 116,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "pullback_50_hold_5_500: FAIL. Trades 32. Hit rate 0.188. Profit factor 0.153. Average trade \u20b9-13.627 (-0.043 of the fill). Drawdown -0.214. Walk-forward positive 0.941. Deflated Sharpe 4.59e-11. Tax \u20b914.527. Holdout trades 0, holdout average \u20b9\u2014. Break-even ticket \u20b926718 (average \u20b90.186 across 116 trades)."
+    },
+    {
+      "id": "pullback_50_hold_5_25000",
+      "rule": "pullback_50_hold_5",
+      "entry": "pullback_50",
+      "exit": "hold_5",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 116,
+      "hit_rate": 0.5,
+      "avg_trade_pnl": -19.407363139248734,
+      "avg_trade_pct": 4.420586206896578e-05,
+      "profit_factor": 0.9567698386873325,
+      "net_return": 0.2863941577516824,
+      "max_drawdown": -0.1252899565215273,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "deflated_sharpe_probability": 0.00030449436966967225,
+      "tax": 9179.341005800605,
+      "costs": 8895.913763352435,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 93,
+        "hit_rate": 0.5591397849462365,
+        "avg_trade_pnl": 10.274656432148113,
+        "avg_trade_pct": 0.0007279736559139783,
+        "profit_factor": 1.042263305488672,
+        "net_return": 0.34793556755145105,
+        "max_drawdown": -0.06507251560365557,
+        "tax": 5192.438092521839,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 31,
+          "hit_rate": 0.4838709677419355,
+          "avg_trade_pnl": -74.5421375210157,
+          "avg_trade_pct": -0.001281326129032258,
+          "profit_factor": 0.8539348629185123,
+          "max_drawdown": -0.1971447531434991,
+          "tax": 2487.5416142036293,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 39,
+          "hit_rate": 0.48717948717948717,
+          "avg_trade_pnl": -0.8296875060544627,
+          "avg_trade_pct": 0.0007421800000000003,
+          "profit_factor": 0.9981741992795555,
+          "max_drawdown": -0.17630112364804018,
+          "tax": 3261.386185823484,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 46,
+          "hit_rate": 0.5217391304347826,
+          "avg_trade_pnl": 1.9980424290164829,
+          "avg_trade_pct": 0.00034573847826086993,
+          "profit_factor": 1.0049592348806375,
+          "max_drawdown": -0.1961216402386755,
+          "tax": 3430.413205773492,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 26718,
+        "average": 0.1860720809758558,
+        "trades": 116,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "pullback_50_hold_5_25000: FAIL. Trades 116. Hit rate 0.500. Profit factor 0.957. Average trade \u20b9-19.407 (4.42e-05 of the fill). Drawdown -0.125. Walk-forward positive 0.765. Deflated Sharpe 0.000. Tax \u20b99179.341. Holdout trades 93, holdout average \u20b910.275. Break-even ticket \u20b926718 (average \u20b90.186 across 116 trades)."
+    },
+    {
+      "id": "pullback_50_hold_10_500",
+      "rule": "pullback_50_hold_10",
+      "entry": "pullback_50",
+      "exit": "hold_10",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 29,
+      "hit_rate": 0.1724137931034483,
+      "avg_trade_pnl": -17.145267442533406,
+      "avg_trade_pct": -0.05048409137931034,
+      "profit_factor": 0.08162946264981,
+      "net_return": -0.057815041863658156,
+      "max_drawdown": -0.17737514072404303,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 5.6565863104651726e-14,
+      "tax": 8.083320405832442,
+      "costs": 484.347955427637,
+      "unaffordable": 60,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 26,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 15,
+          "hit_rate": 0.06666666666666667,
+          "avg_trade_pnl": -16.92517862945491,
+          "avg_trade_pct": -0.04716713933333334,
+          "profit_factor": 0.01387701308113716,
+          "max_drawdown": -0.3452401010070679,
+          "tax": 0.6603460538909283,
+          "unaffordable": 14,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 14,
+          "hit_rate": 0.2857142857142857,
+          "avg_trade_pnl": -17.381076885117512,
+          "avg_trade_pct": -0.05403796857142857,
+          "profit_factor": 0.14305733703875487,
+          "max_drawdown": -0.4293907958744524,
+          "tax": 7.422974351941514,
+          "unaffordable": 20,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 7710,
+        "average": 43.954264910728114,
+        "trades": 89,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "pullback_50_hold_10_500: FAIL. Trades 29. Hit rate 0.172. Profit factor 0.082. Average trade \u20b9-17.145 (-0.050 of the fill). Drawdown -0.177. Walk-forward positive 0.882. Deflated Sharpe 5.66e-14. Tax \u20b98.083. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket \u20b97710 (average \u20b943.954 across 89 trades)."
+    },
+    {
+      "id": "pullback_50_hold_10_25000",
+      "rule": "pullback_50_hold_10",
+      "entry": "pullback_50",
+      "exit": "hold_10",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 89,
+      "hit_rate": 0.5056179775280899,
+      "avg_trade_pnl": 196.90310122133926,
+      "avg_trade_pct": 0.007723378202247191,
+      "profit_factor": 1.2863313825312492,
+      "net_return": 0.5375595307932624,
+      "max_drawdown": -0.14017651955121369,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "deflated_sharpe_probability": 0.0049786455323220236,
+      "tax": 14517.298318710536,
+      "costs": 7320.595572590321,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 1,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 73,
+        "hit_rate": 0.5616438356164384,
+        "avg_trade_pnl": 174.49116517217863,
+        "avg_trade_pct": 0.006860430547945205,
+        "profit_factor": 1.598544220313487,
+        "net_return": 0.5632876822132022,
+        "max_drawdown": -0.08130042137904703,
+        "tax": 7583.141122549496,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 26,
+          "hit_rate": 0.6538461538461539,
+          "avg_trade_pnl": 552.1646109133335,
+          "avg_trade_pct": 0.019787874615384615,
+          "profit_factor": 1.6158062803990616,
+          "max_drawdown": -0.23642025472208394,
+          "tax": 6950.787158270055,
+          "unaffordable": 0,
+          "set_aside": 1,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 29,
+          "hit_rate": 0.4482758620689655,
+          "avg_trade_pnl": -73.55697283914134,
+          "avg_trade_pct": -0.0009862875862068974,
+          "profit_factor": 0.8868479308403262,
+          "max_drawdown": -0.21188650443309442,
+          "tax": 3085.848069831879,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 34,
+          "hit_rate": 0.4411764705882353,
+          "avg_trade_pnl": 155.91906874375363,
+          "avg_trade_pct": 0.005926419411764705,
+          "profit_factor": 1.2784552307767278,
+          "max_drawdown": -0.22095498399678726,
+          "tax": 4480.663090608601,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 7710,
+        "average": 43.954264910728114,
+        "trades": 89,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "pullback_50_hold_10_25000: FAIL. Trades 89. Hit rate 0.506. Profit factor 1.286. Average trade \u20b9196.903 (0.008 of the fill). Drawdown -0.140. Walk-forward positive 0.647. Deflated Sharpe 0.005. Tax \u20b914517.298. Holdout trades 73, holdout average \u20b9174.491. Break-even ticket \u20b97710 (average \u20b943.954 across 89 trades)."
+    },
+    {
+      "id": "pullback_50_hold_20_500",
+      "rule": "pullback_50_hold_20",
+      "entry": "pullback_50",
+      "exit": "hold_20",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 29,
+      "hit_rate": 0.20689655172413793,
+      "avg_trade_pnl": -12.643988102142734,
+      "avg_trade_pct": -0.03790230206896551,
+      "profit_factor": 0.20404168381746293,
+      "net_return": 0.027785790951331935,
+      "max_drawdown": -0.14640587858918874,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "deflated_sharpe_probability": 3.846734575319033e-08,
+      "tax": 17.328074257351396,
+      "costs": 483.67987070478836,
+      "unaffordable": 39,
+      "set_aside": {
+        "BAJFINANCE": 2,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 18,
+          "set_aside": 2,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 13,
+          "hit_rate": 0.07692307692307693,
+          "avg_trade_pnl": -12.818362943781995,
+          "avg_trade_pct": -0.03497649,
+          "profit_factor": 0.2431558890729766,
+          "max_drawdown": -0.3420344504328554,
+          "tax": 9.895469956699596,
+          "unaffordable": 9,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 16,
+          "hit_rate": 0.3125,
+          "avg_trade_pnl": -12.502308543310834,
+          "avg_trade_pct": -0.040279524375,
+          "profit_factor": 0.16823238624582082,
+          "max_drawdown": -0.33530391645913604,
+          "tax": 7.4326043006518,
+          "unaffordable": 12,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 7710,
+        "average": 85.66140772601602,
+        "trades": 68,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "pullback_50_hold_20_500: FAIL. Trades 29. Hit rate 0.207. Profit factor 0.204. Average trade \u20b9-12.644 (-0.038 of the fill). Drawdown -0.146. Walk-forward positive 0.824. Deflated Sharpe 3.85e-08. Tax \u20b917.328. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket \u20b97710 (average \u20b985.661 across 68 trades)."
+    },
+    {
+      "id": "pullback_50_hold_20_25000",
+      "rule": "pullback_50_hold_20",
+      "entry": "pullback_50",
+      "exit": "hold_20",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 68,
+      "hit_rate": 0.5882352941176471,
+      "avg_trade_pnl": 353.3463512158945,
+      "avg_trade_pct": 0.015021152647058823,
+      "profit_factor": 1.361958460439899,
+      "net_return": 0.597006704600165,
+      "max_drawdown": -0.19188465419802747,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "deflated_sharpe_probability": 0.006213336140279968,
+      "tax": 16660.30194047111,
+      "costs": 5763.92849684813,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 2,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 55,
+        "hit_rate": 0.5272727272727272,
+        "avg_trade_pnl": 174.2116538757612,
+        "avg_trade_pct": 0.006635720727272728,
+        "profit_factor": 1.4609420654680976,
+        "net_return": 0.5043432513742647,
+        "max_drawdown": -0.07806784227746444,
+        "tax": 6746.07109614689,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 18,
+          "hit_rate": 0.6111111111111112,
+          "avg_trade_pnl": 1290.7649088490045,
+          "avg_trade_pct": 0.041959166111111106,
+          "profit_factor": 2.198014043582915,
+          "max_drawdown": -0.2559285945818659,
+          "tax": 7852.31097030278,
+          "unaffordable": 0,
+          "set_aside": 2,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 22,
+          "hit_rate": 0.5,
+          "avg_trade_pnl": 150.66503293947966,
+          "avg_trade_pct": 0.0064858699999999995,
+          "profit_factor": 1.221430305442583,
+          "max_drawdown": -0.27128021936481417,
+          "tax": 3376.5099131318143,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 28,
+          "hit_rate": 0.6428571428571429,
+          "avg_trade_pnl": -90.03025718820753,
+          "avg_trade_pct": 0.004410151785714285,
+          "profit_factor": 0.921271052543002,
+          "max_drawdown": -0.4716905199003184,
+          "tax": 5431.481057036514,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": 7710,
+        "average": 85.66140772601602,
+        "trades": 68,
+        "reason": "average after tax is at least zero and every validation trade fits"
+      },
+      "plain": "pullback_50_hold_20_25000: FAIL. Trades 68. Hit rate 0.588. Profit factor 1.362. Average trade \u20b9353.346 (0.015 of the fill). Drawdown -0.192. Walk-forward positive 0.647. Deflated Sharpe 0.006. Tax \u20b916660.302. Holdout trades 55, holdout average \u20b9174.212. Break-even ticket \u20b97710 (average \u20b985.661 across 68 trades)."
+    },
+    {
+      "id": "pullback_50_bracket_6_4_500",
+      "rule": "pullback_50_bracket_6_4",
+      "entry": "pullback_50",
+      "exit": "bracket_6_4",
+      "capital": 500.0,
+      "pass": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_trades_below_30",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 24,
+      "hit_rate": 0.125,
+      "avg_trade_pnl": -20.38959670914439,
+      "avg_trade_pct": -0.063072995,
+      "profit_factor": 0.01583741841807383,
+      "net_return": -0.049675767901735224,
+      "max_drawdown": -0.20033294160280124,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "deflated_sharpe_probability": 0.0,
+      "tax": 1.4501837615019402,
+      "costs": 399.3966106579638,
+      "unaffordable": 75,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 0,
+        "hit_rate": null,
+        "avg_trade_pnl": null,
+        "avg_trade_pct": null,
+        "profit_factor": null,
+        "net_return": 0.3339271095745542,
+        "max_drawdown": -5.274776283559213e-05,
+        "tax": 0.0,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 0,
+          "hit_rate": null,
+          "avg_trade_pnl": null,
+          "avg_trade_pct": null,
+          "profit_factor": null,
+          "max_drawdown": -0.005460788181573251,
+          "tax": 0.0,
+          "unaffordable": 30,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 12,
+          "hit_rate": 0.25,
+          "avg_trade_pnl": -20.223904127981314,
+          "avg_trade_pct": -0.05746274083333333,
+          "profit_factor": 0.031428444462902806,
+          "max_drawdown": -0.3257505706833027,
+          "tax": 1.4501837615019402,
+          "unaffordable": 19,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 12,
+          "hit_rate": 0.0,
+          "avg_trade_pnl": -20.555289290307464,
+          "avg_trade_pct": -0.06868324916666667,
+          "profit_factor": 0.0,
+          "max_drawdown": -0.436498187198908,
+          "tax": 0.0,
+          "unaffordable": 26,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -51121.242104277335,
+        "trades": 99,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "pullback_50_bracket_6_4_500: FAIL. Trades 24. Hit rate 0.125. Profit factor 0.016. Average trade \u20b9-20.390 (-0.063 of the fill). Drawdown -0.200. Walk-forward positive 0.882. Deflated Sharpe 0.000. Tax \u20b91.450. Holdout trades 0, holdout average \u20b9\u2014. Sample is too small for the 30-trade gate. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    },
+    {
+      "id": "pullback_50_bracket_6_4_25000",
+      "rule": "pullback_50_bracket_6_4",
+      "entry": "pullback_50",
+      "exit": "bracket_6_4",
+      "capital": 25000.0,
+      "pass": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 99,
+      "hit_rate": 0.43434343434343436,
+      "avg_trade_pnl": -147.18578506449717,
+      "avg_trade_pct": -0.005737271515151515,
+      "profit_factor": 0.7608050253789512,
+      "net_return": 0.08175022635367846,
+      "max_drawdown": -0.10405028388629955,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "deflated_sharpe_probability": 1.4027790882775726e-06,
+      "tax": 8542.701734354509,
+      "costs": 6960.229897430825,
+      "unaffordable": 0,
+      "set_aside": {
+        "BAJFINANCE": 0,
+        "BHARTIARTL": 0,
+        "ICICIBANK": 0
+      },
+      "holdout": {
+        "trades": 62,
+        "hit_rate": 0.5806451612903226,
+        "avg_trade_pnl": 224.71274863452837,
+        "avg_trade_pct": 0.009136903225806452,
+        "profit_factor": 1.533870158442848,
+        "net_return": 0.5817207961182578,
+        "max_drawdown": -0.06702888561214837,
+        "tax": 8758.4048787512,
+        "pass": false,
+        "note": "Holdout. Not a gate pass."
+      },
+      "sleeves": [
+        {
+          "symbol": "BAJFINANCE",
+          "trades": 30,
+          "hit_rate": 0.5,
+          "avg_trade_pnl": 30.45600681278016,
+          "avg_trade_pct": 0.0013530766666666673,
+          "profit_factor": 1.0479170193734528,
+          "max_drawdown": -0.1288831504610558,
+          "tax": 3686.2940482389295,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "trades": 31,
+          "hit_rate": 0.41935483870967744,
+          "avg_trade_pnl": -206.3719826679464,
+          "avg_trade_pct": -0.0077991158064516135,
+          "profit_factor": 0.6541796604571392,
+          "max_drawdown": -0.16031755187322527,
+          "tax": 2232.3079708637683,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "trades": 38,
+          "hit_rate": 0.39473684210526316,
+          "avg_trade_pnl": -239.14582797532324,
+          "avg_trade_pct": -0.00965288394736842,
+          "profit_factor": 0.6108273291166245,
+          "max_drawdown": -0.27603398912200705,
+          "tax": 2624.0997152518103,
+          "unaffordable": 0,
+          "set_aside": 0,
+          "hurdles_cleared": false
+        }
+      ],
+      "break_even_ticket": {
+        "ticket": null,
+        "average": -51121.242104277335,
+        "trades": 99,
+        "reason": "average trade is still negative at \u20b91 crore"
+      },
+      "plain": "pullback_50_bracket_6_4_25000: FAIL. Trades 99. Hit rate 0.434. Profit factor 0.761. Average trade \u20b9-147.186 (-0.006 of the fill). Drawdown -0.104. Walk-forward positive 0.765. Deflated Sharpe 1.40e-06. Tax \u20b98542.702. Holdout trades 62, holdout average \u20b9224.713. Break-even ticket: none. average trade is still negative at \u20b91 crore."
+    }
+  ],
+  "test_window_used_for_pass": false,
+  "note": "A dip is known at the close. The buy is the next open. One position per name, with no add while it is open. The ticket is the cash for that name. The pool is the sum of the three names. Delivery costs use the April 2026 cash schedule. Brokerage in that schedule is \u20b90. DP is \u20b915.93 on each sell. Short-term capital gains tax is a separate line and is taken out of a winning trade. The pass uses 2016\u20132021 only. 2022 onward is reported and is not a pass. Deflated Sharpe counts these 40 trials on top of the 737 already scored."
+}

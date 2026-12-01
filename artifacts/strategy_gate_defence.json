@@ -1,0 +1,3965 @@
+{
+  "generated_at": "2026-10-28T09:12:53.210238+05:30",
+  "tried": 60,
+  "passed": 2,
+  "enabled": [
+    "defence_escalation_h4",
+    "defence_escalation_h8"
+  ],
+  "trials": 173,
+  "prior_trials": 113,
+  "min_trades": 30,
+  "gate_relaxed": false,
+  "official_index": {
+    "name": "Nifty India Defence",
+    "launch": "2022-01-19",
+    "used": false,
+    "plain": "The index was launched on 19 January 2022. Its back history was not used. The basket below is the equal-weight set of names that already had an EQ print."
+  },
+  "order_wins": {
+    "id": "defence_order_wins",
+    "status": "blocked",
+    "plain": "Not scored. A complete, dated tape of defence order wins was not assembled. Individual contract announcements were not picked out after the fact."
+  },
+  "events": [
+    {
+      "id": "uri_2016",
+      "family": "escalation",
+      "name": "Uri attack",
+      "public_at": "2016-09-18T17:38:00+05:30",
+      "source": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=150881",
+      "source_title": "PIB, Ministry of Defence, Statement by DGMO, 18 September 2016, 17:38 IST"
+    },
+    {
+      "id": "surgical_strike_2016",
+      "family": "escalation",
+      "name": "Surgical strikes announced",
+      "public_at": "2016-09-29T14:31:00+05:30",
+      "source": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=151242",
+      "source_title": "PIB, Ministry of Defence, Press Statement by DGMO, 29 September 2016, 14:31 IST"
+    },
+    {
+      "id": "doklam_statement_2017",
+      "family": "escalation",
+      "name": "Doklam, MEA account of the 16 June face-off",
+      "public_at": "2017-06-30T18:00:00+05:30",
+      "source": "https://www.mea.gov.in/press-releases.htm?dtl/28572/Recent_Developments_in_Doklam_Area",
+      "source_title": "MEA press release, Recent Developments in Doklam Area, 30 June 2017. It dates the PLA road party to 16 June."
+    },
+    {
+      "id": "doklam_disengagement_2017",
+      "family": "escalation",
+      "name": "Doklam disengagement",
+      "public_at": "2017-08-28T18:00:00+05:30",
+      "source": "https://mea.gov.in/press-releases.htm?dtl/28893/Press_Statement_on_Doklam_disengagement_understanding",
+      "source_title": "MEA press release, Press Statement on Doklam disengagement understanding, 28 August 2017"
+    },
+    {
+      "id": "pulwama_2019",
+      "family": "escalation",
+      "name": "Pulwama attack",
+      "public_at": "2019-02-14T16:00:00+05:30",
+      "source": "https://www.pmindia.gov.in/en/news_updates/pms-statement-on-terror-attack-in-pulwama/",
+      "source_title": "Prime Minister of India, statement on the Pulwama terror attack, 14 February 2019. The attack was that morning."
+    },
+    {
+      "id": "balakot_2019",
+      "family": "escalation",
+      "name": "Balakot strike announced",
+      "public_at": "2019-02-26T16:00:00+05:30",
+      "source": "https://www.mea.gov.in/Speeches-Statements.htm?dtl/31089/Statement_by_Foreign_Secretary_on_26_February_2019_on_the_Strike_on_JeM_training_camp_at_Balakot",
+      "source_title": "MEA, Statement by the Foreign Secretary, 26 February 2019"
+    },
+    {
+      "id": "galwan_2020",
+      "family": "escalation",
+      "name": "Galwan clash made public",
+      "public_at": "2020-06-16T21:00:00+05:30",
+      "source": "https://www.thehindu.com/news/national/indian-army-says-20-soldiers-killed-in-clash-with-chinese-troops-in-the-galwan-area/article61668218.ece",
+      "source_title": "The Hindu, 16 June 2020, reporting the Army's late-night statement on the clash of the night of 15/16 June. MEA confirmed the 15 June date on 20 June 2020."
+    },
+    {
+      "id": "budget_2016",
+      "family": "budget",
+      "name": "Union Budget 2016-17",
+      "public_at": "2016-02-29T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Budget documents for 2016-17 are listed for 29 February 2016."
+    },
+    {
+      "id": "budget_2017",
+      "family": "budget",
+      "name": "Union Budget 2017-18",
+      "public_at": "2017-02-01T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Presented 1 February 2017, the first year of the 1 February date."
+    },
+    {
+      "id": "budget_2018",
+      "family": "budget",
+      "name": "Union Budget 2018-19",
+      "public_at": "2018-02-01T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Presented 1 February 2018."
+    },
+    {
+      "id": "budget_2019_interim",
+      "family": "budget",
+      "name": "Interim Union Budget 2019-20",
+      "public_at": "2019-02-01T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Interim Budget presented 1 February 2019."
+    },
+    {
+      "id": "budget_2019",
+      "family": "budget",
+      "name": "Union Budget 2019-20",
+      "public_at": "2019-07-05T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Full Budget presented 5 July 2019."
+    },
+    {
+      "id": "budget_2020",
+      "family": "budget",
+      "name": "Union Budget 2020-21",
+      "public_at": "2020-02-01T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Presented 1 February 2020."
+    },
+    {
+      "id": "budget_2021",
+      "family": "budget",
+      "name": "Union Budget 2021-22",
+      "public_at": "2021-02-01T11:00:00+05:30",
+      "source": "https://www.indiabudget.gov.in/previous_union_budget.php",
+      "source_title": "Presented 1 February 2021."
+    }
+  ],
+  "universe_first_print": [
+    {
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics",
+      "first_eq_print": "2018-03-28",
+      "in_panel": true
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics",
+      "first_eq_print": "2014-07-01",
+      "in_panel": true
+    },
+    {
+      "symbol": "BDL",
+      "name": "Bharat Dynamics",
+      "first_eq_print": "2018-03-23",
+      "in_panel": true
+    },
+    {
+      "symbol": "MAZDOCK",
+      "name": "Mazagon Dock Shipbuilders",
+      "first_eq_print": "2020-10-12",
+      "in_panel": true
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "name": "Cochin Shipyard",
+      "first_eq_print": "2017-08-11",
+      "in_panel": true
+    },
+    {
+      "symbol": "GRSE",
+      "name": "Garden Reach Shipbuilders",
+      "first_eq_print": "2018-10-10",
+      "in_panel": true
+    },
+    {
+      "symbol": "BEML",
+      "name": "BEML",
+      "first_eq_print": "2014-08-06",
+      "in_panel": true
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "name": "Data Patterns",
+      "first_eq_print": null,
+      "in_panel": false
+    },
+    {
+      "symbol": "ASTRAMICRO",
+      "name": "Astra Microwave",
+      "first_eq_print": "2014-07-01",
+      "in_panel": true
+    },
+    {
+      "symbol": "PARAS",
+      "name": "Paras Defence",
+      "first_eq_print": "2021-10-18",
+      "in_panel": true
+    },
+    {
+      "symbol": "SOLARINDS",
+      "name": "Solar Industries",
+      "first_eq_print": "2014-08-06",
+      "in_panel": true
+    },
+    {
+      "symbol": "BHARATFORG",
+      "name": "Bharat Forge",
+      "first_eq_print": "2014-07-01",
+      "in_panel": true
+    }
+  ],
+  "data_patterns_note": "DATAPATTNS has an EQ print on 24 December 2021 in the NSE bhavcopy. It has fewer than 20 sessions before the window ends, so it is not in the panel and takes no trade.",
+  "variants": [
+    {
+      "id": "defence_escalation_h1",
+      "family": "escalation",
+      "hold": 1,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 42,
+      "win_rate": 0.47619047619047616,
+      "profit_factor": 1.256038097604424,
+      "avg_trade_pnl": 412.0962065471907,
+      "net_return": 0.3849883185678955,
+      "max_drawdown": -0.021171342845699437,
+      "deflated_sharpe_probability": 0.0075723349204583346,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.33841720329226677,
+      "events_used": 7,
+      "plain": "defence_escalation_h1: FAIL. Trades 42. Profit factor 1.256. Average trade \u20b9412.096. Account net 0.385."
+    },
+    {
+      "id": "defence_escalation_h2",
+      "family": "escalation",
+      "hold": 2,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 40,
+      "win_rate": 0.55,
+      "profit_factor": 2.9641554407250856,
+      "avg_trade_pnl": 2841.347345296325,
+      "net_return": 0.49364518134145774,
+      "max_drawdown": -0.02182806203787946,
+      "deflated_sharpe_probability": 0.17389337067744703,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3499264219468394,
+      "events_used": 7,
+      "plain": "defence_escalation_h2: FAIL. Trades 40. Profit factor 2.964. Average trade \u20b92841.347. Account net 0.494."
+    },
+    {
+      "id": "defence_escalation_h3",
+      "family": "escalation",
+      "hold": 3,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 40,
+      "win_rate": 0.7,
+      "profit_factor": 8.174377316790201,
+      "avg_trade_pnl": 6219.312917399397,
+      "net_return": 0.6459136499731626,
+      "max_drawdown": -0.015340430490285772,
+      "deflated_sharpe_probability": 0.8858172606651509,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3592087871854355,
+      "events_used": 7,
+      "plain": "defence_escalation_h3: FAIL. Trades 40. Profit factor 8.174. Average trade \u20b96219.313. Account net 0.646."
+    },
+    {
+      "id": "defence_escalation_h4",
+      "family": "escalation",
+      "hold": 4,
+      "pass": true,
+      "sample_too_small_for_gate": false,
+      "reasons": [],
+      "trades": 39,
+      "win_rate": 0.7435897435897436,
+      "profit_factor": 11.072300626149294,
+      "avg_trade_pnl": 8135.563471335753,
+      "net_return": 0.7198874311959726,
+      "max_drawdown": -0.015344754423166629,
+      "deflated_sharpe_probability": 0.9664040087086934,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.35909191003437524,
+      "events_used": 7,
+      "plain": "defence_escalation_h4: PASS. Trades 39. Profit factor 11.072. Average trade \u20b98135.563. Account net 0.720."
+    },
+    {
+      "id": "defence_escalation_h5",
+      "family": "escalation",
+      "hold": 5,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 39,
+      "win_rate": 0.7692307692307693,
+      "profit_factor": 10.417104454618675,
+      "avg_trade_pnl": 8109.284489160147,
+      "net_return": 0.7145513779032242,
+      "max_drawdown": -0.015353253347614615,
+      "deflated_sharpe_probability": 0.9363443573643448,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.36377792637007333,
+      "events_used": 7,
+      "plain": "defence_escalation_h5: FAIL. Trades 39. Profit factor 10.417. Average trade \u20b98109.284. Account net 0.715."
+    },
+    {
+      "id": "defence_escalation_h6",
+      "family": "escalation",
+      "hold": 6,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 38,
+      "win_rate": 0.8421052631578947,
+      "profit_factor": 15.871491303884664,
+      "avg_trade_pnl": 8467.966351487481,
+      "net_return": 0.7252630615274795,
+      "max_drawdown": -0.01884646726107997,
+      "deflated_sharpe_probability": 0.8705983635349636,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3592595312887945,
+      "events_used": 7,
+      "plain": "defence_escalation_h6: FAIL. Trades 38. Profit factor 15.871. Average trade \u20b98467.966. Account net 0.725."
+    },
+    {
+      "id": "defence_escalation_h7",
+      "family": "escalation",
+      "hold": 7,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 40,
+      "win_rate": 0.825,
+      "profit_factor": 13.899199375785301,
+      "avg_trade_pnl": 8749.773006455604,
+      "net_return": 0.7516588536889854,
+      "max_drawdown": -0.021678807275098966,
+      "deflated_sharpe_probability": 0.8334971106303588,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.36553469241782977,
+      "events_used": 7,
+      "plain": "defence_escalation_h7: FAIL. Trades 40. Profit factor 13.899. Average trade \u20b98749.773. Account net 0.752."
+    },
+    {
+      "id": "defence_escalation_h8",
+      "family": "escalation",
+      "hold": 8,
+      "pass": true,
+      "sample_too_small_for_gate": false,
+      "reasons": [],
+      "trades": 38,
+      "win_rate": 0.868421052631579,
+      "profit_factor": 28.33233984686652,
+      "avg_trade_pnl": 11460.118794553686,
+      "net_return": 0.8449931313951287,
+      "max_drawdown": -0.02168240610987593,
+      "deflated_sharpe_probability": 0.9661113641463007,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3655006697217458,
+      "events_used": 7,
+      "plain": "defence_escalation_h8: PASS. Trades 38. Profit factor 28.332. Average trade \u20b911460.119. Account net 0.845."
+    },
+    {
+      "id": "defence_escalation_h9",
+      "family": "escalation",
+      "hold": 9,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 40,
+      "win_rate": 0.875,
+      "profit_factor": 7.976028109944313,
+      "avg_trade_pnl": 8030.4868036610815,
+      "net_return": 0.710518023979666,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.37090703036335104,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.38252869521889243,
+      "events_used": 7,
+      "plain": "defence_escalation_h9: FAIL. Trades 40. Profit factor 7.976. Average trade \u20b98030.487. Account net 0.711."
+    },
+    {
+      "id": "defence_escalation_h10",
+      "family": "escalation",
+      "hold": 10,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 37,
+      "win_rate": 0.7837837837837838,
+      "profit_factor": 8.916988570197478,
+      "avg_trade_pnl": 7259.855958207659,
+      "net_return": 0.650367143525292,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.25311274262994105,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.37320446474028945,
+      "events_used": 7,
+      "plain": "defence_escalation_h10: FAIL. Trades 37. Profit factor 8.917. Average trade \u20b97259.856. Account net 0.650."
+    },
+    {
+      "id": "defence_escalation_h11",
+      "family": "escalation",
+      "hold": 11,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 38,
+      "win_rate": 0.8157894736842105,
+      "profit_factor": 14.973419211500413,
+      "avg_trade_pnl": 10384.1713077942,
+      "net_return": 0.7940578126934408,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.5232621625217514,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3759123182842796,
+      "events_used": 7,
+      "plain": "defence_escalation_h11: FAIL. Trades 38. Profit factor 14.973. Average trade \u20b910384.171. Account net 0.794."
+    },
+    {
+      "id": "defence_escalation_h12",
+      "family": "escalation",
+      "hold": 12,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 37,
+      "win_rate": 0.8648648648648649,
+      "profit_factor": 26.5148600144783,
+      "avg_trade_pnl": 11563.096413298375,
+      "net_return": 0.8286238698247541,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.6148284495509072,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.37810327223701434,
+      "events_used": 7,
+      "plain": "defence_escalation_h12: FAIL. Trades 37. Profit factor 26.515. Average trade \u20b911563.096. Account net 0.829."
+    },
+    {
+      "id": "defence_escalation_h13",
+      "family": "escalation",
+      "hold": 13,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 37,
+      "win_rate": 0.8918918918918919,
+      "profit_factor": 25.851515518726707,
+      "avg_trade_pnl": 12956.788057890522,
+      "net_return": 0.8832024394596194,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.6780521113805971,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.39312349914299727,
+      "events_used": 7,
+      "plain": "defence_escalation_h13: FAIL. Trades 37. Profit factor 25.852. Average trade \u20b912956.788. Account net 0.883."
+    },
+    {
+      "id": "defence_escalation_h14",
+      "family": "escalation",
+      "hold": 14,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 38,
+      "win_rate": 0.868421052631579,
+      "profit_factor": 25.716425043976656,
+      "avg_trade_pnl": 13237.637050570489,
+      "net_return": 0.9065501558783713,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.6844529691835946,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.4004309091740972,
+      "events_used": 7,
+      "plain": "defence_escalation_h14: FAIL. Trades 38. Profit factor 25.716. Average trade \u20b913237.637. Account net 0.907."
+    },
+    {
+      "id": "defence_escalation_h15",
+      "family": "escalation",
+      "hold": 15,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 38,
+      "win_rate": 0.868421052631579,
+      "profit_factor": 26.62110949199965,
+      "avg_trade_pnl": 13751.488968212672,
+      "net_return": 0.9308751560694675,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.7111876255215446,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3989528826965447,
+      "events_used": 7,
+      "plain": "defence_escalation_h15: FAIL. Trades 38. Profit factor 26.621. Average trade \u20b913751.489. Account net 0.931."
+    },
+    {
+      "id": "defence_escalation_h16",
+      "family": "escalation",
+      "hold": 16,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 36,
+      "win_rate": 0.8611111111111112,
+      "profit_factor": 37.37429337827426,
+      "avg_trade_pnl": 15318.567791926009,
+      "net_return": 0.9626935434168566,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.7710802326962602,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.402276068525141,
+      "events_used": 7,
+      "plain": "defence_escalation_h16: FAIL. Trades 36. Profit factor 37.374. Average trade \u20b915318.568. Account net 0.963."
+    },
+    {
+      "id": "defence_escalation_h17",
+      "family": "escalation",
+      "hold": 17,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 36,
+      "win_rate": 0.8611111111111112,
+      "profit_factor": 47.46834086610755,
+      "avg_trade_pnl": 14300.151655983052,
+      "net_return": 0.9174751282837501,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.672146044890541,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3965220821487103,
+      "events_used": 7,
+      "plain": "defence_escalation_h17: FAIL. Trades 36. Profit factor 47.468. Average trade \u20b914300.152. Account net 0.917."
+    },
+    {
+      "id": "defence_escalation_h18",
+      "family": "escalation",
+      "hold": 18,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 37,
+      "win_rate": 0.8918918918918919,
+      "profit_factor": 79.2889093317899,
+      "avg_trade_pnl": 16388.924291541745,
+      "net_return": 1.020179733007514,
+      "max_drawdown": -0.040392540396592125,
+      "deflated_sharpe_probability": 0.775024548659252,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.39825528824463086,
+      "events_used": 7,
+      "plain": "defence_escalation_h18: FAIL. Trades 37. Profit factor 79.289. Average trade \u20b916388.924. Account net 1.020."
+    },
+    {
+      "id": "defence_escalation_h19",
+      "family": "escalation",
+      "hold": 19,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 37,
+      "win_rate": 0.8108108108108109,
+      "profit_factor": 16.4524292786666,
+      "avg_trade_pnl": 13769.059822355219,
+      "net_return": 0.9048288723696356,
+      "max_drawdown": -0.0524992258968453,
+      "deflated_sharpe_probability": 0.515397613545068,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.39531725055784017,
+      "events_used": 7,
+      "plain": "defence_escalation_h19: FAIL. Trades 37. Profit factor 16.452. Average trade \u20b913769.060. Account net 0.905."
+    },
+    {
+      "id": "defence_escalation_h20",
+      "family": "escalation",
+      "hold": 20,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 36,
+      "win_rate": 0.8055555555555556,
+      "profit_factor": 13.839802656389137,
+      "avg_trade_pnl": 13682.200161445595,
+      "net_return": 0.8856734410294094,
+      "max_drawdown": -0.06584550825626534,
+      "deflated_sharpe_probability": 0.4649920311029582,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 1.0,
+      "trades_at_500": 1,
+      "net_at_500": 0.3957178691311012,
+      "events_used": 7,
+      "plain": "defence_escalation_h20: FAIL. Trades 36. Profit factor 13.840. Average trade \u20b913682.200. Account net 0.886."
+    },
+    {
+      "id": "defence_budget_h1",
+      "family": "budget",
+      "hold": 1,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 48,
+      "win_rate": 0.2708333333333333,
+      "profit_factor": 0.30285479407451915,
+      "avg_trade_pnl": -2376.2593755581775,
+      "net_return": 0.23703862098397654,
+      "max_drawdown": -0.061459200491838506,
+      "deflated_sharpe_probability": 2.5181413981778533e-07,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.33384483311362256,
+      "events_used": 7,
+      "plain": "defence_budget_h1: FAIL. Trades 48. Profit factor 0.303. Average trade \u20b9-2376.259. Account net 0.237."
+    },
+    {
+      "id": "defence_budget_h2",
+      "family": "budget",
+      "hold": 2,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 48,
+      "win_rate": 0.375,
+      "profit_factor": 0.4976876380508261,
+      "avg_trade_pnl": -2147.8975660756946,
+      "net_return": 0.2516059071131127,
+      "max_drawdown": -0.09251150943449582,
+      "deflated_sharpe_probability": 4.445262199648248e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.3396328377217732,
+      "events_used": 7,
+      "plain": "defence_budget_h2: FAIL. Trades 48. Profit factor 0.498. Average trade \u20b9-2147.898. Account net 0.252."
+    },
+    {
+      "id": "defence_budget_h3",
+      "family": "budget",
+      "hold": 3,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 48,
+      "win_rate": 0.5,
+      "profit_factor": 0.7493295653854727,
+      "avg_trade_pnl": -899.477730993156,
+      "net_return": 0.3229316209598274,
+      "max_drawdown": -0.06410715338951212,
+      "deflated_sharpe_probability": 0.0007491851111104397,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.3331045928074472,
+      "events_used": 7,
+      "plain": "defence_budget_h3: FAIL. Trades 48. Profit factor 0.749. Average trade \u20b9-899.478. Account net 0.323."
+    },
+    {
+      "id": "defence_budget_h4",
+      "family": "budget",
+      "hold": 4,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.5306122448979592,
+      "profit_factor": 0.9421006066744969,
+      "avg_trade_pnl": -172.647825648345,
+      "net_return": 0.35976880009891143,
+      "max_drawdown": -0.06408387830371964,
+      "deflated_sharpe_probability": 0.002737005950565974,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.32655069146104565,
+      "events_used": 7,
+      "plain": "defence_budget_h4: FAIL. Trades 49. Profit factor 0.942. Average trade \u20b9-172.648. Account net 0.360."
+    },
+    {
+      "id": "defence_budget_h5",
+      "family": "budget",
+      "hold": 5,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 48,
+      "win_rate": 0.4583333333333333,
+      "profit_factor": 0.8687838038857613,
+      "avg_trade_pnl": -412.82787986892373,
+      "net_return": 0.336954343240919,
+      "max_drawdown": -0.0641152327367075,
+      "deflated_sharpe_probability": 0.001481963566788369,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.3185555273528975,
+      "events_used": 7,
+      "plain": "defence_budget_h5: FAIL. Trades 48. Profit factor 0.869. Average trade \u20b9-412.828. Account net 0.337."
+    },
+    {
+      "id": "defence_budget_h6",
+      "family": "budget",
+      "hold": 6,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.42857142857142855,
+      "profit_factor": 0.9316362918072897,
+      "avg_trade_pnl": -252.9434758858581,
+      "net_return": 0.35448400387066226,
+      "max_drawdown": -0.06403262509326269,
+      "deflated_sharpe_probability": 0.0024627684570757147,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.3225752007438243,
+      "events_used": 7,
+      "plain": "defence_budget_h6: FAIL. Trades 49. Profit factor 0.932. Average trade \u20b9-252.943. Account net 0.354."
+    },
+    {
+      "id": "defence_budget_h7",
+      "family": "budget",
+      "hold": 7,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 50,
+      "win_rate": 0.44,
+      "profit_factor": 0.9109249285496979,
+      "avg_trade_pnl": -290.0173283827715,
+      "net_return": 0.3465562518746288,
+      "max_drawdown": -0.06402610831170141,
+      "deflated_sharpe_probability": 0.0020782917757838915,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.32156853041003575,
+      "events_used": 7,
+      "plain": "defence_budget_h7: FAIL. Trades 50. Profit factor 0.911. Average trade \u20b9-290.017. Account net 0.347."
+    },
+    {
+      "id": "defence_budget_h8",
+      "family": "budget",
+      "hold": 8,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.40816326530612246,
+      "profit_factor": 0.8326532252709464,
+      "avg_trade_pnl": -643.5976480569504,
+      "net_return": 0.3262326997214746,
+      "max_drawdown": -0.08285899423331455,
+      "deflated_sharpe_probability": 0.0012248026713811977,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.32096586196753996,
+      "events_used": 7,
+      "plain": "defence_budget_h8: FAIL. Trades 49. Profit factor 0.833. Average trade \u20b9-643.598. Account net 0.326."
+    },
+    {
+      "id": "defence_budget_h9",
+      "family": "budget",
+      "hold": 9,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 50,
+      "win_rate": 0.42,
+      "profit_factor": 0.7725784419928553,
+      "avg_trade_pnl": -935.2425665210959,
+      "net_return": 0.3043608904266548,
+      "max_drawdown": -0.07269332701950959,
+      "deflated_sharpe_probability": 0.0006778887554234059,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.9411764705882353,
+      "trades_at_500": 1,
+      "net_at_500": 0.31887655677315374,
+      "events_used": 7,
+      "plain": "defence_budget_h9: FAIL. Trades 50. Profit factor 0.773. Average trade \u20b9-935.243. Account net 0.304."
+    },
+    {
+      "id": "defence_budget_h10",
+      "family": "budget",
+      "hold": 10,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.3877551020408163,
+      "profit_factor": 0.46770622364570175,
+      "avg_trade_pnl": -2633.0849659451524,
+      "net_return": 0.20490739510043188,
+      "max_drawdown": -0.07997825317066054,
+      "deflated_sharpe_probability": 2.78304388323658e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.31505979127968553,
+      "events_used": 7,
+      "plain": "defence_budget_h10: FAIL. Trades 49. Profit factor 0.468. Average trade \u20b9-2633.085. Account net 0.205."
+    },
+    {
+      "id": "defence_budget_h11",
+      "family": "budget",
+      "hold": 11,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.32653061224489793,
+      "profit_factor": 0.41407049398478,
+      "avg_trade_pnl": -3416.390671065296,
+      "net_return": 0.1634867366449715,
+      "max_drawdown": -0.08948503906068361,
+      "deflated_sharpe_probability": 5.808573630861069e-06,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.314605052932297,
+      "events_used": 7,
+      "plain": "defence_budget_h11: FAIL. Trades 49. Profit factor 0.414. Average trade \u20b9-3416.391. Account net 0.163."
+    },
+    {
+      "id": "defence_budget_h12",
+      "family": "budget",
+      "hold": 12,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 50,
+      "win_rate": 0.36,
+      "profit_factor": 0.590601182394317,
+      "avg_trade_pnl": -2243.0053007335796,
+      "net_return": 0.22385136722024557,
+      "max_drawdown": -0.07926314481911734,
+      "deflated_sharpe_probability": 8.612276029612564e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.31039028014876324,
+      "events_used": 7,
+      "plain": "defence_budget_h12: FAIL. Trades 50. Profit factor 0.591. Average trade \u20b9-2243.005. Account net 0.224."
+    },
+    {
+      "id": "defence_budget_h13",
+      "family": "budget",
+      "hold": 13,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 47,
+      "win_rate": 0.3617021276595745,
+      "profit_factor": 0.6166691552340836,
+      "avg_trade_pnl": -2186.10158943017,
+      "net_return": 0.23182345782219116,
+      "max_drawdown": -0.10463991468516143,
+      "deflated_sharpe_probability": 0.00012998924349227892,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.31118645877960405,
+      "events_used": 7,
+      "plain": "defence_budget_h13: FAIL. Trades 47. Profit factor 0.617. Average trade \u20b9-2186.102. Account net 0.232."
+    },
+    {
+      "id": "defence_budget_h14",
+      "family": "budget",
+      "hold": 14,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 50,
+      "win_rate": 0.36,
+      "profit_factor": 0.8320599946557706,
+      "avg_trade_pnl": -940.1795163161432,
+      "net_return": 0.30747345031760065,
+      "max_drawdown": -0.10379075529645654,
+      "deflated_sharpe_probability": 0.0012542859178801824,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.3270685630672381,
+      "events_used": 7,
+      "plain": "defence_budget_h14: FAIL. Trades 50. Profit factor 0.832. Average trade \u20b9-940.180. Account net 0.307."
+    },
+    {
+      "id": "defence_budget_h15",
+      "family": "budget",
+      "hold": 15,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 47,
+      "win_rate": 0.3404255319148936,
+      "profit_factor": 0.8304464603614886,
+      "avg_trade_pnl": -942.1198560598556,
+      "net_return": 0.3099827782579978,
+      "max_drawdown": -0.08810305668089846,
+      "deflated_sharpe_probability": 0.0013230539032750843,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.33054701606047443,
+      "events_used": 7,
+      "plain": "defence_budget_h15: FAIL. Trades 47. Profit factor 0.830. Average trade \u20b9-942.120. Account net 0.310."
+    },
+    {
+      "id": "defence_budget_h16",
+      "family": "budget",
+      "hold": 16,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.3673469387755102,
+      "profit_factor": 0.9186753248489925,
+      "avg_trade_pnl": -434.7574723914176,
+      "net_return": 0.3348952715564042,
+      "max_drawdown": -0.07990558055170804,
+      "deflated_sharpe_probability": 0.00222341268626014,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.32787344559489795,
+      "events_used": 7,
+      "plain": "defence_budget_h16: FAIL. Trades 49. Profit factor 0.919. Average trade \u20b9-434.757. Account net 0.335."
+    },
+    {
+      "id": "defence_budget_h17",
+      "family": "budget",
+      "hold": 17,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.32653061224489793,
+      "profit_factor": 0.7295102514904566,
+      "avg_trade_pnl": -1635.6347392050209,
+      "net_return": 0.2610265782283816,
+      "max_drawdown": -0.08047010348733896,
+      "deflated_sharpe_probability": 0.0005927439461673734,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "trades_at_500": 1,
+      "net_at_500": 0.32028251583427303,
+      "events_used": 7,
+      "plain": "defence_budget_h17: FAIL. Trades 49. Profit factor 0.730. Average trade \u20b9-1635.635. Account net 0.261."
+    },
+    {
+      "id": "defence_budget_h18",
+      "family": "budget",
+      "hold": 18,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 50,
+      "win_rate": 0.36,
+      "profit_factor": 0.7935263156939462,
+      "avg_trade_pnl": -1376.7276712931102,
+      "net_return": 0.27681352946722604,
+      "max_drawdown": -0.10250769337252752,
+      "deflated_sharpe_probability": 0.0009191803017952749,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "trades_at_500": 1,
+      "net_at_500": 0.31588555260672835,
+      "events_used": 7,
+      "plain": "defence_budget_h18: FAIL. Trades 50. Profit factor 0.794. Average trade \u20b9-1376.728. Account net 0.277."
+    },
+    {
+      "id": "defence_budget_h19",
+      "family": "budget",
+      "hold": 19,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 51,
+      "win_rate": 0.37254901960784315,
+      "profit_factor": 0.8664859139464136,
+      "avg_trade_pnl": -914.4751156361068,
+      "net_return": 0.29771493475643585,
+      "max_drawdown": -0.12750644382084286,
+      "deflated_sharpe_probability": 0.0014774845185551166,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.3193567225557179,
+      "events_used": 7,
+      "plain": "defence_budget_h19: FAIL. Trades 51. Profit factor 0.866. Average trade \u20b9-914.475. Account net 0.298."
+    },
+    {
+      "id": "defence_budget_h20",
+      "family": "budget",
+      "hold": 20,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 49,
+      "win_rate": 0.5102040816326531,
+      "profit_factor": 0.9258873739656677,
+      "avg_trade_pnl": -506.51274365481174,
+      "net_return": 0.3144865283383247,
+      "max_drawdown": -0.14940647889682623,
+      "deflated_sharpe_probability": 0.002185492491413088,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8823529411764706,
+      "trades_at_500": 1,
+      "net_at_500": 0.3168035535649887,
+      "events_used": 7,
+      "plain": "defence_budget_h20: FAIL. Trades 49. Profit factor 0.926. Average trade \u20b9-506.513. Account net 0.314."
+    },
+    {
+      "id": "defence_basket_rs_h1",
+      "family": "basket_rs",
+      "hold": 1,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1308,
+      "win_rate": 0.3929663608562691,
+      "profit_factor": 0.7232155466107939,
+      "avg_trade_pnl": -344.00276810255735,
+      "net_return": -0.21147336508563797,
+      "max_drawdown": -0.29255545455040444,
+      "deflated_sharpe_probability": 2.2150429307421504e-07,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.47058823529411764,
+      "trades_at_500": 9,
+      "net_at_500": 0.09541219560471204,
+      "events_used": 174,
+      "plain": "defence_basket_rs_h1: FAIL. Trades 1308. Profit factor 0.723. Average trade \u20b9-344.003. Account net -0.211."
+    },
+    {
+      "id": "defence_basket_rs_h2",
+      "family": "basket_rs",
+      "hold": 2,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1175,
+      "win_rate": 0.4229787234042553,
+      "profit_factor": 0.8499485109173449,
+      "avg_trade_pnl": -248.26919893124483,
+      "net_return": -0.075955658156182,
+      "max_drawdown": -0.2976903584418237,
+      "deflated_sharpe_probability": 2.720068430250855e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "trades_at_500": 8,
+      "net_at_500": 0.10566856631404997,
+      "events_used": 165,
+      "plain": "defence_basket_rs_h2: FAIL. Trades 1175. Profit factor 0.850. Average trade \u20b9-248.269. Account net -0.076."
+    },
+    {
+      "id": "defence_basket_rs_h3",
+      "family": "basket_rs",
+      "hold": 3,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1116,
+      "win_rate": 0.4175627240143369,
+      "profit_factor": 0.7641230065264266,
+      "avg_trade_pnl": -396.3377540239792,
+      "net_return": -0.26716460237200357,
+      "max_drawdown": -0.41481785494621526,
+      "deflated_sharpe_probability": 3.893908590013595e-06,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5882352941176471,
+      "trades_at_500": 7,
+      "net_at_500": 0.10521928146530435,
+      "events_used": 161,
+      "plain": "defence_basket_rs_h3: FAIL. Trades 1116. Profit factor 0.764. Average trade \u20b9-396.338. Account net -0.267."
+    },
+    {
+      "id": "defence_basket_rs_h4",
+      "family": "basket_rs",
+      "hold": 4,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 1067,
+      "win_rate": 0.42736644798500467,
+      "profit_factor": 0.8343995816114839,
+      "avg_trade_pnl": -286.7393505306868,
+      "net_return": -0.1533995929988875,
+      "max_drawdown": -0.48563496941421413,
+      "deflated_sharpe_probability": 5.5564242040506695e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "trades_at_500": 7,
+      "net_at_500": 0.09697712185343277,
+      "events_used": 158,
+      "plain": "defence_basket_rs_h4: FAIL. Trades 1067. Profit factor 0.834. Average trade \u20b9-286.739. Account net -0.153."
+    },
+    {
+      "id": "defence_basket_rs_h5",
+      "family": "basket_rs",
+      "hold": 5,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 995,
+      "win_rate": 0.4321608040201005,
+      "profit_factor": 0.781093276562719,
+      "avg_trade_pnl": -410.02322437481257,
+      "net_return": -0.26329755351899065,
+      "max_drawdown": -0.5301387522671525,
+      "deflated_sharpe_probability": 2.0599550071831452e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "trades_at_500": 7,
+      "net_at_500": 0.08325285434437468,
+      "events_used": 154,
+      "plain": "defence_basket_rs_h5: FAIL. Trades 995. Profit factor 0.781. Average trade \u20b9-410.023. Account net -0.263."
+    },
+    {
+      "id": "defence_basket_rs_h6",
+      "family": "basket_rs",
+      "hold": 6,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 928,
+      "win_rate": 0.4331896551724138,
+      "profit_factor": 0.7973783525563171,
+      "avg_trade_pnl": -402.57322693727235,
+      "net_return": -0.2441591329870465,
+      "max_drawdown": -0.5422313735662921,
+      "deflated_sharpe_probability": 3.533787123272125e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "trades_at_500": 7,
+      "net_at_500": 0.09775344744631043,
+      "events_used": 145,
+      "plain": "defence_basket_rs_h6: FAIL. Trades 928. Profit factor 0.797. Average trade \u20b9-402.573. Account net -0.244."
+    },
+    {
+      "id": "defence_basket_rs_h7",
+      "family": "basket_rs",
+      "hold": 7,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 899,
+      "win_rate": 0.44271412680756395,
+      "profit_factor": 1.0237225702677972,
+      "avg_trade_pnl": 51.70457724498575,
+      "net_return": 0.18252136609214387,
+      "max_drawdown": -0.4604543595183783,
+      "deflated_sharpe_probability": 0.0025254485446425945,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.11595049271609215,
+      "events_used": 141,
+      "plain": "defence_basket_rs_h7: FAIL. Trades 899. Profit factor 1.024. Average trade \u20b951.705. Account net 0.183."
+    },
+    {
+      "id": "defence_basket_rs_h8",
+      "family": "basket_rs",
+      "hold": 8,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 815,
+      "win_rate": 0.44539877300613495,
+      "profit_factor": 1.0148090977062523,
+      "avg_trade_pnl": 33.203065652648306,
+      "net_return": 0.150417184863181,
+      "max_drawdown": -0.538101412031781,
+      "deflated_sharpe_probability": 0.0022464865411685464,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5294117647058824,
+      "trades_at_500": 9,
+      "net_at_500": 0.11432042496798478,
+      "events_used": 137,
+      "plain": "defence_basket_rs_h8: FAIL. Trades 815. Profit factor 1.015. Average trade \u20b933.203. Account net 0.150."
+    },
+    {
+      "id": "defence_basket_rs_h9",
+      "family": "basket_rs",
+      "hold": 9,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 756,
+      "win_rate": 0.455026455026455,
+      "profit_factor": 0.9613355467519894,
+      "avg_trade_pnl": -90.08048231197621,
+      "net_return": 0.042764668179358756,
+      "max_drawdown": -0.5965911281404142,
+      "deflated_sharpe_probability": 0.00113416859903126,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.12017773712316093,
+      "events_used": 128,
+      "plain": "defence_basket_rs_h9: FAIL. Trades 756. Profit factor 0.961. Average trade \u20b9-90.080. Account net 0.043."
+    },
+    {
+      "id": "defence_basket_rs_h10",
+      "family": "basket_rs",
+      "hold": 10,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 740,
+      "win_rate": 0.4297297297297297,
+      "profit_factor": 1.0344981015683143,
+      "avg_trade_pnl": 84.8441337077748,
+      "net_return": 0.17247822169073102,
+      "max_drawdown": -0.5815811916403388,
+      "deflated_sharpe_probability": 0.002721187195089847,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.11574639371733775,
+      "events_used": 137,
+      "plain": "defence_basket_rs_h10: FAIL. Trades 740. Profit factor 1.034. Average trade \u20b984.844. Account net 0.172."
+    },
+    {
+      "id": "defence_basket_rs_h11",
+      "family": "basket_rs",
+      "hold": 11,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 745,
+      "win_rate": 0.44026845637583895,
+      "profit_factor": 1.0077322178039223,
+      "avg_trade_pnl": 18.038457909496913,
+      "net_return": 0.114148341801795,
+      "max_drawdown": -0.585330642455737,
+      "deflated_sharpe_probability": 0.0018823431584858996,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "trades_at_500": 9,
+      "net_at_500": 0.11698278188483568,
+      "events_used": 137,
+      "plain": "defence_basket_rs_h11: FAIL. Trades 745. Profit factor 1.008. Average trade \u20b918.038. Account net 0.114."
+    },
+    {
+      "id": "defence_basket_rs_h12",
+      "family": "basket_rs",
+      "hold": 12,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 725,
+      "win_rate": 0.44275862068965516,
+      "profit_factor": 0.9443081603047523,
+      "avg_trade_pnl": -135.13804374425374,
+      "net_return": -0.007403337624278805,
+      "max_drawdown": -0.6357267754893028,
+      "deflated_sharpe_probability": 0.0009551892425231356,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.12379489281767775,
+      "events_used": 136,
+      "plain": "defence_basket_rs_h12: FAIL. Trades 725. Profit factor 0.944. Average trade \u20b9-135.138. Account net -0.007."
+    },
+    {
+      "id": "defence_basket_rs_h13",
+      "family": "basket_rs",
+      "hold": 13,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 697,
+      "win_rate": 0.4375896700143472,
+      "profit_factor": 0.8273158151361392,
+      "avg_trade_pnl": -451.321758563425,
+      "net_return": -0.22983764488516933,
+      "max_drawdown": -0.6974233136502936,
+      "deflated_sharpe_probability": 0.00020408244725750313,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.1251024103281113,
+      "events_used": 140,
+      "plain": "defence_basket_rs_h13: FAIL. Trades 697. Profit factor 0.827. Average trade \u20b9-451.322. Account net -0.230."
+    },
+    {
+      "id": "defence_basket_rs_h14",
+      "family": "basket_rs",
+      "hold": 14,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 654,
+      "win_rate": 0.43577981651376146,
+      "profit_factor": 0.9758203655109613,
+      "avg_trade_pnl": -67.14900777947221,
+      "net_return": 0.03971903867167481,
+      "max_drawdown": -0.6346336451811463,
+      "deflated_sharpe_probability": 0.001511617892005268,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.8235294117647058,
+      "trades_at_500": 9,
+      "net_at_500": 0.10413482048242284,
+      "events_used": 131,
+      "plain": "defence_basket_rs_h14: FAIL. Trades 654. Profit factor 0.976. Average trade \u20b9-67.149. Account net 0.040."
+    },
+    {
+      "id": "defence_basket_rs_h15",
+      "family": "basket_rs",
+      "hold": 15,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 651,
+      "win_rate": 0.4500768049155146,
+      "profit_factor": 0.9996972221388137,
+      "avg_trade_pnl": -0.8693794446331611,
+      "net_return": 0.08050056722410592,
+      "max_drawdown": -0.5851398451499233,
+      "deflated_sharpe_probability": 0.0019189772202651278,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7647058823529411,
+      "trades_at_500": 9,
+      "net_at_500": 0.15416918737179963,
+      "events_used": 130,
+      "plain": "defence_basket_rs_h15: FAIL. Trades 651. Profit factor 1.000. Average trade \u20b9-0.869. Account net 0.081."
+    },
+    {
+      "id": "defence_basket_rs_h16",
+      "family": "basket_rs",
+      "hold": 16,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 639,
+      "win_rate": 0.41784037558685444,
+      "profit_factor": 1.024229179531064,
+      "avg_trade_pnl": 69.3417547604791,
+      "net_return": 0.12194097748043942,
+      "max_drawdown": -0.5992758244172514,
+      "deflated_sharpe_probability": 0.002406722159586705,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.15496614736769265,
+      "events_used": 138,
+      "plain": "defence_basket_rs_h16: FAIL. Trades 639. Profit factor 1.024. Average trade \u20b969.342. Account net 0.122."
+    },
+    {
+      "id": "defence_basket_rs_h17",
+      "family": "basket_rs",
+      "hold": 17,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 595,
+      "win_rate": 0.4504201680672269,
+      "profit_factor": 0.9572664699707757,
+      "avg_trade_pnl": -128.13653966178543,
+      "net_return": -0.004072597697837854,
+      "max_drawdown": -0.6248969074736477,
+      "deflated_sharpe_probability": 0.0010363482087961118,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "trades_at_500": 9,
+      "net_at_500": 0.1450490712489938,
+      "events_used": 116,
+      "plain": "defence_basket_rs_h17: FAIL. Trades 595. Profit factor 0.957. Average trade \u20b9-128.137. Account net -0.004."
+    },
+    {
+      "id": "defence_basket_rs_h18",
+      "family": "basket_rs",
+      "hold": 18,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 726,
+      "win_rate": 0.4573002754820937,
+      "profit_factor": 1.3721620031816621,
+      "avg_trade_pnl": 1043.0751005931425,
+      "net_return": 0.853256478506522,
+      "max_drawdown": -0.41367855469083326,
+      "deflated_sharpe_probability": 0.032060350985939956,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.6470588235294118,
+      "trades_at_500": 9,
+      "net_at_500": 0.20076773932929393,
+      "events_used": 135,
+      "plain": "defence_basket_rs_h18: FAIL. Trades 726. Profit factor 1.372. Average trade \u20b91043.075. Account net 0.853."
+    },
+    {
+      "id": "defence_basket_rs_h19",
+      "family": "basket_rs",
+      "hold": 19,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 668,
+      "win_rate": 0.4491017964071856,
+      "profit_factor": 1.0692975694393063,
+      "avg_trade_pnl": 216.1565079970307,
+      "net_return": 0.251847115411608,
+      "max_drawdown": -0.5313559385720831,
+      "deflated_sharpe_probability": 0.003873057355759879,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.5882352941176471,
+      "trades_at_500": 9,
+      "net_at_500": 0.15129011670852854,
+      "events_used": 124,
+      "plain": "defence_basket_rs_h19: FAIL. Trades 668. Profit factor 1.069. Average trade \u20b9216.157. Account net 0.252."
+    },
+    {
+      "id": "defence_basket_rs_h20",
+      "family": "basket_rs",
+      "hold": 20,
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_profit_factor_not_above_1_3",
+        "validation_drawdown_worse_than_25pct",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 678,
+      "win_rate": 0.41887905604719766,
+      "profit_factor": 1.0147368615585057,
+      "avg_trade_pnl": 40.29035663825253,
+      "net_return": 0.11510758520821796,
+      "max_drawdown": -0.5422078762265061,
+      "deflated_sharpe_probability": 0.002068302724399007,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.7058823529411765,
+      "trades_at_500": 9,
+      "net_at_500": 0.13524152034980408,
+      "events_used": 133,
+      "plain": "defence_basket_rs_h20: FAIL. Trades 678. Profit factor 1.015. Average trade \u20b940.290. Account net 0.115."
+    }
+  ],
+  "trades_per_event_hold5": [
+    {
+      "id": "uri_2016",
+      "name": "Uri attack",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "surgical_strike_2016",
+      "name": "Surgical strikes announced",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "doklam_statement_2017",
+      "name": "Doklam, MEA account of the 16 June face-off",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "doklam_disengagement_2017",
+      "name": "Doklam disengagement",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "pulwama_2019",
+      "name": "Pulwama attack",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "balakot_2019",
+      "name": "Balakot strike announced",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "galwan_2020",
+      "name": "Galwan clash made public",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "budget_2016",
+      "name": "Union Budget 2016-17",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "budget_2017",
+      "name": "Union Budget 2017-18",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "budget_2018",
+      "name": "Union Budget 2018-19",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "budget_2019_interim",
+      "name": "Interim Union Budget 2019-20",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "budget_2019",
+      "name": "Union Budget 2019-20",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "budget_2020",
+      "name": "Union Budget 2020-21",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "budget_2021",
+      "name": "Union Budget 2021-22",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-01-05",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-01-11",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-02-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-04-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-05-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-06-06",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-06-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-06-14",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-07-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-08-16",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-08-17",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-08-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-08-22",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-08-26",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-09-07",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-09-26",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-10-05",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-11-18",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-11-24",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2016-12-15",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-01-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-01-09",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-02-07",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-02-14",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-03-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-03-15",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-03-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-04-06",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-04-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-04-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-04-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-04-28",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-05-31",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-06-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-06-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-07-18",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-07-25",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-08-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-08-07",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-08-11",
+      "name": "Defence basket up, Nifty down",
+      "trades": 3,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-09-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-09-26",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-10-05",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-10-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-10-31",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-11-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-11-06",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-12-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2017-12-21",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-01-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-02-07",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-02-28",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-03-15",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-04-25",
+      "name": "Defence basket up, Nifty down",
+      "trades": 7,
+      "symbols": [
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-05-16",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-05-17",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-05-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-05-30",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "BEL"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-08-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-08-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-08-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-10-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-10-30",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-11-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-11-09",
+      "name": "Defence basket up, Nifty down",
+      "trades": 7,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-11-21",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-11-22",
+      "name": "Defence basket up, Nifty down",
+      "trades": 3,
+      "symbols": [
+        "BEL",
+        "GRSE",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-12-04",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2018-12-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-01-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-01-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-02-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-02-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-03-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-04-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-05-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-05-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-05-23",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-06-04",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-06-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-07-09",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-07-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-09-16",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-09-24",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-10-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-10-22",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-10-24",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-11-13",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-11-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-12-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2019-12-23",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-01-15",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-01-28",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-02-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-02-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-03-17",
+      "name": "Defence basket up, Nifty down",
+      "trades": 7,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-04-08",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "BEML",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-04-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-05-11",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-05-15",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-06-04",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-06-17",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-06-30",
+      "name": "Defence basket up, Nifty down",
+      "trades": 5,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-07-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-07-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-08-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-08-12",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-09-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-09-14",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-09-23",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-09-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-10-22",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-11-12",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-11-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 3,
+      "symbols": [
+        "MAZDOCK",
+        "GRSE",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-11-25",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-11-27",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2020-12-31",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-01-06",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-01-07",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-01-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-02-10",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-02-17",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-02-18",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-03-04",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-03-16",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-03-22",
+      "name": "Defence basket up, Nifty down",
+      "trades": 2,
+      "symbols": [
+        "BEL",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-04-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-05-04",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-05-11",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-05-12",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "MAZDOCK",
+        "GRSE",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-05-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-05-20",
+      "name": "Defence basket up, Nifty down",
+      "trades": 4,
+      "symbols": [
+        "BEL",
+        "MAZDOCK",
+        "GRSE",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-06-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 8,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-06-04",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-06-23",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-07-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-07-09",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-07-19",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-07-30",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-08-06",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-08-18",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-09-01",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-09-13",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-09-22",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-09-29",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-09-30",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "GRSE"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-10-21",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-11-02",
+      "name": "Defence basket up, Nifty down",
+      "trades": 10,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-11-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 3,
+      "symbols": [
+        "BEL",
+        "COCHINSHIP",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-11-09",
+      "name": "Defence basket up, Nifty down",
+      "trades": 1,
+      "symbols": [
+        "BEL"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-11-11",
+      "name": "Defence basket up, Nifty down",
+      "trades": 9,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-11-24",
+      "name": "Defence basket up, Nifty down",
+      "trades": 11,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "PARAS",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-11-30",
+      "name": "Defence basket up, Nifty down",
+      "trades": 6,
+      "symbols": [
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "ASTRAMICRO"
+      ]
+    },
+    {
+      "id": "basket_rs_2021-12-03",
+      "name": "Defence basket up, Nifty down",
+      "trades": 11,
+      "symbols": [
+        "HAL",
+        "BEL",
+        "BDL",
+        "MAZDOCK",
+        "COCHINSHIP",
+        "GRSE",
+        "BEML",
+        "ASTRAMICRO",
+        "PARAS",
+        "SOLARINDS",
+        "BHARATFORG"
+      ]
+    }
+  ],
+  "validation": [
+    "2016-01-01",
+    "2021-12-31"
+  ],
+  "test_window_used": false,
+  "note": "Entry is the first session open after the public timestamp. A name is used only if its EQ series had already printed and the prior 20 sessions cleared the turnover floor. Holds of 1 to 20 sessions are separate trials. The 30-trade hurdle is unchanged."
+}
