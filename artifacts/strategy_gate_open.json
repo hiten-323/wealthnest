@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-11-17T18:12:17.855799+05:30",
+  "tried": 0,
+  "passed": 0,
+  "enabled": [],
+  "trials": 717,
+  "new_trials": 0,
+  "min_trades": 30,
+  "min_profit_factor": 1.3,
+  "min_deflated_sharpe": 0.95,
+  "gate_relaxed": false,
+  "blocked": [
+    {
+      "id": "gap_up",
+      "plain": "Not scored. The gap is known when the opening print appears. The free tape has no later price at which to enter, and buying that same open is not an entry after the window."
+    },
+    {
+      "id": "opening_range_5",
+      "plain": "Not scored. No free 5-minute bars for 2016\u20132021, so the opening range and the volume in that window are not on this machine."
+    },
+    {
+      "id": "opening_range_15",
+      "plain": "Not scored. No free 15-minute bars for 2016\u20132021."
+    },
+    {
+      "id": "opening_volume_20d",
+      "plain": "Not scored. A 20-day average of the first 5 to 15 minutes' volume needs those minute bars."
+    },
+    {
+      "id": "preopen_auction",
+      "plain": "Not scored. No free historical pre-open indicative price and quantity archive is on this machine."
+    },
+    {
+      "id": "morning_announcements",
+      "plain": "Not scored. Corporate announcement files are not on this machine, and a same-morning filing has no 09:15 clock here."
+    },
+    {
+      "id": "morning_results",
+      "plain": "Not scored. No results calendar with a morning timestamp is on this machine."
+    },
+    {
+      "id": "morning_deals",
+      "plain": "Not scored. The bulk and block files have a date and no clock, so a same-morning deal is not known at 09:15. Prior-day deals were already tested."
+    },
+    {
+      "id": "sector_at_open",
+      "plain": "Not scored. No point-in-time sector membership file is on this machine."
+    },
+    {
+      "id": "nifty_at_open",
+      "plain": "Not scored. The index gap can be read from a daily open, and there is still no price after that print at which to enter."
+    },
+    {
+      "id": "relative_strength_open",
+      "plain": "Not scored. Relative strength in the opening window needs minute bars for the stock and the index."
+    }
+  ],
+  "cheapest_source": {
+    "name": "Kite Connect historical candles",
+    "price": "\u20b9500 per app per month",
+    "subscribed": false,
+    "plain": "NSE publishes the daily cash bhavcopy free. It does not publish a free historical minute file. The price already on file for a broker historical feed is Kite Connect at \u20b9500 a month. The free Personal plan excludes that history. Nothing was subscribed."
+  },
+  "illustration": {
+    "label": "ILLUSTRATION_NOT_EVIDENCE",
+    "auto_trade": false,
+    "enabled": [],
+    "gap_minimum": 0.01,
+    "names": [
+      {
+        "symbol": "BSOFT",
+        "exchange": "NSE",
+        "previous_close": 314.6,
+        "open": 315.0,
+        "close": 304.3,
+        "gap": 0.0012714558169102386,
+        "gap_flag": false,
+        "open_to_close": -0.03396825396825398,
+        "fill": null,
+        "auto_trade": false
+      },
+      {
+        "symbol": "MONEYVIEW",
+        "exchange": "NSE",
+        "previous_close": 59.11,
+        "open": 58.6,
+        "close": 57.93,
+        "gap": -0.008627981728979828,
+        "gap_flag": false,
+        "open_to_close": -0.01143344709897609,
+        "fill": null,
+        "auto_trade": false
+      },
+      {
+        "symbol": "POONAWALLA",
+        "exchange": "NSE",
+        "previous_close": 490.5,
+        "open": 492.5,
+        "close": 490.65,
+        "gap": 0.004077471967380175,
+        "gap_flag": false,
+        "open_to_close": -0.003756345177664988,
+        "fill": null,
+        "auto_trade": false
+      }
+    ],
+    "gap_flagged": [],
+    "would_have_ordered": [],
+    "plain": "A gap of at least 1% is visible at the opening print. No price after that print is in the free tape, so nothing was filled and nothing is enabled. The later close is what happened. It is not the entry.",
+    "session": "2026-11-17"
+  },
+  "test_window_used": false,
+  "note": "Entry has to be after the opening window. The free tape has the 09:15 print and the close, and no print between them. Buying the opening print after reading it is not that entry. None of these signals was scored. The trial count is unchanged."
+}
