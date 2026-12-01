@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-11-02T20:24:57.624130+05:30",
+  "symbols": 2349,
+  "sessions": 1835,
+  "nifty_sessions": 1835,
+  "tried": 2,
+  "passed": 0,
+  "enabled": [],
+  "trials": 719,
+  "prior_trials": 717,
+  "new_trials": 2,
+  "min_trades": 30,
+  "gate_relaxed": false,
+  "max_open_positions": 2,
+  "blocked": [
+    {
+      "id": "ema_7_21_bse_only",
+      "plain": "Not scored. A 2016 BSE bhavcopy request returned an HTML page, not prices. No point-in-time BSE-only panel for 2016\u20132021 is on this machine."
+    },
+    {
+      "id": "ema_7_21_5min",
+      "plain": "Not scored. No free 5-minute bars. Kite Connect historical candles are \u20b9500 a month and were not subscribed."
+    }
+  ],
+  "variants": [
+    {
+      "id": "ema_7_21_nse_delivery",
+      "cost": "india_equity_delivery_2026_04",
+      "universe": "NSE_EQ",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 137,
+      "win_rate": 0.25547445255474455,
+      "profit_factor": 0.705291967256805,
+      "avg_trade_pnl": -3953.758839228034,
+      "net_return": -0.7588777811973608,
+      "max_drawdown": -0.8707157245384608,
+      "deflated_sharpe_probability": 6.647305506313206e-06,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.4117647058823529,
+      "plain": "ema_7_21_nse_delivery: FAIL. Trades 137. Profit factor 0.705. Average trade \u20b9-3953.759. Account net -0.759."
+    },
+    {
+      "id": "ema_7_21_nse_intraday_costs",
+      "cost": "india_equity_intraday_2026_04",
+      "universe": "NSE_EQ",
+      "pass": false,
+      "sample_too_small_for_gate": false,
+      "reasons": [
+        "validation_net_not_positive",
+        "validation_profit_factor_not_above_1_3",
+        "validation_expectancy_not_positive",
+        "validation_drawdown_worse_than_25pct",
+        "walk_forward_positive_fraction_below_60pct",
+        "walk_forward_stitched_net_not_positive",
+        "deflated_sharpe_below_95pct"
+      ],
+      "trades": 137,
+      "win_rate": 0.26277372262773724,
+      "profit_factor": 0.7462987235453599,
+      "avg_trade_pnl": -3473.2138506121123,
+      "net_return": -0.7169549749425242,
+      "max_drawdown": -0.855337904911251,
+      "deflated_sharpe_probability": 1.4691632215679817e-05,
+      "walk_forward_windows": 17,
+      "walk_forward_positive_fraction": 0.4117647058823529,
+      "plain": "ema_7_21_nse_intraday_costs: FAIL. Trades 137. Profit factor 0.746. Average trade \u20b9-3473.214. Account net -0.717."
+    }
+  ],
+  "test_window_used": false,
+  "note": "EMA 7 crossing above EMA 21 is known at that close. The buy is the next open. The sell is the next open after EMA 7 crosses back below EMA 21. At most two positions are open, and at most two new buys happen in a session. The name with the higher prior-close turnover is taken first. Size stays inside cash. The intraday-cost row uses the square-off schedule on this daily hold. It is not a 5-minute test."
+}
