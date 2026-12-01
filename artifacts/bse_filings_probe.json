@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-11-02",
+  "rows_stored": 0,
+  "attempts": [
+    {
+      "url": "https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w",
+      "status": 403,
+      "body_title": "Access Denied",
+      "after_homepage_cookie": true,
+      "homepage_status": 200
+    },
+    {
+      "url": "https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w",
+      "status": 403,
+      "body_title": "Access Denied"
+    },
+    {
+      "url": "https://api.bseindia.com/BseIndiaAPI/api/BulkDeal/w",
+      "status": 403,
+      "body_title": "Access Denied"
+    },
+    {
+      "url": "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20160104_F_0000.CSV",
+      "status": 200,
+      "body": "HTML page, not a bhavcopy",
+      "rows": 0
+    }
+  ],
+  "plain": "BSE's public API answered HTTP 403 Access Denied from this machine, including after a 200 response and cookies from www.bseindia.com. No BSE filing or bulk row was stored."
+}
