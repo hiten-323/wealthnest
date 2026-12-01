@@ -1,0 +1,14 @@
+{
+  "label": "CENSUS_NOT_AN_ENABLEMENT_TRIAL",
+  "validation": [
+    "2016-01-01",
+    "2021-12-31"
+  ],
+  "range_sessions": 177,
+  "symbols_with_a_signal": 1765,
+  "entry_signals": 16423,
+  "gate_files_written": false,
+  "paper_enabled": false,
+  "hurdles_applied": false,
+  "note": "Signal count on the cached EQ tape while the benchmark regime was range. The book was not run and the stock gate was not edited."
+}

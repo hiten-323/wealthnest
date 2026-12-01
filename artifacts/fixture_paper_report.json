@@ -1,0 +1,171 @@
+{
+  "data_label": "FIXTURE_NOT_REAL",
+  "simulated": true,
+  "broker_confirmed_fills": 0,
+  "asof": "2025-12-09T18:05:00+05:30",
+  "last_session": "2025-12-09",
+  "next_session": "2025-12-10",
+  "notes": [
+    "Prices, filings, and company identifiers in this run are synthetic. They are not NSE or BSE facts."
+  ],
+  "events": [
+    {
+      "symbol": "FIX_ORDER",
+      "event_type": "order_win",
+      "role": "primary",
+      "source_rank": "exchange_filing",
+      "source_url": "fixture://nse/FIX_ORDER/order",
+      "published_at": "2025-12-09T18:05:00+05:30"
+    },
+    {
+      "symbol": "FIX_QUIET",
+      "event_type": "general_update",
+      "role": "primary",
+      "source_rank": "social",
+      "source_url": "fixture://social/rumor",
+      "published_at": "2025-12-09T18:05:00+05:30"
+    },
+    {
+      "symbol": "FIX_STRESS",
+      "event_type": "insolvency",
+      "role": "primary",
+      "source_rank": "exchange_filing",
+      "source_url": "fixture://nse/FIX_STRESS/cirp",
+      "published_at": "2025-12-09T18:05:00+05:30"
+    },
+    {
+      "symbol": "FIX_ORDER",
+      "event_type": "order_win",
+      "role": "duplicate",
+      "source_rank": "exchange_filing",
+      "source_url": "fixture://bse/FIX_ORDER/order",
+      "published_at": "2025-12-09T18:25:00+05:30"
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "FIX_ORDER",
+      "strategy_version": "baseline-event-v1",
+      "state": "BUY_CANDIDATE",
+      "score": 83.3,
+      "reasons": [
+        "materiality_ratio_unavailable",
+        "financials_not_point_in_time"
+      ]
+    },
+    {
+      "symbol": "FIX_ORDER",
+      "strategy_version": "ai-assisted-v1",
+      "state": "NO_TRADE",
+      "score": 83.3,
+      "reasons": [
+        "ai_unavailable"
+      ]
+    },
+    {
+      "symbol": "FIX_QUIET",
+      "strategy_version": "baseline-event-v1",
+      "state": "NO_TRADE",
+      "score": 49.0,
+      "reasons": [
+        "materiality_ratio_unavailable",
+        "source_not_sufficient",
+        "financials_not_point_in_time",
+        "mandatory_source_failure"
+      ]
+    },
+    {
+      "symbol": "FIX_QUIET",
+      "strategy_version": "ai-assisted-v1",
+      "state": "NO_TRADE",
+      "score": 49.0,
+      "reasons": [
+        "ai_unavailable"
+      ]
+    },
+    {
+      "symbol": "FIX_STRESS",
+      "strategy_version": "baseline-event-v1",
+      "state": "AVOID",
+      "score": 39.8,
+      "reasons": [
+        "materiality_ratio_unavailable",
+        "financials_not_point_in_time",
+        "mandatory_avoid_event"
+      ]
+    },
+    {
+      "symbol": "FIX_STRESS",
+      "strategy_version": "ai-assisted-v1",
+      "state": "NO_TRADE",
+      "score": 39.8,
+      "reasons": [
+        "ai_unavailable"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "client_order_id": "setu-1-1",
+      "side": "BUY",
+      "symbol": "FIX_ORDER",
+      "quantity": 1085,
+      "filled_quantity": 1085,
+      "status": "FILLED",
+      "simulated": true,
+      "broker_confirmed": false
+    }
+  ],
+  "rejections": [
+    {
+      "symbol": "FIX_QUIET",
+      "state": "NO_TRADE",
+      "score": 49.0,
+      "reasons": [
+        "materiality_ratio_unavailable",
+        "source_not_sufficient",
+        "financials_not_point_in_time",
+        "mandatory_source_failure"
+      ]
+    },
+    {
+      "symbol": "FIX_STRESS",
+      "state": "AVOID",
+      "score": 39.8,
+      "reasons": [
+        "materiality_ratio_unavailable",
+        "financials_not_point_in_time",
+        "mandatory_avoid_event"
+      ]
+    },
+    {
+      "symbol": "FIX_ORDER",
+      "reason": "duplicate_event",
+      "fingerprint": "b427bc6f6c98e0857492c594"
+    }
+  ],
+  "failures": [],
+  "positions": [
+    {
+      "symbol": "FIX_ORDER",
+      "quantity": 1085,
+      "avg_price": 138.3,
+      "stop": 136.52233336028775,
+      "simulated": true
+    }
+  ],
+  "config_digest": "a70b3b817c64a944",
+  "kill_switch": false,
+  "ai_provider": "disabled",
+  "ai_calls": 3,
+  "ai_accepted": 0,
+  "ai_cost_usd": 0.0,
+  "regime": "weak_up",
+  "benchmark_close": 22448.042310372937,
+  "ai_month_cost_usd": 0.0,
+  "costs": 178.1768,
+  "realised_pnl": 0,
+  "cash": 849766.32,
+  "equity": 999821.82,
+  "ai_versus_baseline": "Baseline quant-and-event orders are independent of the model. AI-assisted entries stay blocked while the provider is disabled, stubbed, or over budget. A live model may veto a baseline candidate. It cannot create one or set quantity."
+}
