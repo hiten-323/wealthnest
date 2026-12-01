@@ -1,0 +1,56 @@
+{
+  "label": "unproven_paper_tracking",
+  "gate_passed": false,
+  "strategy_passed": false,
+  "live_order_sent": false,
+  "leverage": false,
+  "starting_balance": 25000.0,
+  "variants": [
+    "dip_5_hold_20",
+    "dip_3_hold_20",
+    "pullback_50_hold_20"
+  ],
+  "new_trials": 0,
+  "note": "These three variants failed only the deflated Sharpe test. This forward book is unproven paper tracking. It is not a passed strategy.",
+  "cash": 25000.0,
+  "balance": 25000.0,
+  "positions": [],
+  "signals": [],
+  "exits_today": [],
+  "fills_today": [],
+  "processed_sessions": [
+    "2026-11-16",
+    "2026-11-17"
+  ],
+  "signal_gap": null,
+  "last_signal_session": "2026-11-17",
+  "updated_at": "2026-11-17T18:12:12.538680+05:30",
+  "bars": {
+    "2026-11-17": {
+      "BAJFINANCE": {
+        "open": 1111.0,
+        "high": 1126.9,
+        "low": 1107.55,
+        "close": 1121.1,
+        "prev": 1110.0,
+        "turnover": 6000125646.05
+      },
+      "BHARTIARTL": {
+        "open": 2162.5,
+        "high": 2166.3,
+        "low": 2135.8,
+        "close": 2138.3,
+        "prev": 2153.5,
+        "turnover": 15025670914.3
+      },
+      "ICICIBANK": {
+        "open": 1585.0,
+        "high": 1613.9,
+        "low": 1578.8,
+        "close": 1598.7,
+        "prev": 1585.0,
+        "turnover": 24494525904.7
+      }
+    }
+  }
+}

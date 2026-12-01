@@ -1,0 +1,64 @@
+{
+  "id": 1,
+  "session": "2026-10-19",
+  "asof": "2026-10-20",
+  "strategy_id": "mf_nifty_trend",
+  "signal": "liquid",
+  "halted": false,
+  "reasons": [],
+  "cash": 0.0,
+  "index_units": 0.0,
+  "liquid_units": 13.177627486742644,
+  "equity": 499.975,
+  "costs": 0.025,
+  "index_nav": 224.0352,
+  "index_nav_date": "2026-10-19",
+  "liquid_nav": 37.9412,
+  "liquid_nav_date": "2026-10-20",
+  "nifty_close": 22888.94921875,
+  "dma200": 24174.482998046875,
+  "orders": [
+    {
+      "client_order_id": "mf:mf_nifty_trend:2026-10-19:buy:103734:2026-10-19",
+      "session": "2026-10-19",
+      "side": "buy",
+      "scheme": 103734,
+      "scheme_name": "Quantum Liquid Fund Direct Plan Growth",
+      "status": "filled",
+      "fill_after": "2026-10-19",
+      "notional": 500.0,
+      "units": 13.177627486742644,
+      "nav": 37.9412,
+      "nav_date": "2026-10-20",
+      "stamp": 0.025,
+      "simulated": true,
+      "broker_confirmed": false
+    }
+  ],
+  "detail": {
+    "index_step": {
+      "previous_date": "2026-10-16",
+      "previous_nav": 226.557,
+      "last_date": "2026-10-19",
+      "last_nav": 224.0352,
+      "abs_change": 0.011130973662257126
+    },
+    "liquid_step": {
+      "previous_date": "2026-10-19",
+      "previous_nav": 37.9351,
+      "last_date": "2026-10-20",
+      "last_nav": 37.9412,
+      "abs_change": 0.00016080094688031288
+    },
+    "signal_rule": "close > dma200 -> 119063 else 103734"
+  },
+  "data_label": "MARKET",
+  "nifty_source": "yfinance:^NSEI",
+  "nav_source": "amfi_recent+navall",
+  "idempotent": false,
+  "simulated": true,
+  "broker_confirmed": false,
+  "live_order_sent": false,
+  "generated_at": "2026-10-20T12:44:47.178718+05:30",
+  "product": "WealthNest"
+}
