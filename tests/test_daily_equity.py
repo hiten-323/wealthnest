@@ -192,8 +192,11 @@ def test_equity_page_states_no_trade_when_a_report_exists(tmp_path, monkeypatch)
         ],
     }
     monkeypatch.setattr("setu.monitoring.app.latest_summary", lambda: report)
-    client = TestClient(create_app(_settings(tmp_path)))
-    page = client.get("/equity")
+    settings = _settings(tmp_path).model_copy(
+        update={"dashboard_username": "operator", "dashboard_password": "desk-password"}
+    )
+    client = TestClient(create_app(settings))
+    page = client.get("/equity", auth=("operator", "desk-password"))
     assert page.status_code == 200
     assert "NO_TRADE" in page.text
     assert "ABC" in page.text

@@ -291,8 +291,10 @@ def test_cycle_page_states_that_live_is_off(tmp_path):
         live_trading_enabled=False,
         starting_equity=500,
         database_url=f"sqlite:///{tmp_path}/cycle.db",
+        dashboard_username="operator",
+        dashboard_password="desk-password",
     )
-    page = TestClient(create_app(settings)).get("/cycle")
+    page = TestClient(create_app(settings)).get("/cycle", auth=("operator", "desk-password"))
     assert page.status_code == 200
     assert "Daily cycle" in page.text
     assert ">off<" in page.text

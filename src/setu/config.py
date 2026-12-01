@@ -25,7 +25,15 @@ class Settings(BaseSettings):
     trading_mode: str = "paper"
     live_trading_enabled: bool = False
     compliance_checklist_complete: bool = False
-    operator_authorisation: str = ""
+    # Release token for the kill switch. Blank rejects release. There is no built-in default.
+    operator_authorisation: str = Field(default="", repr=False)
+    # Desk login. Both username and password must be set, or a bearer token, or both.
+    # Blank values fail closed inside the monitoring app. There is no built-in default.
+    dashboard_username: str = ""
+    dashboard_password: str = Field(default="", repr=False)
+    dashboard_token: str = Field(default="", repr=False)
+    # Non-secret label written on bearer-token audit rows. Never put a token here.
+    dashboard_actor: str = ""
     ai_provider: str = "disabled"
     ai_monthly_budget_usd: float = 25.0
     ai_model: str = "grok-4"
@@ -37,9 +45,9 @@ class Settings(BaseSettings):
     allow_stub_ai_entries: bool = False
     starting_equity: float = 500.0
     alert_email: str = ""
-    telegram_bot_token: str = ""
+    telegram_bot_token: str = Field(default="", repr=False)
     telegram_chat_id: str = ""
-    xai_api_key_field: str = Field(default="", alias="SETU_XAI_API_KEY")
+    xai_api_key_field: str = Field(default="", alias="SETU_XAI_API_KEY", repr=False)
 
     def xai_api_key(self) -> str:
         return os.environ.get("XAI_API_KEY", "").strip() or self.xai_api_key_field.strip()

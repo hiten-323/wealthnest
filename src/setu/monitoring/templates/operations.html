@@ -12,10 +12,12 @@
 </section>
 <h2>Emergency stop</h2>
 <form class="inline" method="post" action="/kill-switch">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
   <input type="text" name="confirm" placeholder="type stop" aria-label="Confirmation">
   <button class="stop" type="submit">Block new orders</button>
 </form>
 <form class="inline" method="post" action="/kill-switch/release">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
   <input type="text" name="token" placeholder="operator token" aria-label="Operator token">
   <button type="submit">Re-authorise entries</button>
 </form>

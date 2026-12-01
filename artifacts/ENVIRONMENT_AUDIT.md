@@ -69,10 +69,10 @@ There is no client id, access token, static IP, or algo id in the environment. L
 
 ## Database, logging, monitoring, alerting
 
-- Default database: SQLite `data/setu.db`. Compose file can point at Postgres 16. The development compose password is a local default, not a production secret.
+- Default database: SQLite `data/setu.db`. Compose file can point at Postgres 16. The database user, password, and database name come from the environment. The compose file does not contain them, and Postgres is not published on the host.
 - Tables include instruments, bars, filings, signals, proposals, orders, positions, ledger, risk events, health, audit log, mutual-fund decisions, and decision records.
 - Logs: JSON lines on stdout (`setu.logging`). No external log vendor.
-- Monitoring: FastAPI pages `/`, `/scanner`, `/portfolio`, `/operations`, `/cycle`, and `/health`.
+- Monitoring: FastAPI pages `/`, `/scanner`, `/portfolio`, `/operations`, `/cycle`, and `/health`. Those routes require dashboard credentials from the environment and fail closed when the credentials are unset. State-changing posts also require a CSRF token. Operator audit rows do not store raw tokens.
 - Alerts: log only. Email and Telegram stay placeholders when credentials are empty, and they send nothing.
 - Scheduler: weekdays 08:45, 12:00, and 16:20 IST for the cycle status jobs, and 16:10 IST for the WealthNest paper book. Jobs coalesce. They do not send orders.
 
@@ -84,7 +84,7 @@ Provider default `disabled`. Model name configured as `grok-4`. Monthly budget f
 
 - Live path is closed in code, not only in config.
 - Kill-switch release needs an operator token. The placeholder `replace-me` is rejected.
-- Secrets are read from the environment. `.env` is not committed. `.env.example` has empty values.
+- Secrets are read from the environment. `.env` is not committed. `.env.example` has empty values. Dashboard passwords and tokens have no built-in default.
 - This VM has no broker static IP, no OAuth app, no algo registration, and no exchange algo id.
 - No intrusion detection, uptime monitor, or paging service is wired.
 - Postgres in compose is optional and was not required for the paper tests.
