@@ -1,0 +1,2379 @@
+{
+  "generated_at": "2026-10-22T15:01:55.252955+05:30",
+  "trials": 22,
+  "prior_evidence_trials": 18,
+  "new_trials": 4,
+  "cumulative_search_stated_not_pooled": "7 + 9 + 3 + 18 + new_trials. Deflated Sharpe uses 18 + new_trials only.",
+  "ran": [
+    "institution_bulk_buy",
+    "institution_bulk_and_promoter",
+    "mf_holding_rise",
+    "mf_holding_rise_and_promoter"
+  ],
+  "enabled": [],
+  "test_window_used": false,
+  "test_window_note": "Prices and deals stop at 2021-12-31. The window from 2022-01-01 was not loaded.",
+  "validation": [
+    "2016-01-01",
+    "2021-12-31"
+  ],
+  "ideas": [
+    {
+      "id": "institution_bulk_buy",
+      "description": "Buy the next session after an NSE bulk or block deal whose client name matches a fund, insurer, or FPI and whose side is buy. The deal date has no clock, so the fill is never that session. The same liquidity and EQ-series screen as the bhavcopy promoter rule applies on the deal date.",
+      "entry_signals": 209,
+      "gate": {
+        "pass": false,
+        "reasons": [
+          "deflated_sharpe_below_95pct"
+        ],
+        "deflated_sharpe_probability": 0.5848722565105104,
+        "sharpe_haircut": 0.044389926064709886,
+        "trials": 22,
+        "walk_forward_windows": 17,
+        "walk_forward_positive_fraction": 1.0,
+        "excess_observations": 1475
+      },
+      "validation": {
+        "net_return": 0.24254551612403463,
+        "cagr": 0.037798450158962105,
+        "max_drawdown": -0.007385054800978619,
+        "sharpe_rf0": 2.465742526356482,
+        "profit_factor": 1.6726043406040585,
+        "trades": 146,
+        "win_rate": 0.5205479452054794,
+        "avg_trade_pnl": 460.90212857060374,
+        "costs": 18172.918790999283,
+        "ending_equity": 1242545.5161240345,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -0.9848172110565108,
+        "worst_trade": -3386.7420704768474,
+        "worst_day": -0.0030792114702987705,
+        "worst_month": -0.004655765348456464,
+        "longest_losing_streak": 6,
+        "loss_probability": 0.4794520547945205,
+        "starting_equity": 1000000.0,
+        "avg_win": 2201.818574695255,
+        "avg_loss": -1429.2357272218746
+      },
+      "walk_forward": [
+        {
+          "start": "2019-01-03",
+          "end": "2019-03-05",
+          "net_return": 0.005599527419707595,
+          "trades": 5
+        },
+        {
+          "start": "2019-03-06",
+          "end": "2019-05-10",
+          "net_return": 0.009604663275482483,
+          "trades": 8
+        },
+        {
+          "start": "2019-05-13",
+          "end": "2019-07-10",
+          "net_return": 0.0025555694783969685,
+          "trades": 2
+        },
+        {
+          "start": "2019-07-11",
+          "end": "2019-09-12",
+          "net_return": 0.0019981617967022025,
+          "trades": 6
+        },
+        {
+          "start": "2019-09-13",
+          "end": "2019-11-18",
+          "net_return": 0.0007353887868590814,
+          "trades": 3
+        },
+        {
+          "start": "2019-11-19",
+          "end": "2020-01-16",
+          "net_return": 0.01049186122649215,
+          "trades": 5
+        },
+        {
+          "start": "2020-01-17",
+          "end": "2020-03-18",
+          "net_return": 0.004427913163426389,
+          "trades": 6
+        },
+        {
+          "start": "2020-03-19",
+          "end": "2020-05-22",
+          "net_return": 0.0031108617831094865,
+          "trades": 0
+        },
+        {
+          "start": "2020-05-26",
+          "end": "2020-07-22",
+          "net_return": 0.0009787298499253083,
+          "trades": 2
+        },
+        {
+          "start": "2020-07-23",
+          "end": "2020-09-18",
+          "net_return": 0.013420597325719763,
+          "trades": 4
+        },
+        {
+          "start": "2020-09-21",
+          "end": "2020-11-19",
+          "net_return": 0.008761106492167103,
+          "trades": 2
+        },
+        {
+          "start": "2020-11-20",
+          "end": "2021-01-20",
+          "net_return": 0.004464436688822682,
+          "trades": 6
+        },
+        {
+          "start": "2021-01-21",
+          "end": "2021-03-23",
+          "net_return": 0.014856136083331917,
+          "trades": 3
+        },
+        {
+          "start": "2021-03-24",
+          "end": "2021-05-27",
+          "net_return": 0.0022524633201848054,
+          "trades": 1
+        },
+        {
+          "start": "2021-05-28",
+          "end": "2021-07-27",
+          "net_return": 0.013731699274321718,
+          "trades": 7
+        },
+        {
+          "start": "2021-07-28",
+          "end": "2021-09-27",
+          "net_return": 0.00577367114905325,
+          "trades": 5
+        },
+        {
+          "start": "2021-09-28",
+          "end": "2021-11-29",
+          "net_return": 0.00154734173947646,
+          "trades": 7
+        }
+      ],
+      "skips": {
+        "chase_limit": 74,
+        "correlation_unavailable": 2,
+        "max_open_positions": 9
+      },
+      "capital_1000": {
+        "net_return": 0.1751994390405025,
+        "cagr": 0.027965133270650533,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175.1994390405025,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140043,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000.0
+      },
+      "capital_1000000": {
+        "net_return": 0.24254551612403463,
+        "cagr": 0.037798450158962105,
+        "max_drawdown": -0.007385054800978619,
+        "sharpe_rf0": 2.465742526356482,
+        "profit_factor": 1.6726043406040585,
+        "trades": 146,
+        "win_rate": 0.5205479452054794,
+        "avg_trade_pnl": 460.90212857060374,
+        "costs": 18172.918790999283,
+        "ending_equity": 1242545.5161240345,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -0.9848172110565108,
+        "worst_trade": -3386.7420704768474,
+        "worst_day": -0.0030792114702987705,
+        "worst_month": -0.004655765348456464,
+        "longest_losing_streak": 6,
+        "loss_probability": 0.4794520547945205,
+        "starting_equity": 1000000.0
+      },
+      "test_period_omitted": true
+    },
+    {
+      "id": "institution_bulk_and_promoter",
+      "description": "The same next open has to be both an institution bulk buy and a material open-market promoter buy. Promoter qualification is the existing rule. An XBRL link that did not download is omitted.",
+      "entry_signals": 0,
+      "gate": {
+        "pass": false,
+        "reasons": [
+          "validation_trades_below_30",
+          "validation_profit_factor_not_above_1_3",
+          "validation_expectancy_not_positive",
+          "deflated_sharpe_below_95pct"
+        ],
+        "deflated_sharpe_probability": 0.00012854982391963254,
+        "sharpe_haircut": 0.048443432732573566,
+        "trials": 22,
+        "walk_forward_windows": 17,
+        "walk_forward_positive_fraction": 0.9411764705882353,
+        "excess_observations": 1475
+      },
+      "validation": {
+        "net_return": 0.1751994390405014,
+        "cagr": 0.02796513327065031,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175199.4390405014,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140044,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000000.0,
+        "avg_win": null,
+        "avg_loss": null
+      },
+      "walk_forward": [
+        {
+          "start": "2019-01-03",
+          "end": "2019-03-05",
+          "net_return": 0.00667176013767623,
+          "trades": 0
+        },
+        {
+          "start": "2019-03-06",
+          "end": "2019-05-10",
+          "net_return": 0.0031880049999999382,
+          "trades": 0
+        },
+        {
+          "start": "2019-05-13",
+          "end": "2019-07-10",
+          "net_return": 0.003343665999999912,
+          "trades": 0
+        },
+        {
+          "start": "2019-07-11",
+          "end": "2019-09-12",
+          "net_return": 0.005831073675353293,
+          "trades": 0
+        },
+        {
+          "start": "2019-09-13",
+          "end": "2019-11-18",
+          "net_return": 0.005416346115102666,
+          "trades": 0
+        },
+        {
+          "start": "2019-11-19",
+          "end": "2020-01-16",
+          "net_return": 0.005085319996696258,
+          "trades": 0
+        },
+        {
+          "start": "2020-01-17",
+          "end": "2020-03-18",
+          "net_return": 0.00457895639157746,
+          "trades": 0
+        },
+        {
+          "start": "2020-03-19",
+          "end": "2020-05-22",
+          "net_return": 0.0031108617831097085,
+          "trades": 0
+        },
+        {
+          "start": "2020-05-26",
+          "end": "2020-07-22",
+          "net_return": 0.0018577815959583965,
+          "trades": 0
+        },
+        {
+          "start": "2020-07-23",
+          "end": "2020-09-18",
+          "net_return": 0.0037350549934527244,
+          "trades": 0
+        },
+        {
+          "start": "2020-09-21",
+          "end": "2020-11-19",
+          "net_return": 0.0038468163394658195,
+          "trades": 0
+        },
+        {
+          "start": "2020-11-20",
+          "end": "2021-01-20",
+          "net_return": 0.0018770470000000206,
+          "trades": 0
+        },
+        {
+          "start": "2021-01-21",
+          "end": "2021-03-23",
+          "net_return": 0.0,
+          "trades": 0
+        },
+        {
+          "start": "2021-03-24",
+          "end": "2021-05-27",
+          "net_return": 0.0040855304894724664,
+          "trades": 0
+        },
+        {
+          "start": "2021-05-28",
+          "end": "2021-07-27",
+          "net_return": 0.0039287693504548304,
+          "trades": 0
+        },
+        {
+          "start": "2021-07-28",
+          "end": "2021-09-27",
+          "net_return": 0.003567393397409857,
+          "trades": 0
+        },
+        {
+          "start": "2021-09-28",
+          "end": "2021-11-29",
+          "net_return": 0.0015867656494568116,
+          "trades": 0
+        }
+      ],
+      "skips": {},
+      "capital_1000": {
+        "net_return": 0.1751994390405025,
+        "cagr": 0.027965133270650533,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175.1994390405025,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140043,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000.0
+      },
+      "capital_1000000": {
+        "net_return": 0.1751994390405014,
+        "cagr": 0.02796513327065031,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175199.4390405014,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140044,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000000.0
+      },
+      "test_period_omitted": true
+    },
+    {
+      "id": "mf_holding_rise",
+      "description": "Buy the next session after the disclosure date when the number of schemes holding the ISIN is at least one higher than in the previous calendar month. If the file states no disclosure date, the date is the 10th of the following month. A missing previous month is not a rise.",
+      "entry_signals": 3602,
+      "gate": {
+        "pass": false,
+        "reasons": [
+          "validation_profit_factor_not_above_1_3",
+          "validation_expectancy_not_positive",
+          "deflated_sharpe_below_95pct"
+        ],
+        "deflated_sharpe_probability": 1.175018271903916e-06,
+        "sharpe_haircut": 0.029778189408864876,
+        "trials": 22,
+        "walk_forward_windows": 17,
+        "walk_forward_positive_fraction": 0.7647058823529411,
+        "excess_observations": 1475
+      },
+      "validation": {
+        "net_return": 0.10808723567354561,
+        "cagr": 0.017689623472019855,
+        "max_drawdown": -0.03335491052290229,
+        "sharpe_rf0": 1.0438867392330884,
+        "profit_factor": 0.481239320007853,
+        "trades": 85,
+        "win_rate": 0.4235294117647059,
+        "avg_trade_pnl": -575.1443970727128,
+        "costs": 13220.182875111383,
+        "ending_equity": 1108087.2356735456,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.1192754915069998,
+        "worst_trade": -26766.871649150828,
+        "worst_day": -0.03017113775636726,
+        "worst_month": -0.027856970373598355,
+        "longest_losing_streak": 6,
+        "loss_probability": 0.5764705882352941,
+        "starting_equity": 1000000.0,
+        "avg_win": 1259.7587162185189,
+        "avg_loss": -1923.236480307087
+      },
+      "walk_forward": [
+        {
+          "start": "2019-01-03",
+          "end": "2019-03-05",
+          "net_return": 0.005044669090081388,
+          "trades": 2
+        },
+        {
+          "start": "2019-03-06",
+          "end": "2019-05-10",
+          "net_return": 0.007924912734564193,
+          "trades": 3
+        },
+        {
+          "start": "2019-05-13",
+          "end": "2019-07-10",
+          "net_return": 0.0008030354255530447,
+          "trades": 2
+        },
+        {
+          "start": "2019-07-11",
+          "end": "2019-09-12",
+          "net_return": 0.006116336024408087,
+          "trades": 3
+        },
+        {
+          "start": "2019-09-13",
+          "end": "2019-11-18",
+          "net_return": 0.003750050405380456,
+          "trades": 2
+        },
+        {
+          "start": "2019-11-19",
+          "end": "2020-01-16",
+          "net_return": 0.006536642928628211,
+          "trades": 1
+        },
+        {
+          "start": "2020-01-17",
+          "end": "2020-03-18",
+          "net_return": -0.001400832686240805,
+          "trades": 4
+        },
+        {
+          "start": "2020-03-19",
+          "end": "2020-05-22",
+          "net_return": 0.004017599125705207,
+          "trades": 2
+        },
+        {
+          "start": "2020-05-26",
+          "end": "2020-07-22",
+          "net_return": 0.0009528243121903479,
+          "trades": 1
+        },
+        {
+          "start": "2020-07-23",
+          "end": "2020-09-18",
+          "net_return": 0.006172769379063858,
+          "trades": 3
+        },
+        {
+          "start": "2020-09-21",
+          "end": "2020-11-19",
+          "net_return": 0.0023711046082777187,
+          "trades": 3
+        },
+        {
+          "start": "2020-11-20",
+          "end": "2021-01-20",
+          "net_return": 0.002653552701757267,
+          "trades": 3
+        },
+        {
+          "start": "2021-01-21",
+          "end": "2021-03-23",
+          "net_return": -0.001306313708100304,
+          "trades": 2
+        },
+        {
+          "start": "2021-03-24",
+          "end": "2021-05-27",
+          "net_return": -0.00017923370050276777,
+          "trades": 2
+        },
+        {
+          "start": "2021-05-28",
+          "end": "2021-07-27",
+          "net_return": 0.0031613955118410253,
+          "trades": 2
+        },
+        {
+          "start": "2021-07-28",
+          "end": "2021-09-27",
+          "net_return": 0.0012413264562518567,
+          "trades": 2
+        },
+        {
+          "start": "2021-09-28",
+          "end": "2021-11-29",
+          "net_return": -0.0018010614820676007,
+          "trades": 2
+        }
+      ],
+      "skips": {
+        "chase_limit": 1,
+        "max_open_positions": 3522,
+        "correlation_unavailable": 2
+      },
+      "capital_1000": {
+        "net_return": 0.1751994390405025,
+        "cagr": 0.027965133270650533,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175.1994390405025,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140043,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000.0
+      },
+      "capital_1000000": {
+        "net_return": 0.10808723567354561,
+        "cagr": 0.017689623472019855,
+        "max_drawdown": -0.03335491052290229,
+        "sharpe_rf0": 1.0438867392330884,
+        "profit_factor": 0.481239320007853,
+        "trades": 85,
+        "win_rate": 0.4235294117647059,
+        "avg_trade_pnl": -575.1443970727128,
+        "costs": 13220.182875111383,
+        "ending_equity": 1108087.2356735456,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.1192754915069998,
+        "worst_trade": -26766.871649150828,
+        "worst_day": -0.03017113775636726,
+        "worst_month": -0.027856970373598355,
+        "longest_losing_streak": 6,
+        "loss_probability": 0.5764705882352941,
+        "starting_equity": 1000000.0
+      },
+      "test_period_omitted": true
+    },
+    {
+      "id": "mf_holding_rise_and_promoter",
+      "description": "The same next open has to be both a scheme-count rise and a material open-market promoter buy.",
+      "entry_signals": 0,
+      "gate": {
+        "pass": false,
+        "reasons": [
+          "validation_trades_below_30",
+          "validation_profit_factor_not_above_1_3",
+          "validation_expectancy_not_positive",
+          "deflated_sharpe_below_95pct"
+        ],
+        "deflated_sharpe_probability": 0.00012854982391963254,
+        "sharpe_haircut": 0.048443432732573566,
+        "trials": 22,
+        "walk_forward_windows": 17,
+        "walk_forward_positive_fraction": 0.9411764705882353,
+        "excess_observations": 1475
+      },
+      "validation": {
+        "net_return": 0.1751994390405014,
+        "cagr": 0.02796513327065031,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175199.4390405014,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140044,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000000.0,
+        "avg_win": null,
+        "avg_loss": null
+      },
+      "walk_forward": [
+        {
+          "start": "2019-01-03",
+          "end": "2019-03-05",
+          "net_return": 0.00667176013767623,
+          "trades": 0
+        },
+        {
+          "start": "2019-03-06",
+          "end": "2019-05-10",
+          "net_return": 0.0031880049999999382,
+          "trades": 0
+        },
+        {
+          "start": "2019-05-13",
+          "end": "2019-07-10",
+          "net_return": 0.003343665999999912,
+          "trades": 0
+        },
+        {
+          "start": "2019-07-11",
+          "end": "2019-09-12",
+          "net_return": 0.005831073675353293,
+          "trades": 0
+        },
+        {
+          "start": "2019-09-13",
+          "end": "2019-11-18",
+          "net_return": 0.005416346115102666,
+          "trades": 0
+        },
+        {
+          "start": "2019-11-19",
+          "end": "2020-01-16",
+          "net_return": 0.005085319996696258,
+          "trades": 0
+        },
+        {
+          "start": "2020-01-17",
+          "end": "2020-03-18",
+          "net_return": 0.00457895639157746,
+          "trades": 0
+        },
+        {
+          "start": "2020-03-19",
+          "end": "2020-05-22",
+          "net_return": 0.0031108617831097085,
+          "trades": 0
+        },
+        {
+          "start": "2020-05-26",
+          "end": "2020-07-22",
+          "net_return": 0.0018577815959583965,
+          "trades": 0
+        },
+        {
+          "start": "2020-07-23",
+          "end": "2020-09-18",
+          "net_return": 0.0037350549934527244,
+          "trades": 0
+        },
+        {
+          "start": "2020-09-21",
+          "end": "2020-11-19",
+          "net_return": 0.0038468163394658195,
+          "trades": 0
+        },
+        {
+          "start": "2020-11-20",
+          "end": "2021-01-20",
+          "net_return": 0.0018770470000000206,
+          "trades": 0
+        },
+        {
+          "start": "2021-01-21",
+          "end": "2021-03-23",
+          "net_return": 0.0,
+          "trades": 0
+        },
+        {
+          "start": "2021-03-24",
+          "end": "2021-05-27",
+          "net_return": 0.0040855304894724664,
+          "trades": 0
+        },
+        {
+          "start": "2021-05-28",
+          "end": "2021-07-27",
+          "net_return": 0.0039287693504548304,
+          "trades": 0
+        },
+        {
+          "start": "2021-07-28",
+          "end": "2021-09-27",
+          "net_return": 0.003567393397409857,
+          "trades": 0
+        },
+        {
+          "start": "2021-09-28",
+          "end": "2021-11-29",
+          "net_return": 0.0015867656494568116,
+          "trades": 0
+        }
+      ],
+      "skips": {},
+      "capital_1000": {
+        "net_return": 0.1751994390405025,
+        "cagr": 0.027965133270650533,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175.1994390405025,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140043,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000.0
+      },
+      "capital_1000000": {
+        "net_return": 0.1751994390405014,
+        "cagr": 0.02796513327065031,
+        "max_drawdown": 0.0,
+        "sharpe_rf0": 3.116701871242887,
+        "profit_factor": null,
+        "trades": 0,
+        "win_rate": null,
+        "avg_trade_pnl": null,
+        "costs": 0.0,
+        "ending_equity": 1175199.4390405014,
+        "benchmark_return": 1.2273627271805454,
+        "benchmark_relative_return": -1.052163288140044,
+        "worst_trade": null,
+        "worst_day": 0.0,
+        "worst_month": 0.0,
+        "longest_losing_streak": 0,
+        "loss_probability": null,
+        "starting_equity": 1000000.0
+      },
+      "test_period_omitted": true
+    }
+  ],
+  "deals": {
+    "bulk_deals": {
+      "months_requested": 144,
+      "months_missing": 0,
+      "rows": 96829,
+      "first_date": "2010-01-04",
+      "last_date": "2021-12-31"
+    },
+    "block_deals": {
+      "months_requested": 144,
+      "months_missing": 0,
+      "rows": 3504,
+      "first_date": "2010-01-06",
+      "last_date": "2021-12-28"
+    },
+    "signals": {
+      "files": 288,
+      "rows": 100333,
+      "institution_buys": 683,
+      "illiquid_or_not_eq": 361,
+      "signals": 209
+    }
+  },
+  "promoter": {
+    "pit_rows": 258543,
+    "json_only": 6335,
+    "xbrl_cached": 14904,
+    "xbrl_uncached_omitted": 257,
+    "xbrl_unparsed": 0,
+    "qualified": 5564,
+    "sast_rows": 29449,
+    "sast_pdf_read": 557,
+    "sast_pdf_rejected": 1324,
+    "missing_market_cap": 4092,
+    "ran": true
+  },
+  "portfolios": {
+    "amcs_with_rows": [
+      "dsp",
+      "ppfas",
+      "sbi"
+    ],
+    "parsed_rows": 314867,
+    "months": [
+      "2013-06-01",
+      "2013-07-01",
+      "2013-08-01",
+      "2013-09-01",
+      "2013-10-01",
+      "2013-11-01",
+      "2013-12-01",
+      "2014-01-01",
+      "2014-02-01",
+      "2014-03-01",
+      "2014-04-01",
+      "2014-05-01",
+      "2014-06-01",
+      "2014-07-01",
+      "2014-08-01",
+      "2014-09-01",
+      "2014-10-01",
+      "2014-11-01",
+      "2014-12-01",
+      "2015-01-01",
+      "2015-02-01",
+      "2015-03-01",
+      "2015-04-01",
+      "2015-05-01",
+      "2015-06-01",
+      "2015-07-01",
+      "2015-08-01",
+      "2015-09-01",
+      "2015-10-01",
+      "2015-11-01",
+      "2015-12-01",
+      "2016-01-01",
+      "2016-02-01",
+      "2016-03-01",
+      "2016-04-01",
+      "2016-05-01",
+      "2016-06-01",
+      "2016-07-01",
+      "2016-08-01",
+      "2016-09-01",
+      "2016-10-01",
+      "2016-11-01",
+      "2016-12-01",
+      "2017-01-01",
+      "2017-02-01",
+      "2017-03-01",
+      "2017-04-01",
+      "2017-05-01",
+      "2017-06-01",
+      "2017-07-01",
+      "2017-08-01",
+      "2017-09-01",
+      "2017-10-01",
+      "2017-11-01",
+      "2017-12-01",
+      "2018-01-01",
+      "2018-02-01",
+      "2018-03-01",
+      "2018-04-01",
+      "2018-05-01",
+      "2018-06-01",
+      "2018-07-01",
+      "2018-08-01",
+      "2018-09-01",
+      "2018-10-01",
+      "2018-11-01",
+      "2018-12-01",
+      "2019-01-01",
+      "2019-02-01",
+      "2019-03-01",
+      "2019-04-01",
+      "2019-05-01",
+      "2019-06-01",
+      "2019-07-01",
+      "2019-08-01",
+      "2019-09-01",
+      "2019-10-01",
+      "2019-11-01",
+      "2019-12-01",
+      "2020-01-01",
+      "2020-02-01",
+      "2020-03-01",
+      "2020-04-01",
+      "2020-05-01",
+      "2020-06-01",
+      "2020-07-01",
+      "2020-08-01",
+      "2020-09-01",
+      "2020-10-01",
+      "2020-11-01",
+      "2020-12-01",
+      "2021-01-01",
+      "2021-02-01",
+      "2021-03-01",
+      "2021-04-01",
+      "2021-05-01",
+      "2021-06-01",
+      "2021-07-01",
+      "2021-08-01",
+      "2021-09-01",
+      "2021-10-01",
+      "2021-11-01",
+      "2021-12-01"
+    ],
+    "per_amc": {
+      "aditya_birla": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "axis": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "dsp": {
+        "parsed_rows": 13863,
+        "failed_files": 14,
+        "months": [
+          "2020-11-01",
+          "2020-12-01",
+          "2021-01-01",
+          "2021-02-01",
+          "2021-03-01",
+          "2021-04-01",
+          "2021-05-01",
+          "2021-06-01",
+          "2021-07-01",
+          "2021-08-01",
+          "2021-09-01",
+          "2021-10-01",
+          "2021-11-01",
+          "2021-12-01"
+        ]
+      },
+      "edelweiss": {
+        "parsed_rows": 0,
+        "failed_files": 1,
+        "months": []
+      },
+      "franklin": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "hdfc": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "icici_pru": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "kotak": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "mirae": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "motilal": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "nippon": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      },
+      "ppfas": {
+        "parsed_rows": 3108,
+        "failed_files": 307,
+        "months": [
+          "2013-06-01",
+          "2013-07-01",
+          "2013-08-01",
+          "2013-09-01",
+          "2013-10-01",
+          "2013-11-01",
+          "2013-12-01",
+          "2014-01-01",
+          "2014-02-01",
+          "2014-03-01",
+          "2014-04-01",
+          "2014-05-01",
+          "2014-06-01",
+          "2014-07-01",
+          "2014-08-01",
+          "2014-09-01",
+          "2014-10-01",
+          "2014-11-01",
+          "2014-12-01",
+          "2015-01-01",
+          "2015-03-01",
+          "2015-04-01",
+          "2015-05-01",
+          "2015-06-01",
+          "2015-07-01",
+          "2015-08-01",
+          "2015-09-01",
+          "2015-10-01",
+          "2015-11-01",
+          "2015-12-01",
+          "2016-01-01",
+          "2016-02-01",
+          "2016-03-01",
+          "2016-04-01",
+          "2016-05-01",
+          "2016-06-01",
+          "2016-07-01",
+          "2016-08-01",
+          "2016-09-01",
+          "2016-10-01",
+          "2016-11-01",
+          "2016-12-01",
+          "2017-01-01",
+          "2017-02-01",
+          "2017-03-01",
+          "2017-04-01",
+          "2017-05-01",
+          "2017-06-01",
+          "2017-07-01",
+          "2017-08-01",
+          "2017-09-01",
+          "2017-10-01",
+          "2017-11-01",
+          "2017-12-01",
+          "2018-01-01",
+          "2018-02-01",
+          "2018-03-01",
+          "2018-04-01",
+          "2018-05-01",
+          "2018-06-01",
+          "2018-07-01",
+          "2018-08-01",
+          "2018-09-01",
+          "2018-10-01",
+          "2018-11-01",
+          "2018-12-01",
+          "2019-01-01",
+          "2019-02-01",
+          "2019-03-01",
+          "2019-04-01",
+          "2019-05-01",
+          "2019-06-01",
+          "2019-07-01",
+          "2019-08-01",
+          "2019-09-01",
+          "2019-10-01",
+          "2019-11-01",
+          "2019-12-01",
+          "2020-01-01",
+          "2020-02-01",
+          "2020-03-01",
+          "2020-04-01",
+          "2020-05-01",
+          "2020-06-01",
+          "2020-07-01",
+          "2020-08-01",
+          "2020-09-01",
+          "2020-10-01",
+          "2020-11-01",
+          "2020-12-01",
+          "2021-01-01",
+          "2021-02-01",
+          "2021-03-01",
+          "2021-04-01",
+          "2021-05-01",
+          "2021-06-01",
+          "2021-07-01",
+          "2021-08-01",
+          "2021-09-01",
+          "2021-10-01",
+          "2021-11-01",
+          "2021-12-01"
+        ]
+      },
+      "sbi": {
+        "parsed_rows": 297896,
+        "failed_files": 457,
+        "months": [
+          "2013-11-01",
+          "2013-12-01",
+          "2014-01-01",
+          "2014-02-01",
+          "2014-03-01",
+          "2014-04-01",
+          "2014-05-01",
+          "2014-06-01",
+          "2014-07-01",
+          "2014-08-01",
+          "2014-09-01",
+          "2014-10-01",
+          "2014-11-01",
+          "2014-12-01",
+          "2015-01-01",
+          "2015-02-01",
+          "2015-03-01",
+          "2015-04-01",
+          "2015-05-01",
+          "2015-06-01",
+          "2015-07-01",
+          "2015-08-01",
+          "2015-09-01",
+          "2015-10-01",
+          "2015-11-01",
+          "2015-12-01",
+          "2016-01-01",
+          "2016-02-01",
+          "2016-03-01",
+          "2016-05-01",
+          "2016-06-01",
+          "2016-07-01",
+          "2016-08-01",
+          "2016-09-01",
+          "2016-10-01",
+          "2016-11-01",
+          "2016-12-01",
+          "2017-01-01",
+          "2017-02-01",
+          "2017-03-01",
+          "2017-04-01",
+          "2017-05-01",
+          "2017-06-01",
+          "2017-07-01",
+          "2017-08-01",
+          "2017-09-01",
+          "2017-10-01",
+          "2017-11-01",
+          "2017-12-01",
+          "2018-01-01",
+          "2018-02-01",
+          "2018-03-01",
+          "2018-04-01",
+          "2018-05-01",
+          "2018-06-01",
+          "2018-07-01",
+          "2018-08-01",
+          "2018-09-01",
+          "2018-10-01",
+          "2018-11-01",
+          "2018-12-01",
+          "2019-01-01",
+          "2019-02-01",
+          "2019-03-01",
+          "2019-04-01",
+          "2019-05-01",
+          "2019-06-01",
+          "2019-07-01",
+          "2019-08-01",
+          "2019-09-01",
+          "2019-10-01",
+          "2019-11-01",
+          "2019-12-01",
+          "2020-01-01",
+          "2020-02-01",
+          "2020-03-01",
+          "2020-04-01",
+          "2020-05-01",
+          "2020-06-01",
+          "2020-07-01",
+          "2020-08-01",
+          "2020-09-01",
+          "2020-10-01",
+          "2020-11-01",
+          "2020-12-01",
+          "2021-01-01",
+          "2021-02-01",
+          "2021-03-01",
+          "2021-04-01",
+          "2021-05-01",
+          "2021-06-01",
+          "2021-07-01",
+          "2021-08-01",
+          "2021-09-01",
+          "2021-10-01",
+          "2021-11-01",
+          "2021-12-01"
+        ]
+      },
+      "tata": {
+        "parsed_rows": 0,
+        "failed_files": 2,
+        "months": []
+      },
+      "uti": {
+        "parsed_rows": 0,
+        "failed_files": 0,
+        "months": []
+      }
+    },
+    "disclosure_dates": "No workbook stated a disclosure clock separate from the portfolio date. Signal dates are the 10th of the following month."
+  },
+  "market": {
+    "nifty": true,
+    "liquid": true,
+    "yield": {
+      "first_dividend": "2013-01-31",
+      "last_dividend": "2021-12-31",
+      "dividend_rows": 108,
+      "dividend_sum_inr": 360.6818999999999,
+      "credited_ex_dates": 80,
+      "ex_dates_not_on_a_cached_session": 28,
+      "coverage_sessions": 1971
+    }
+  },
+  "bhav_rows": 2830640,
+  "bhav_symbols": 2495,
+  "sessions": 1720,
+  "fetch_notes": {
+    "market": {
+      "nifty_rows": 1960,
+      "nifty_first": "2014-01-02",
+      "nifty_last": "2021-12-31",
+      "liquid_rows": 1971,
+      "liquid_first": "2014-01-01",
+      "liquid_last": "2021-12-31",
+      "dividend_rows_from_vendor": 153,
+      "dividend_rows_through_2021": 108
+    },
+    "bse": {
+      "attempts": [
+        {
+          "url": "https://www.bseindia.com/",
+          "status": 200,
+          "bytes": 14287
+        },
+        {
+          "url": "https://api.bseindia.com/BseIndiaAPI/api/BulkDeal/w?flag=1&fromdate=20210101&todate=20210108",
+          "status": 403,
+          "bytes": 411,
+          "kind": "other"
+        },
+        {
+          "url": "https://api.bseindia.com/BseIndiaAPI/api/BulkDeal/w?flag=1&fromdate=01/01/2021&todate=08/01/2021",
+          "status": 403,
+          "bytes": 413,
+          "kind": "other"
+        }
+      ],
+      "rows": 0
+    },
+    "bhav": {
+      "cached": 0,
+      "downloaded": 1729,
+      "missing": 98,
+      "weekdays": 1827
+    },
+    "deals": {
+      "bulk_deals": {
+        "months": 144,
+        "downloaded": 144,
+        "cached": 0,
+        "failed": 0,
+        "first_failure": null
+      },
+      "block_deals": {
+        "months": 144,
+        "downloaded": 144,
+        "cached": 0,
+        "failed": 0,
+        "first_failure": null
+      }
+    },
+    "amc": {
+      "sbi": {
+        "pages": [
+          {
+            "url": "https://www.sbimf.com/en-us/portfolios",
+            "status": 200,
+            "bytes": 44935
+          },
+          {
+            "url": "https://www.sbimf.com/monthly-portfolio",
+            "status": 404,
+            "bytes": 39675
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "icici_pru": {
+        "pages": [
+          {
+            "url": "https://www.icicipruamc.com/downloads/monthly-portfolio-disclosure",
+            "error": "ConnectError"
+          },
+          {
+            "url": "https://www.icicipruamc.com/downloads",
+            "status": 200,
+            "bytes": 22123
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "hdfc": {
+        "pages": [
+          {
+            "url": "https://www.hdfcfund.com/statutory-disclosure/portfolio/monthly-portfolio",
+            "status": 403,
+            "bytes": 432
+          },
+          {
+            "url": "https://www.hdfcfund.com/statutory-disclosure/monthly-portfolio",
+            "status": 403,
+            "bytes": 418
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "nippon": {
+        "pages": [
+          {
+            "url": "https://mf.nipponindiaim.com/investor-service/downloads/monthly-portfolio",
+            "status": 404,
+            "bytes": 224549
+          },
+          {
+            "url": "https://mf.nipponindiaim.com/FundsAndPerformance/Pages/Monthly-Portfolio.aspx",
+            "status": 404,
+            "bytes": 224570
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "kotak": {
+        "pages": [
+          {
+            "url": "https://www.kotakmf.com/Information/forms-and-downloads",
+            "status": 200,
+            "bytes": 15068
+          },
+          {
+            "url": "https://www.kotakmf.com/information/statutory-disclosures",
+            "status": 200,
+            "bytes": 15070
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "axis": {
+        "pages": [
+          {
+            "url": "https://www.axismf.com/statutory-disclosures",
+            "status": 200,
+            "bytes": 313529
+          },
+          {
+            "url": "https://www.axismf.com/downloads",
+            "status": 200,
+            "bytes": 262833
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "aditya_birla": {
+        "pages": [
+          {
+            "url": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/portfolio",
+            "status": 200,
+            "bytes": 269392
+          },
+          {
+            "url": "https://mutualfund.adityabirlacapital.com/forms-and-downloads",
+            "status": 200,
+            "bytes": 273791
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "uti": {
+        "pages": [
+          {
+            "url": "https://www.utimf.com/downloads/portfolio",
+            "status": 200,
+            "bytes": 25606
+          },
+          {
+            "url": "https://www.utimf.com/forms-and-downloads",
+            "status": 200,
+            "bytes": 25606
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "mirae": {
+        "pages": [
+          {
+            "url": "https://www.miraeassetmf.co.in/downloads/portfolio",
+            "status": 200,
+            "bytes": 148285
+          },
+          {
+            "url": "https://www.miraeassetmf.co.in/downloads/portfolio-disclosure",
+            "status": 200,
+            "bytes": 141079
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "dsp": {
+        "pages": [
+          {
+            "url": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures",
+            "status": 200,
+            "bytes": 406435
+          },
+          {
+            "url": "https://www.dspim.com/downloads",
+            "status": 200,
+            "bytes": 399756
+          }
+        ],
+        "files": 39,
+        "downloaded": 39,
+        "failed": 0,
+        "links": 156
+      },
+      "tata": {
+        "pages": [
+          {
+            "url": "https://www.tatamutualfund.com/statutory-disclosures",
+            "status": 200,
+            "bytes": 270575
+          },
+          {
+            "url": "https://www.tatamutualfund.com/downloads/monthly-portfolio",
+            "status": 404,
+            "bytes": 260084
+          }
+        ],
+        "files": 2,
+        "downloaded": 2,
+        "failed": 0,
+        "links": 2
+      },
+      "franklin": {
+        "pages": [
+          {
+            "url": "https://www.franklintempletonindia.com/investor/reports/portfolio-disclosure",
+            "status": 200,
+            "bytes": 4708
+          },
+          {
+            "url": "https://www.franklintempletonindia.com/downloads",
+            "status": 200,
+            "bytes": 4708
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "edelweiss": {
+        "pages": [
+          {
+            "url": "https://www.edelweissmf.com/statutory-disclosures/monthly-portfolio",
+            "status": 200,
+            "bytes": 814896
+          },
+          {
+            "url": "https://www.edelweissmf.com/statutory",
+            "status": 200,
+            "bytes": 494478
+          }
+        ],
+        "files": 1,
+        "downloaded": 1,
+        "failed": 0,
+        "links": 1
+      },
+      "motilal": {
+        "pages": [
+          {
+            "url": "https://www.motilaloswalmf.com/download/month-end-portfolio",
+            "status": 404,
+            "bytes": 11100
+          },
+          {
+            "url": "https://www.motilaloswalmf.com/downloads/month-end-portfolio",
+            "status": 404,
+            "bytes": 11100
+          }
+        ],
+        "files": 0,
+        "downloaded": 0,
+        "failed": 0,
+        "links": 0
+      },
+      "ppfas": {
+        "pages": [
+          {
+            "url": "https://amc.ppfas.com/statutory-disclosures/monthly-portfolio/",
+            "status": 404,
+            "bytes": 120594
+          },
+          {
+            "url": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
+            "status": 200,
+            "bytes": 435218
+          }
+        ],
+        "files": 423,
+        "downloaded": 423,
+        "failed": 0,
+        "links": 423
+      }
+    },
+    "disclosures": {
+      "tables": {
+        "pit": [
+          {
+            "year": 2015,
+            "rows": 3729,
+            "bytes": 2752520
+          },
+          {
+            "year": 2016,
+            "rows": 45609,
+            "bytes": 33438691
+          },
+          {
+            "year": 2017,
+            "rows": 56841,
+            "bytes": 41718684
+          },
+          {
+            "year": 2018,
+            "rows": 58542,
+            "bytes": 46458616
+          },
+          {
+            "year": 2019,
+            "rows": 38371,
+            "bytes": 31591874
+          },
+          {
+            "year": 2020,
+            "rows": 30667,
+            "bytes": 25264758
+          },
+          {
+            "year": 2021,
+            "rows": 34325,
+            "bytes": 28132206
+          }
+        ],
+        "sast": [
+          {
+            "year": 2015,
+            "rows": 1759,
+            "bytes": 1273624
+          },
+          {
+            "year": 2016,
+            "rows": 3452,
+            "bytes": 2519176
+          },
+          {
+            "year": 2017,
+            "rows": 4705,
+            "bytes": 3419565
+          },
+          {
+            "year": 2018,
+            "rows": 5217,
+            "bytes": 3759928
+          },
+          {
+            "year": 2019,
+            "rows": 5205,
+            "bytes": 3800467
+          },
+          {
+            "year": 2020,
+            "rows": 4861,
+            "bytes": 3519878
+          },
+          {
+            "year": 2021,
+            "rows": 4643,
+            "bytes": 3359113
+          }
+        ]
+      },
+      "xbrl_urls": 16317,
+      "xbrl": {
+        "unique": 11497,
+        "cached": 0,
+        "downloaded": 11337,
+        "failed": 160,
+        "name_collisions": 0
+      }
+    },
+    "sbi": {
+      "downloaded": 958,
+      "cached": 0,
+      "failed": 0,
+      "empty_months": 46,
+      "months": [
+        {
+          "month": "2010-01",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-02",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-03",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-04",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-05",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-06",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-07",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-08",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-09",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-10",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-11",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2010-12",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-01",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-02",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-03",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-04",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-05",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-06",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-07",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-08",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-09",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-10",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-11",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2011-12",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-01",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-02",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-03",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-04",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-05",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-06",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-07",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-08",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-09",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-10",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-11",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2012-12",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-01",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-02",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-03",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-04",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-05",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-06",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-07",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-08",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-09",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-10",
+          "status": 200,
+          "files": 0
+        },
+        {
+          "month": "2013-11",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2013-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-11",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2014-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-11",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2015-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-04",
+          "status": 200,
+          "files": 172
+        },
+        {
+          "month": "2016-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-11",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2016-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-09",
+          "status": 200,
+          "files": 125
+        },
+        {
+          "month": "2017-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2017-11",
+          "status": 200,
+          "files": 81
+        },
+        {
+          "month": "2017-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-07",
+          "status": 200,
+          "files": 82
+        },
+        {
+          "month": "2018-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-11",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2018-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2019-11",
+          "status": 200,
+          "files": 139
+        },
+        {
+          "month": "2019-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-05",
+          "status": 200,
+          "files": 135
+        },
+        {
+          "month": "2020-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2020-11",
+          "status": 200,
+          "files": 133
+        },
+        {
+          "month": "2020-12",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-01",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-02",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-03",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-04",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-05",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-06",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-07",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-08",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-09",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-10",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-11",
+          "status": 200,
+          "files": 1
+        },
+        {
+          "month": "2021-12",
+          "status": 200,
+          "files": 1
+        }
+      ]
+    }
+  },
+  "rule": "Scheme-count rise is the only holdings rule: at least one more scheme than the previous calendar month. A 0.50 percentage-point test was not run."
+}
