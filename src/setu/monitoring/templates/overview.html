@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}Market · Setu{% endblock %}
+{% block body %}
+<h1>Market</h1>
+<p class="note">Regime and the last paper session are read from the local book. Prices, when present, came from the vendor feed recorded on that run. Nothing on this page is a live broker balance.</p>
+<section class="grid">
+  <article class="card"><div class="k">Regime</div><div class="v">{{ report.regime if report and report.regime else "—" }}</div></article>
+  <article class="card"><div class="k">Initial capital</div><div class="v">{{ starting_equity }}</div></article>
+  <article class="card"><div class="k">Simulated equity</div><div class="v">{{ report.equity if report and report.equity is not none else "—" }}</div></article>
+  <article class="card"><div class="k">Emergency stop</div><div class="v">{{ "ON" if kill else "off" }}</div></article>
+  <article class="card"><div class="k">Strategies allowed to trade</div><div class="v">{{ enabled_strategies | join(", ") if enabled_strategies else "none — stock gate closed" }}</div></article>
+  <article class="card"><div class="k">Paper book</div><div class="v">Daily cash equities. The trading buffer stays in the broker.</div></article>
+</section>
+<p class="note">The WealthNest direct plan is dormant. The overnight sweep does not move the funded cash: redemption proceeds would miss the 09:15 open.</p>
+{% if not enabled_strategies and fallback.get("500") %}
+<h2>Fallback, if funded today</h2>
+<p class="note">Previous Nifty close above its 200-day average holds NIFTYBEES. Otherwise it holds LIQUIDBEES. Whole units at the last close, which is not a fill. Residual cash is not a liquid-fund unit. A mutual-fund SIP can hold that residual; no SIP return is shown here.</p>
+<table>
+  <thead><tr><th>Account</th><th>Target</th><th>Last close</th><th>Units</th><th>Residual cash</th></tr></thead>
+  <tbody>
+  {% for label in ["500", "1000"] %}
+    {% set row = fallback[label] %}
+    <tr><td>₹{{ label }}</td><td>{{ row.target or "—" }}</td><td>{{ "%.2f"|format(row.target_last_close) if row.target_last_close is not none else "—" }}</td><td>{{ row.quantity }}</td><td>{{ "%.2f"|format(row.residual_cash) }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+<p class="note">Nifty close {{ "%.2f"|format(fallback["500"].nifty_close) }} on {{ fallback["500"].asof }}. 200-day average {{ "%.2f"|format(fallback["500"].dma200) }}. LIQUIDBEES last close {{ "%.2f"|format(fallback["500"].liquidbees_last_close) if fallback["500"].liquidbees_last_close is not none else "—" }}.</p>
+{% endif %}
+{% if fund_holding and fund_holding.get("500") %}
+<h2>Direct plan, if funded today</h2>
+<p class="note">Round-3 research snapshot of the same Nifty rule. Units are fractional at the last AMFI NAV on or before the last Nifty session. The WealthNest ledger, when a session has been recorded, waits for the next published NAV. This snapshot is not that ledger.</p>
+<table>
+  <thead><tr><th>Account</th><th>Scheme</th><th>NAV</th><th>NAV date</th><th>Units</th><th>Residual cash</th></tr></thead>
+  <tbody>
+  {% for label in ["500", "1000"] %}
+    {% set row = fund_holding[label] %}
+    <tr><td>₹{{ label }}</td><td>{{ fund_holding.scheme_label or fund_holding.scheme_code }}</td><td>{{ "%.4f"|format(fund_holding.nav) }}</td><td>{{ fund_holding.nav_day }}</td><td>{{ "%.4f"|format(row.units) }}</td><td>{{ "%.2f"|format(row.residual_cash) }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% if mf %}
+<h2>WealthNest paper book</h2>
+<p class="note">HDFC Nifty 50 Index Direct (119063) when the Nifty close is above its 200-day average. Otherwise Quantum Liquid Direct (103734). Orders are simulated. No live order is sent. Label {{ mf.data_label }}.</p>
+<table>
+  <thead><tr><th>Session</th><th>Signal</th><th>Halted</th><th>Cash</th><th>Index units</th><th>Liquid units</th><th>Equity</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>{{ mf.session }}</td>
+      <td>{{ mf.signal or "—" }}</td>
+      <td>{{ "yes" if mf.halted else "no" }}{% if mf.reasons %} ({{ mf.reasons | join(", ") }}){% endif %}</td>
+      <td>{{ "%.2f"|format(mf.cash) }}</td>
+      <td>{{ "%.6f"|format(mf.index_units) }}</td>
+      <td>{{ "%.6f"|format(mf.liquid_units) }}</td>
+      <td>{{ "%.6f"|format(mf.equity) if mf.equity is not none else "—" }}</td>
+    </tr>
+  </tbody>
+</table>
+{% if mf.orders %}
+<table>
+  <thead><tr><th>Order</th><th>Side</th><th>Scheme</th><th>Status</th><th>NAV date</th><th>Units</th></tr></thead>
+  <tbody>
+  {% for order in mf.orders %}
+    <tr><td>{{ order.client_order_id }}</td><td>{{ order.side }}</td><td>{{ order.scheme }}</td><td>{{ order.status }}</td><td>{{ order.nav_date or "—" }}</td><td>{{ order.units if order.units is not none else "—" }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endif %}
+<h2>Last session</h2>
+{% if report %}
+  <p>Label {{ report.label or "—" }}. A MARKET label is vendor and exchange data. A FIXTURE label is synthetic and is not a market fact.</p>
+{% else %}
+  <p class="empty">No session has been recorded. Run <code>setu paper</code> or <code>setu scan</code>.</p>
+{% endif %}
+<h2>Open positions</h2>
+{% if positions %}
+<table>
+  <thead><tr><th>Symbol</th><th>Qty</th><th>Avg</th><th>Stop</th><th>Mark</th></tr></thead>
+  <tbody>
+  {% for row in positions %}
+    <tr><td>{{ row.symbol }}</td><td>{{ row.quantity }}</td><td>{{ "%.2f"|format(row.avg_price) }}</td><td>{{ row.stop }}</td><td>simulated</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="empty">No open paper positions.</p>
+{% endif %}
+{% endblock %}

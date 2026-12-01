@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Portfolio · Setu{% endblock %}
+{% block body %}
+<h1>Portfolio</h1>
+<p class="note">Fills shown here are simulated. The broker-confirmed column stays false until a live adapter exists, and this build has no live adapter.</p>
+{% if orders %}
+<table>
+  <thead><tr><th>Order</th><th>Symbol</th><th>Side</th><th>Qty</th><th>Filled</th><th>Status</th><th>Confirmed</th></tr></thead>
+  <tbody>
+  {% for row in orders %}
+    <tr>
+      <td>{{ row.client_order_id }}</td>
+      <td>{{ row.symbol }}</td>
+      <td>{{ row.side }}</td>
+      <td>{{ row.quantity }}</td>
+      <td>{{ row.filled_quantity }}</td>
+      <td class="tag {{ row.status }}">{{ row.status }}</td>
+      <td>no</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="empty">No paper orders.</p>
+{% endif %}
+{% endblock %}

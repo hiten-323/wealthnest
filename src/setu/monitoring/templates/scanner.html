@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Scanner · Setu{% endblock %}
+{% block body %}
+<h1>Scanner</h1>
+<p class="note">Each row is one strategy decision. Rejection reasons are kept. Source links point at the filing the connector actually stored.</p>
+{% if signals %}
+<table>
+  <thead><tr><th>Session</th><th>Symbol</th><th>Strategy</th><th>State</th><th>Score</th><th>Why</th><th>Source</th></tr></thead>
+  <tbody>
+  {% for row in signals %}
+    <tr>
+      <td>{{ row.session_date }}</td>
+      <td>{{ row.symbol }}</td>
+      <td>{{ row.strategy_version }}</td>
+      <td class="tag {{ row.state }}">{{ row.state }}</td>
+      <td>{{ row.score }}</td>
+      <td>{{ (row.reasons or [])|join(", ") }}</td>
+      <td>
+        {% if row.source_url and row.source_url.startswith("http") %}
+          <a href="{{ row.source_url }}">filing</a>
+        {% elif row.source_url %}
+          {{ row.source_url }}
+        {% else %}
+          —
+        {% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="empty">No signals yet. An empty scanner is a valid result when nothing cleared the rules.</p>
+{% endif %}
+<h2>Proposals</h2>
+{% if proposals %}
+<table>
+  <thead><tr><th>Symbol</th><th>Side</th><th>State</th><th>Qty</th><th>Risk</th><th>Evidence</th></tr></thead>
+  <tbody>
+  {% for row in proposals %}
+    <tr>
+      <td>{{ row.symbol }}</td>
+      <td>{{ row.side }}</td>
+      <td>{{ row.state }}</td>
+      <td>{{ row.quantity }}</td>
+      <td>{{ "authorised" if row.risk_authorised else (row.risk_reasons or [])|join(", ") }}</td>
+      <td>{% if row.evidence and row.evidence.source_url %}<a href="{{ row.evidence.source_url }}">source</a>{% else %}—{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="empty">No proposals.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Operations · Setu{% endblock %}
+{% block body %}
+<h1>Operations</h1>
+<p class="note">The stop blocks new entries and cancels pending entry orders. It does not liquidate positions. Release needs the operator token from the environment.</p>
+{% if request.query_params.get('error') == 'confirm' %}<p class="AVOID">Type stop in the confirmation box.</p>{% endif %}
+{% if request.query_params.get('error') == 'token' %}<p class="AVOID">That token did not match SETU_OPERATOR_AUTHORISATION.</p>{% endif %}
+<section class="grid">
+  <article class="card"><div class="k">Kill switch</div><div class="v">{{ "ON" if kill else "off" }}</div></article>
+  <article class="card"><div class="k">Mode</div><div class="v">paper</div></article>
+  <article class="card"><div class="k">Live path</div><div class="v">unwired</div></article>
+</section>
+<h2>Emergency stop</h2>
+<form class="inline" method="post" action="/kill-switch">
+  <input type="text" name="confirm" placeholder="type stop" aria-label="Confirmation">
+  <button class="stop" type="submit">Block new orders</button>
+</form>
+<form class="inline" method="post" action="/kill-switch/release">
+  <input type="text" name="token" placeholder="operator token" aria-label="Operator token">
+  <button type="submit">Re-authorise entries</button>
+</form>
+<h2>Health</h2>
+{% if health %}
+<table>
+  <thead><tr><th>When</th><th>Component</th><th>Status</th><th>Detail</th></tr></thead>
+  <tbody>
+  {% for row in health %}
+    <tr><td>{{ row.checked_at }}</td><td>{{ row.component }}</td><td>{{ row.status }}</td><td>{{ row.detail }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="empty">No health rows yet. The database is up if this page loaded.</p>
+{% endif %}
+<h2>Risk events</h2>
+{% if risk_events %}
+<table>
+  <thead><tr><th>When</th><th>Kind</th><th>Symbol</th><th>Authorised</th><th>Reasons</th></tr></thead>
+  <tbody>
+  {% for row in risk_events %}
+    <tr><td>{{ row.created_at }}</td><td>{{ row.kind }}</td><td>{{ row.symbol or "—" }}</td><td>{{ "yes" if row.authorised else "no" }}</td><td>{{ (row.reasons or [])|join(", ") }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="empty">No risk events.</p>
+{% endif %}
+{% endblock %}
