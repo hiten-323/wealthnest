@@ -1,0 +1,384 @@
+# Setu daily report
+
+Data label: **MARKET**.
+Execution label: **SIMULATED**. Broker-confirmed fills in this report: 0.
+
+A fixture label means the prices and filings were constructed for the software path. They are not market facts.
+
+## Market
+
+- As of: 2026-10-19T23:04:01.838091+05:30
+- Last complete session: 2026-10-19
+- Next session: 2026-10-21
+- Benchmark regime: weak_down
+- Benchmark close: 22888.94921875
+
+## Provenance
+
+- Prices are Yahoo Finance daily bars (vendor), fetched 2026-10-19T13:21:48.169391+00:00 from https://query1.finance.yahoo.com. They are not NSE settlement files.
+- The instrument file is the Nifty 50 list retrieved 2026-10-19 from nsearchives.nseindia.com. It is current membership, so a backtest has survivorship bias.
+- Loaded cached Yahoo bars from prices_2024-01-01_2026-10-20.pkl.
+- NSE announcements requested 2026-10-05 to 2026-10-20 for 50 symbols. Rows held: 266.
+- Announcement text is the exchange description and attachment blurb, not a parsed PDF.
+- BSE announcement fetch failed (http_403). No BSE filings were invented.
+- Fetched at 2026-10-19T17:34:01.837975+00:00.
+
+## Verified events
+
+- 2026-10-05T09:35:26+05:30 LT general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PAM_05102026093512_PressRelease05102026.pdf
+- 2026-10-05T10:48:31+05:30 ULTRACEMCO general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_05102026104819_Press_Release_-_Green_Energy.pdf
+- 2026-10-05T11:29:26+05:30 ADANIENT newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_05102026112921_IntimationNewspaperAdreminder.pdf
+- 2026-10-05T12:04:28+05:30 BHARTIARTL press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BHARTIARTL_05102026120416_BhartiAirtelSTXIntimation.pdf
+- 2026-10-05T14:21:07+05:30 ITC regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ITC_05102026142025_Demat_Remat_quarterly_Sept26.pdf
+- 2026-10-05T14:52:55+05:30 TRENT regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TRENT_05102026145012_Letter_to_Stock_Exchange_-_Reg_74_5_.pdf
+- 2026-10-05T16:15:28+05:30 KOTAKBANK regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/KOTAK_05102026161039_PrebusinessupdateQ2H1FY27.pdf
+- 2026-10-05T16:41:53+05:30 MARUTI analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MARUTI_05102026163802_STxIntimation_InvstConcall_8Sep2026.pdf
+- 2026-10-05T17:17:48+05:30 AXISBANK general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK_05102026171731_SEintimationSigned.pdf
+- 2026-10-05T17:50:43+05:30 AXISBANK general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK_05102026174953_SE_Intimation_Finance_Q2_FY_27_Signed.pdf
+- 2026-10-05T17:57:00+05:30 HCLTECH analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_05102026175639_ConferenceCallinvite.pdf
+- 2026-10-05T18:00:01+05:30 TMPV regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_05102026175945_NSEBSEReg74.pdf
+- 2026-10-05T18:42:52+05:30 TRENT press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TRENT_05102026183958_Press_release_Q2FY27.pdf
+- 2026-10-05T19:40:37+05:30 JSWSTEEL newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/jessydenny_05102026194031_Intimation.pdf
+- 2026-10-05T20:32:53+05:30 ADANIPORTS analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/rkbhagia_05102026203229_SEINTIMATION.pdf
+- 2026-10-05T20:47:00+05:30 NTPC general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_05102026203959_20261005_Cessation_of_Director.pdf
+- 2026-10-06T10:25:00+05:30 ICICIBANK general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICIBANK1_06102026102442_Lettertoexchange.pdf
+- 2026-10-06T12:44:36+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_06102026124422_Release6October2026.pdf
+- 2026-10-06T13:18:37+05:30 ONGC regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ONGC_06102026131803_SEBI74_5.pdf
+- 2026-10-06T15:12:21+05:30 TMPV general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_06102026151209_NSEBSESIAM.pdf
+- 2026-10-06T16:38:19+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_06102026163758_Release6October2026_2.pdf
+- 2026-10-06T17:09:31+05:30 HDFCLIFE analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCLIFE2_06102026170537_Earnings_Call_Intimation__2_.pdf
+- 2026-10-06T17:44:16+05:30 TATACONSUM regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Sukhvinder_06102026174406_Certificate_under_regulation_74_5_of_SEBI_Septembersd.pdf
+- 2026-10-06T17:59:13+05:30 AXISBANK general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK_06102026175855_SE06102026.pdf
+- 2026-10-06T18:22:46+05:30 TITAN general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TITAN_06102026182232_Q2update202627.pdf
+- 2026-10-06T18:25:27+05:30 SUNPHARMA press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNSEC_06102026182517_SEintimationPRforMSP.pdf
+- 2026-10-06T18:37:27+05:30 ADANIPORTS regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/rkbhagia_06102026183718_SEIntimationParadip.pdf
+- 2026-10-06T18:51:28+05:30 NESTLEIND regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NESTLEIND1_06102026185037_StxIntimation745FYQ22627signed.pdf
+- 2026-10-06T18:53:50+05:30 BAJAJFINSV regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJAJFINSV_06102026185248_BFS.pdf
+- 2026-10-06T19:10:16+05:30 ASIANPAINT dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ASIANPAINT_06102026190837_BMintimationtoStockExchangesOct26.pdf
+- 2026-10-06T19:12:54+05:30 ASIANPAINT dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ASIANPAINT_06102026191216_BMintimationtoStockExchangesOct26.pdf
+- 2026-10-06T20:12:08+05:30 ASIANPAINT analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ASIANPAINT_06102026201150_Investor_conference_Q22026-27.pdf
+- 2026-10-07T10:13:23+05:30 LT general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/PAM_07102026101304_PressRelease07102026.pdf
+- 2026-10-07T11:00:56+05:30 BHARTIARTL press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BHARTIARTL_07102026110048_BhartiAirtelPR.pdf
+- 2026-10-07T11:32:33+05:30 APOLLOHOSP general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/APOLLOHOSP_07102026113218_Demat_0926.pdf
+- 2026-10-07T13:00:05+05:30 ADANIENT analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_07102026125748_AELIntimation05102026.pdf
+- 2026-10-07T14:34:46+05:30 DRREDDY regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/DRREDDY_07102026143434_Certificate_under_74_5__signed__1_.pdf
+- 2026-10-07T14:41:26+05:30 DRREDDY press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/DRREDDY_07102026144117_SE_Intimation_Earning_call_Notification_07102026_signed.pdf
+- 2026-10-07T14:44:41+05:30 HINDALCO regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HINDALCOIND_07102026144401_Reg_74_5_DP_Reg_September_2026_signed.pdf
+- 2026-10-07T15:34:11+05:30 SHRIRAMFIN regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Mathew_07102026153355_BSENSE_07102026.pdf
+- 2026-10-07T15:35:25+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_07102026153507_Release07October2026.pdf
+- 2026-10-07T16:10:26+05:30 HDFCBANK shareholder_meeting (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK_07102026160736_SEIntimationPostalBallotNoticeOct2026.pdf
+- 2026-10-07T16:19:16+05:30 NTPC newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_07102026161723_07102026-Newspaper_Advertisement.pdf
+- 2026-10-07T17:15:28+05:30 HCLTECH regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_07102026171438_Regulation_74_5_.pdf
+- 2026-10-07T17:53:55+05:30 TECHM regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Apekshakhemka_07102026175315_Signed_SE_Certificate_under74_5__Q2.pdf
+- 2026-10-07T18:11:40+05:30 ADANIENT credit_rating (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_07102026181135_AELIntimationCreditRating07102026.pdf
+- 2026-10-07T18:15:26+05:30 ADANIENT regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_07102026181520_74_5_CoveringLetterseptember2026.pdf
+- 2026-10-07T18:30:10+05:30 ETERNAL regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ZOMATO_07102026182413_SignedCertificateSeptember2026.pdf
+- 2026-10-07T18:52:28+05:30 BAJFINANCE regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_07102026185211_74_5__sd.pdf
+- 2026-10-07T19:36:56+05:30 MAXHEALTH regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MAXHEALTH_07102026193634_SE_Intimation.pdf
+- 2026-10-07T20:02:20+05:30 ADANIPORTS regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/rkbhagia_07102026200206_SEINTIMATION.pdf
+- 2026-10-07T20:44:07+05:30 ASIANPAINT shareholder_meeting (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ASIANPAINT_07102026204250_SE_Intimation_-_Postal_ballot_Notice.pdf
+- 2026-10-07T21:29:23+05:30 LT general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PAM_07102026212904_IntimationSRMGT07102026.pdf
+- 2026-10-07T21:52:55+05:30 TATASTEEL press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_07102026215052_BSENSE.pdf
+- 2026-10-07T21:56:20+05:30 SBILIFE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SBILIFE_07102026215457_SE07102026_signed.pdf
+- 2026-10-07T22:14:02+05:30 JSWSTEEL general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/jessydenny_07102026221350_Redemption_of_Notes.pdf
+- 2026-10-07T22:36:08+05:30 RELIANCE regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PVIVINMA_07102026223504_RIL_SEletter07102026.pdf
+- 2026-10-08T12:07:58+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_08102026115718_Release8October2026.pdf
+- 2026-10-08T12:23:50+05:30 HDFCBANK general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK3_08102026122324_SE_Intimation-_Newspaper_adv.pdf
+- 2026-10-08T13:17:19+05:30 ONGC general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ONGC_08102026131706_petrochemjv08102026.pdf
+- 2026-10-08T14:10:07+05:30 TATACONSUM general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Sukhvinder_08102026140942_SE_Intimation_Income_taxorder_FY_201920.pdf
+- 2026-10-08T14:48:10+05:30 INDIGO regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Indigo1_08102026144759_Disclosure_Reg_74_5_.pdf
+- 2026-10-08T15:10:50+05:30 COALINDIA regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/COALINDIA_08102026151037_Reg745_Sep2026.pdf
+- 2026-10-08T15:13:26+05:30 ASIANPAINT newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ASIANPAINT_08102026151258_SE_Intimation_Newspaper_Advertisement_signed.pdf
+- 2026-10-08T15:40:12+05:30 TCS results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_08102026153124_Post_BM_SE_Letter_fin.pdf
+- 2026-10-08T15:42:03+05:30 TCS dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_08102026154152_Post_BM_SE_Letter_fin.pdf
+- 2026-10-08T15:43:32+05:30 TCS press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_08102026154325_PressReleaseletter.pdf
+- 2026-10-08T15:44:45+05:30 TCS dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_08102026154436_Post_BM_SE_Letter_fin.pdf
+- 2026-10-08T15:57:43+05:30 DRREDDY general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/DRREDDY_08102026155720_SE_intimation_08102026_signed.pdf
+- 2026-10-08T16:04:02+05:30 JSWSTEEL press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/jessydenny_08102026160336_Production_Press_Release_Sept_26__1_.pdf
+- 2026-10-08T16:12:50+05:30 TITAN general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TITAN_08102026161235_SECPRedemption08102026.pdf
+- 2026-10-08T16:27:09+05:30 SBIN regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SBIN_08102026162654_BSE_NSE_74_5__08102026.pdf
+- 2026-10-08T16:31:40+05:30 AXISBANK regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK_08102026163119_Reg74_5_Signed.pdf
+- 2026-10-08T16:42:39+05:30 BAJAJ-AUTO analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/lkwalimbe_bajajauto_co_in_08102026164229_SE_-_Q2_FY27.pdf
+- 2026-10-08T17:15:36+05:30 SHRIRAMFIN general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Mathew_08102026171459_NSEBSEallotmentofESOSOCT2026.pdf
+- 2026-10-08T17:25:49+05:30 ICICIBANK regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICIBANK1_08102026172408_Regulation_74_5__Certificate_BSE_NSE_20260930-EQUITY.pdf
+- 2026-10-08T17:37:19+05:30 ICICIBANK regulatory (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICIBANK1_08102026173642_Regulation_74_5__Certificate_NSE_BSE_20260930-BONDS.pdf
+- 2026-10-08T17:56:36+05:30 ICICIBANK general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICIBANK1_08102026175523_LETTERTOSTOCKEXCHANGE.pdf
+- 2026-10-08T18:51:37+05:30 M&M regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_08102026185122_SEIntimationRegulation74_5_.pdf
+- 2026-10-08T19:39:31+05:30 HINDUNILVR regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HINDUNILVR_08102026193903_Regulation74_5_Intimationsigned.pdf
+- 2026-10-08T20:47:31+05:30 TATASTEEL regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_08102026204706_BSENSE_Reg_74_5__Signed.pdf
+- 2026-10-08T22:16:55+05:30 POWERGRID general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_08102026221647_BSENSEReg30dt08102026LOI.pdf
+- 2026-10-08T22:38:59+05:30 TCS analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_08102026223847_SEInt09072026_signed.pdf
+- 2026-10-09T08:08:19+05:30 TCS general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_09102026080757_SE_TCS_Statement_f.pdf
+- 2026-10-09T10:13:20+05:30 INFY newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Infosys_09102026101311_SE_Intimation_adv_in_newspaper_1.pdf
+- 2026-10-09T11:57:08+05:30 MAXHEALTH credit_rating (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MAXHEALTH_09102026115625_SE_Intimation_Credit_Rating.pdf
+- 2026-10-09T12:14:37+05:30 BAJFINANCE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_09102026121406_REG30_Allotment_intimation_T7.pdf
+- 2026-10-09T14:38:57+05:30 M&M analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_09102026143835_ConclusionofAnalystMeet08102026.pdf
+- 2026-10-09T14:44:40+05:30 HINDALCO newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HINDALCOIND_09102026144420_loss_of_share_certificate_SE_Intimation_signed.pdf
+- 2026-10-09T15:40:55+05:30 COALINDIA newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/COALINDIA_09102026154027_NP-5th_Intimation.pdf
+- 2026-10-09T15:50:05+05:30 SBIN newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SBIN_09102026154949_NewsPaper09102026.pdf
+- 2026-10-09T16:42:49+05:30 M&M general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_09102026164235_MonthlyReportSept2026.pdf
+- 2026-10-09T18:03:58+05:30 HINDUNILVR newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HINDUNILVR_09102026180134_SEIntimationNewspaperAD09102026signed.pdf
+- 2026-10-09T18:43:52+05:30 TCS newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_09102026184305_SEInt09102026_Signed.pdf
+- 2026-10-09T19:33:11+05:30 ONGC credit_rating (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ONGC_09102026193255_creditrating09102026.pdf
+- 2026-10-09T22:24:39+05:30 MAXHEALTH credit_rating (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/MAXHEALTH_09102026222417_SE_Intimation.pdf
+- 2026-10-09T22:29:55+05:30 TECHM insolvency (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Apekshakhemka_09102026222936_LiquidationIntimation-LCC_poland_S.pdf
+- 2026-10-09T22:36:46+05:30 JSWSTEEL analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/jessydenny_09102026223626_analyst_meet.pdf
+- 2026-10-09T22:47:29+05:30 BAJFINANCE shareholder_meeting (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_09102026224649_SEIntimationEGMNotice.pdf
+- 2026-10-09T23:20:18+05:30 M&M disposal (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_09102026232007_Novavayu_SE_Intimation_Investment_Agreement_Revised.pdf
+- 2026-10-09T23:27:12+05:30 TECHM insolvency (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Apekshakhemka_09102026232520_LiquidationIntimation-LCC_poland_S.pdf
+- 2026-10-10T16:06:18+05:30 M&M analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_10102026160558_ConclusionofAnalystMeet09102026.pdf
+- 2026-10-10T17:19:27+05:30 BAJFINANCE newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_10102026171855_SEIntimationnewspaperadvt_Sd.pdf
+- 2026-10-10T17:56:32+05:30 TCS newspaper (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_10102026175539_SEInt10102026_signed.pdf
+- 2026-10-10T18:06:21+05:30 TCS newspaper (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_10102026180525_SEInt10102026_signed.pdf
+- 2026-10-10T19:34:50+05:30 NTPC general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_10102026193410_20261010_STEX_NGELCOMM.pdf
+- 2026-10-10T22:45:31+05:30 INFY general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/INFY_10102026224330_Infosys_October102026.pdf
+- 2026-10-11T22:23:02+05:30 POWERGRID general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_11102026222253_BSENSEReg30Commissioning.pdf
+- 2026-10-12T14:39:50+05:30 NTPC newspaper (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_12102026143942_20261012_NEWSPAPER_STEX.pdf
+- 2026-10-12T15:30:27+05:30 BSE regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BSE1_12102026153016_NSEIntimation.pdf
+- 2026-10-12T15:58:49+05:30 TMPV press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_12102026155833_NSEBSETraverse.pdf
+- 2026-10-12T16:03:01+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026160157_Release12October2026.pdf
+- 2026-10-12T16:05:21+05:30 AXISBANK analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_12102026160347_SE_Intimation_of_earnings_call_Q2FY27Signed.pdf
+- 2026-10-12T16:12:13+05:30 ULTRACEMCO regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO_12102026161124_74_5_30092026.pdf
+- 2026-10-12T16:16:31+05:30 MARUTI general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MARUTIASHISH_12102026161252_STxIntimation_CCI_12Oct2026.pdf
+- 2026-10-12T16:58:53+05:30 HCLTECH results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026165747_FinancialResults.pdf
+- 2026-10-12T17:01:15+05:30 HCLTECH dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026170051_FinancialResults.pdf
+- 2026-10-12T17:08:46+05:30 HCLTECH press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026170757_InvestorRelease_5.pdf
+- 2026-10-12T17:17:15+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026171640_IFRS_Financials_3.pdf
+- 2026-10-12T17:22:45+05:30 HCLTECH dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026172145_FinancialResults_6.pdf
+- 2026-10-12T17:30:29+05:30 POWERGRID acquisition (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_12102026173004_BSENSEReg30acquisitionDt12102026REC.pdf
+- 2026-10-12T17:34:05+05:30 ULTRACEMCO shareholder_meeting (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_12102026173346_Postal_Ballot_Results.pdf
+- 2026-10-12T17:36:23+05:30 BEL regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BEL_12102026173613_Lettersigned.pdf
+- 2026-10-12T17:41:05+05:30 SBILIFE regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SBILIFE_12102026174052_SE12102026_Signed.pdf
+- 2026-10-12T17:42:50+05:30 POWERGRID regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_12102026174244_BSENSEReg30dt12102026DP_signed.pdf
+- 2026-10-12T17:44:50+05:30 JSWSTEEL regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/jessydenny_12102026174437_certificate_under_DP_regulation.pdf
+- 2026-10-12T18:03:03+05:30 ICICIBANK results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICI2022_12102026180004_BSENSE_12102026.pdf
+- 2026-10-12T18:03:06+05:30 TATACONSUM general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Sukhvinder_12102026180258_SE_ESOP_Intimation.pdf
+- 2026-10-12T18:08:35+05:30 ICICIBANK results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICI2022_12102026180729_BSENSE_12102026.pdf
+- 2026-10-12T18:21:52+05:30 JIOFIN results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_12102026182114_JFSL.pdf
+- 2026-10-12T18:30:27+05:30 LT regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PAM_12102026183004_Intimation745Sep2026.pdf
+- 2026-10-12T19:57:07+05:30 SUNPHARMA board_outcome (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNSEC_12102026195625_BMOutcome12October2026.pdf
+- 2026-10-12T20:05:00+05:30 SUNPHARMA board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNSEC_12102026200413_BMOutcome12October2026.pdf
+- 2026-10-12T20:34:43+05:30 SUNPHARMA board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNPHARMA_ROID_100278_KMP_Doc.zip
+- 2026-10-12T21:44:19+05:30 POWERGRID acquisition (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_12102026214346_LakadiaC.pdf
+- 2026-10-12T21:45:43+05:30 POWERGRID acquisition (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_12102026214537_JamKhambhaliya.pdf
+- 2026-10-12T23:01:11+05:30 HCLTECH analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_12102026230058_Audio_Conference_Call.pdf
+- 2026-10-13T10:05:24+05:30 ICICIBANK general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICIBANK1_13102026100508_Lettertoexchange.pdf
+- 2026-10-13T10:23:55+05:30 TITAN regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TITAN_13102026102335_SERegulation745.pdf
+- 2026-10-13T11:58:02+05:30 BAJFINANCE analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_13102026115736_BSENSE_Intimation_Investor_meet_13102026.pdf
+- 2026-10-13T12:26:48+05:30 INFY general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Infosys_13102026122634_PR_13102026.pdf
+- 2026-10-13T12:53:22+05:30 M&M analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_13102026125248_ConclusionofAnalystMeet12102026.pdf
+- 2026-10-13T13:15:47+05:30 MARUTI newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MARUTI_13102026131220_NP_13102026.pdf
+- 2026-10-13T15:33:38+05:30 BEL general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BEL_13102026153239_Lettersigned.pdf
+- 2026-10-13T16:19:52+05:30 HDFCBANK analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK3_13102026161935_SE_Intimation_-_Earnings_call.pdf
+- 2026-10-13T17:35:16+05:30 ADANIENT press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_13102026173511_AELIntimationMediaRelease13102026.pdf
+- 2026-10-13T17:54:34+05:30 SUNPHARMA credit_rating (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNSEC_13102026175414_Intimation_to_SE_-_NCDs_Credit_Ratings.pdf
+- 2026-10-13T18:19:53+05:30 INDIGO regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Indigo1_13102026181943_LoDR-Order.pdf
+- 2026-10-13T18:25:06+05:30 ETERNAL results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ZOMATO_13102026181942_PriorintimationSept2026signed.pdf
+- 2026-10-13T18:34:45+05:30 TECHM general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_13102026183332_ESOP_allotment_Intimation_S.pdf
+- 2026-10-13T18:54:53+05:30 CIPLA analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/CIPLA_13102026184857_Earnings_call_Intimation_Q2FY27_signed.pdf
+- 2026-10-13T19:36:35+05:30 AXISBANK general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/Kapil_13102026193551_SE13102026.pdf
+- 2026-10-14T11:30:06+05:30 TCS general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_14102026112025_PR_14Oct26_signed.pdf
+- 2026-10-14T12:19:35+05:30 EICHERMOT regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Girjesh_14102026121916_Regulation_74_30_09_26_signed.pdf
+- 2026-10-14T16:00:08+05:30 TCS analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf
+- 2026-10-14T16:02:20+05:30 SHRIRAMFIN general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Mathew_14102026160157_BSENSERumourVerificationOctober142026.pdf
+- 2026-10-14T16:05:04+05:30 BHARTIARTL regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BHARTIARTL_14102026160249_BhartiAirtelReg30disclosure.pdf
+- 2026-10-14T16:40:21+05:30 BAJAJ-AUTO regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/lkwalimbe_bajajauto_co_in_14102026164008_BAL_74_5_.pdf
+- 2026-10-14T17:14:28+05:30 NESTLEIND regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NESTLEIND1_14102026171407_NewspaperAdvt14102026signed.pdf
+- 2026-10-14T17:38:55+05:30 SUNPHARMA regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNSEC_14102026173741_SEintimationfor74signed.pdf
+- 2026-10-14T18:23:50+05:30 GRASIM regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/GRASIM_14102026182334_SEIntimation.pdf
+- 2026-10-14T18:35:12+05:30 RELIANCE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/kavinavora_14102026183404_RIL_SE14102026.pdf
+- 2026-10-14T20:12:49+05:30 RELIANCE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/kavinavora_14102026201111_RIL_SE_14102026_.pdf
+- 2026-10-14T20:16:33+05:30 DRREDDY general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/DRREDDY_14102026201614_SE_intimation_14102026_signed.pdf
+- 2026-10-15T11:30:07+05:30 TCS general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_15102026112020_PR_15Oct26_signed.pdf
+- 2026-10-15T12:24:54+05:30 NESTLEIND results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NESTLEIND1_15102026122005_BSENSEOutcomeResults15102026signed.pdf
+- 2026-10-15T12:45:46+05:30 NESTLEIND results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NESTLEIND1_15102026124531_BSENSEOutcomeResults15102026signed.pdf
+- 2026-10-15T13:30:23+05:30 TCS acquisition (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_15102026133009_SEInt15102026.pdf
+- 2026-10-15T14:23:05+05:30 ICICIBANK general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICIBANK1_15102026142254_Lettertoexchange.pdf
+- 2026-10-15T15:51:16+05:30 NTPC regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_15102026155106_REGULATION_74_-STX.pdf
+- 2026-10-15T15:55:18+05:30 HDFCLIFE results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCLIFE2_15102026155441_BM_Outcome__002_.pdf
+- 2026-10-15T16:02:04+05:30 HDFCLIFE results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCLIFE2_15102026160155_Press_Release__2_.pdf
+- 2026-10-15T16:57:34+05:30 TECHM results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026165627_Outcome_FINAL_Signed.pdf
+- 2026-10-15T17:00:56+05:30 TECHM dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026165957_Outcome_FINAL_Signed.pdf
+- 2026-10-15T17:03:07+05:30 TECHM board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026170233_Outcome_FINAL_Signed.pdf
+- 2026-10-15T17:08:20+05:30 TECHM results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026170811_Outcome_FINAL_Signed.pdf
+- 2026-10-15T17:09:37+05:30 TECHM presentation (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026170929_Outcome_FINAL_Signed.pdf
+- 2026-10-15T17:10:57+05:30 TECHM dividend (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026171024_Outcome_FINAL_Signed.pdf
+- 2026-10-15T17:16:07+05:30 APOLLOHOSP analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/APOLLOHOSP_15102026171418_SE_Analyst-Call_05112026.pdf
+- 2026-10-15T18:06:36+05:30 RELIANCE newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PVIVINMA_15102026180155_RILSpecialWindowAdvt.pdf
+- 2026-10-15T18:11:28+05:30 TATASTEEL newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_15102026181041_Reg_30-SE_Release.pdf
+- 2026-10-15T18:18:52+05:30 SUNPHARMA analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/SUNPHARMA456_15102026181814_IntimationSE20261015_Q2FY27_Earnings_Call_Signed.pdf
+- 2026-10-15T18:21:24+05:30 NTPC press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_15102026182116_20261015_Pressrelease_STEX.pdf
+- 2026-10-15T18:30:44+05:30 JIOFIN board_outcome (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_15102026182657_JFSL.pdf
+- 2026-10-15T18:40:33+05:30 AXISBANK general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_15102026184025_SEintimation_-_Grant_of_ESOPsSigned.pdf
+- 2026-10-15T18:41:57+05:30 CIPLA regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/CIPLA_15102026184113_Covering_letter_74_5_-_Final_signed.pdf
+- 2026-10-15T18:50:21+05:30 M&M analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_15102026184959_UpcomingAnalystMeet05112026_Q2F27EarningsCall.pdf
+- 2026-10-15T18:55:08+05:30 JIOFIN analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_15102026185424_IP_.pdf
+- 2026-10-15T18:59:46+05:30 HDFCLIFE analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCLIFE2_15102026185933_audiorecording.pdf
+- 2026-10-15T19:13:00+05:30 MARUTI regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MARUTI_15102026191103_Intimation_15102026.pdf
+- 2026-10-15T19:20:08+05:30 ITC general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ITC_15102026192000_SE.pdf
+- 2026-10-15T19:24:44+05:30 TATASTEEL acquisition (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_15102026192421_BSENSE_Signed.pdf
+- 2026-10-15T20:29:31+05:30 JIOFIN regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_15102026202731_MAR_JFSL.pdf
+- 2026-10-15T20:50:19+05:30 TECHM analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_15102026205007_AudioRecordingEarningsMeet.pdf
+- 2026-10-15T21:13:04+05:30 JIOFIN results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_15102026211237_AV_.pdf
+- 2026-10-15T22:38:20+05:30 HCLTECH analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_15102026223802_Transcript.pdf
+- 2026-10-15T22:59:03+05:30 ASIANPAINT regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ASIANPAINT_15102026225755_Regulation74DPRegulations30092026signed.pdf
+- 2026-10-16T09:06:44+05:30 HCLTECH general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HCLTECH_16102026090634_RSUGrant15Oct26.pdf
+- 2026-10-16T09:37:48+05:30 AXISBANK board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_16102026093739_SEIntimation_ANSigned.pdf
+- 2026-10-16T11:22:30+05:30 SHRIRAMFIN general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Mathew_16102026112125_NSEBSEnamechangeOct162026.pdf
+- 2026-10-16T11:56:27+05:30 TECHM general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_16102026115558_Signed_SEIntimation_NewspaperAd_LossofShareCertificates.pdf
+- 2026-10-16T12:05:33+05:30 BSE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BSE1_16102026120419_NSEintimation.pdf
+- 2026-10-16T12:55:38+05:30 EICHERMOT newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/EICHERMOT_16102026125516_Special_window_intimationoctober162026signed.pdf
+- 2026-10-16T14:11:22+05:30 TECHM newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TECHM_16102026141113_SEintimationnewpaperadvFR_Q2FY27_s.pdf
+- 2026-10-16T14:24:20+05:30 APOLLOHOSP general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/APOLLOHOSP_16102026142358_SE_Investors_Meetings.pdf
+- 2026-10-16T15:22:12+05:30 M&M newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Deepak_16102026152139_SE_INTIMATION_LOST_OF_SHARE_CERTIFICATE_2026_-_OCT_.pdf
+- 2026-10-16T15:45:27+05:30 MAXHEALTH regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/MAXHEALTH_16102026154317_SE_Intimation_ESG_Rating.pdf
+- 2026-10-16T16:06:42+05:30 BAJFINANCE analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_16102026160340_SE_Analyst_Meet.pdf
+- 2026-10-16T16:06:42+05:30 BAJFINANCE analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_16102026160355_SE_Analyst_Meet.pdf
+- 2026-10-16T16:29:00+05:30 TCS analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_16102026162737_SE16102026_signed.pdf
+- 2026-10-16T16:33:53+05:30 HINDALCO credit_rating (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HINDALCOIND_16102026163309_Reg30_ESG_Rating_signed.pdf
+- 2026-10-16T16:35:12+05:30 HDFCBANK regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK_16102026162906_SEintimatiomReg74_530Sep2025.pdf
+- 2026-10-16T17:02:37+05:30 POWERGRID general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/POWERGRID1_16102026170121_BSENSE_16102026.pdf
+- 2026-10-16T17:09:10+05:30 LT analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PAM_16102026170806_Intimation16102026.pdf
+- 2026-10-16T18:21:09+05:30 BAJAJFINSV general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/walimbelk_16102026182034_Provisonalnumberfinal.pdf
+- 2026-10-16T19:23:00+05:30 GRASIM regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/GRASIM_16102026192156_SEIntimationESGRating.pdf
+- 2026-10-16T20:58:26+05:30 RELIANCE newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/kavinavora_16102026205736_RILSELetter_16102026.pdf
+- 2026-10-17T11:00:15+05:30 JSWSTEEL acquisition (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/DivyaMascarenhas_17102026105940_JSWSLSEIntimationforOrdersanctioningPSLMergerOct2026.pdf
+- 2026-10-17T12:38:10+05:30 M&M general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AmitDodani_17102026123753_SE_Intimation_NDET_Dilution.pdf
+- 2026-10-17T12:52:57+05:30 AXISBANK results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_17102026125236_AxisBank_Q2FY27_results.pdf
+- 2026-10-17T13:07:20+05:30 AXISBANK press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_17102026130712_PressRelease_IR_PPT_Q2FY27Signed.pdf
+- 2026-10-17T13:11:15+05:30 AXISBANK presentation (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_17102026131104_PressRelease_IR_PPT_Q2FY27Signed.pdf
+- 2026-10-17T13:56:22+05:30 HDFCBANK results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026135520_OutcomeofBMResults_17oct2026.pdf
+- 2026-10-17T14:25:30+05:30 AXISBANK board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_17102026142522_SEIntimation_SMPSigned.pdf
+- 2026-10-17T15:15:29+05:30 HDFCBANK analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026151509_SE_Intimation_earningcall_presentation17oct2026.pdf
+- 2026-10-17T15:21:44+05:30 ICICIBANK results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICI2022_17102026152039_NSEBSE17102026.pdf
+- 2026-10-17T15:28:05+05:30 ICICIBANK board_outcome (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICI2022_17102026152608_NSEBSE17102026.pdf
+- 2026-10-17T16:14:18+05:30 HDFCBANK regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026161248_Stockexchangeintimation_LV_KB.pdf
+- 2026-10-17T16:46:02+05:30 ICICIBANK presentation (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICI2022_17102026164525_BSENSE17102026.pdf
+- 2026-10-17T17:03:28+05:30 BAJAJFINSV acquisition (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/walimbelk_17102026170249_SEIntimationIncorporationofReinsurance17Oct2026.pdf
+- 2026-10-17T19:32:52+05:30 RELIANCE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PVIVINMA_17102026193113_RIL_SE_171026.pdf
+- 2026-10-17T20:35:19+05:30 ICICIBANK results (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ICICI2022_17102026202758_NSEBSE_17102026.pdf
+- 2026-10-17T22:09:24+05:30 HDFCBANK analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026220738_SEintimation-RECORDING-17oct2026.pdf
+- 2026-10-17T23:07:27+05:30 AXISBANK analyst_meet (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_17102026230706_EarningsCallRecordingSigned.pdf
+- 2026-10-18T12:25:39+05:30 JSWSTEEL regulatory (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/DivyaMascarenhas_18102026122524_SEIntimationJajangMinesHCOrdersOct162026.pdf
+- 2026-10-18T18:47:05+05:30 TRENT general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TRENT_18102026184315_Intimation_of_Resignation_of_NED.pdf
+- 2026-10-19T10:18:20+05:30 LT general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/PAM_19102026101805_PressRelease19102026.pdf
+- 2026-10-19T10:52:31+05:30 SHRIRAMFIN analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Mathew_19102026105216_BSENSE_ConCall_19102026.pdf
+- 2026-10-19T11:00:59+05:30 TRENT newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TRENT_19102026105951_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf
+- 2026-10-19T11:30:07+05:30 TCS general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TCS_CORPCS_19102026112258_PR_19Oct26_signed.pdf
+- 2026-10-19T13:45:47+05:30 ULTRACEMCO results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026134508_Outcome_of_BM_-_Financial_Results.pdf
+- 2026-10-19T13:48:04+05:30 ULTRACEMCO press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026134753_Outcome_of_BM_-_Financial_Results.pdf
+- 2026-10-19T13:50:27+05:30 ULTRACEMCO general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026135017_SE_Intimation_Change_in_board_composition.pdf
+- 2026-10-19T13:52:33+05:30 ULTRACEMCO board_outcome (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026135143_SE_Intimation_Change_in_board_composition.pdf
+- 2026-10-19T13:53:48+05:30 ULTRACEMCO board_outcome (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026135333_Outcome_of_BM_-_Corporate_Guarantee.pdf
+- 2026-10-19T13:54:56+05:30 ULTRACEMCO general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026135435_Outcome_of_BM_-_Corporate_Guarantee.pdf
+- 2026-10-19T13:56:39+05:30 ULTRACEMCO general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026135628_SE_Intimation_Change_in_board_composition.pdf
+- 2026-10-19T14:08:28+05:30 ULTRACEMCO press_release (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026140819_Outcome_of_BM_-_Financial_Results.pdf
+- 2026-10-19T14:10:01+05:30 ULTRACEMCO presentation (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026140953_SEinvestorpresentation.pdf
+- 2026-10-19T14:11:53+05:30 ULTRACEMCO general_update (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026141143_Outcome_of_BM_-_Corporate_Guarantee.pdf
+- 2026-10-19T15:34:02+05:30 INFY general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Infosys_19102026153335_PR_19102026_2.pdf
+- 2026-10-19T15:40:54+05:30 INFY general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/Infosys_19102026154028_PR_19102026.pdf
+- 2026-10-19T16:07:59+05:30 ULTRACEMCO board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO_ROID_100832_KMP_Doc.zip
+- 2026-10-19T16:11:44+05:30 TITAN general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TITAN_19102026161128_SECPRedemption16102026.pdf
+- 2026-10-19T16:14:32+05:30 ULTRACEMCO board_change (duplicate, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO_ROID_100834_KMP_Doc.zip
+- 2026-10-19T16:19:47+05:30 NTPC general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/NTPC_19102026161940_20261019_STEX_APPOINTMENTOFGOINOMINEE.pdf
+- 2026-10-19T16:22:58+05:30 BAJAJFINSV analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/walimbelk_19102026162219_Intimation.pdf
+- 2026-10-19T16:52:48+05:30 AXISBANK newspaper (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/AXISBANK1_19102026165204_Newspaper_PublicationSigned.pdf
+- 2026-10-19T17:20:38+05:30 BAJFINANCE results (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026172017_BMOutcome_19102026.pdf
+- 2026-10-19T17:25:08+05:30 TRENT board_change (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/TRENT_ROID_100856_KMP_Doc.zip
+- 2026-10-19T17:26:39+05:30 BAJFINANCE presentation (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026172612_SEIntimation_InvestorPPT_19102026.pdf
+- 2026-10-19T17:38:09+05:30 ULTRACEMCO general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO_19102026173746_MPM19102026.pdf
+- 2026-10-19T17:57:20+05:30 BAJFINANCE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026175648_Change_in_SMT_Prashant_Verma_CISO_signed.pdf
+- 2026-10-19T17:57:20+05:30 BAJFINANCE general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026175355_Issue_of_Securities_19102026.pdf
+- 2026-10-19T18:27:30+05:30 ULTRACEMCO analyst_meet (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_19102026182721_Covering_Letter_-_Earnings_call_-_audio.pdf
+- 2026-10-19T18:38:20+05:30 ULTRACEMCO general_update (primary, exchange_filing) https://nsearchives.nseindia.com/corporate/ULTRACEMCO_19102026183754_SEGrant19102026.pdf
+
+## Candidates
+
+- LT baseline-event-v1 NO_TRADE score 49.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- LT ai-assisted-v1 NO_TRADE score 49.3: ai_unavailable
+- SHRIRAMFIN baseline-event-v1 NO_TRADE score 37.05: materiality_ratio_unavailable, financials_not_point_in_time, frequent_gaps, regime_weak_down
+- SHRIRAMFIN ai-assisted-v1 NO_TRADE score 37.05: ai_unavailable
+- TRENT baseline-event-v1 NO_TRADE score 52.05: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- TRENT ai-assisted-v1 NO_TRADE score 52.05: ai_unavailable
+- TCS baseline-event-v1 NO_TRADE score 50.3: materiality_ratio_unavailable, financials_not_point_in_time, extended_above_dma20, frequent_gaps, regime_weak_down
+- TCS ai-assisted-v1 NO_TRADE score 50.3: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 56.8: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 56.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.8: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.3: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 50.8: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 50.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.3: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.3: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.8: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 45.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 45.3: ai_unavailable
+- INFY baseline-event-v1 NO_TRADE score 50.3: materiality_ratio_unavailable, financials_not_point_in_time, extended_above_dma20, frequent_gaps, regime_weak_down
+- INFY ai-assisted-v1 NO_TRADE score 50.3: ai_unavailable
+- INFY baseline-event-v1 NO_TRADE score 50.3: materiality_ratio_unavailable, financials_not_point_in_time, extended_above_dma20, frequent_gaps, regime_weak_down
+- INFY ai-assisted-v1 NO_TRADE score 50.3: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 48.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 48.3: ai_unavailable
+- TITAN baseline-event-v1 NO_TRADE score 39.05: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- TITAN ai-assisted-v1 NO_TRADE score 39.05: ai_unavailable
+- NTPC baseline-event-v1 NO_TRADE score 39.05: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- NTPC ai-assisted-v1 NO_TRADE score 39.05: ai_unavailable
+- BAJAJFINSV baseline-event-v1 NO_TRADE score 38.55: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- BAJAJFINSV ai-assisted-v1 NO_TRADE score 38.55: ai_unavailable
+- AXISBANK baseline-event-v1 NO_TRADE score 52.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- AXISBANK ai-assisted-v1 NO_TRADE score 52.3: ai_unavailable
+- BAJFINANCE baseline-event-v1 NO_TRADE score 55.3: materiality_ratio_unavailable, financials_not_point_in_time, frequent_gaps, regime_weak_down
+- BAJFINANCE ai-assisted-v1 NO_TRADE score 55.3: ai_unavailable
+- TRENT baseline-event-v1 NO_TRADE score 58.05: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- TRENT ai-assisted-v1 NO_TRADE score 58.05: ai_unavailable
+- BAJFINANCE baseline-event-v1 NO_TRADE score 43.8: materiality_ratio_unavailable, financials_not_point_in_time, frequent_gaps, regime_weak_down
+- BAJFINANCE ai-assisted-v1 NO_TRADE score 43.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.3: ai_unavailable
+- BAJFINANCE baseline-event-v1 NO_TRADE score 42.8: materiality_ratio_unavailable, financials_not_point_in_time, frequent_gaps, regime_weak_down
+- BAJFINANCE ai-assisted-v1 NO_TRADE score 42.8: ai_unavailable
+- BAJFINANCE baseline-event-v1 NO_TRADE score 42.8: materiality_ratio_unavailable, financials_not_point_in_time, frequent_gaps, regime_weak_down
+- BAJFINANCE ai-assisted-v1 NO_TRADE score 42.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 43.8: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 43.8: ai_unavailable
+- ULTRACEMCO baseline-event-v1 NO_TRADE score 44.3: materiality_ratio_unavailable, financials_not_point_in_time, regime_weak_down
+- ULTRACEMCO ai-assisted-v1 NO_TRADE score 44.3: ai_unavailable
+
+## Orders and fills
+
+No orders.
+
+## Book
+
+- Initial capital: 500.0
+- Equity: 500.0
+- Cash: 500.0
+- Cost drag / initial capital: 0.0
+- Unaffordable signals: 0
+- Realised PnL (ledger): 0
+- Costs (ledger): 0
+- Open positions: []
+
+## Risk
+
+- Config digest: 088b81edcff03bb0
+- Kill switch: False
+- Rejections: [{'symbol': 'LT', 'reason': 'duplicate_event', 'fingerprint': '1a12f51d7d0903d09c7e09f4'}, {'symbol': 'ICICIBANK', 'reason': 'duplicate_event', 'fingerprint': '0e0494073ffb3c5b13cde0e6'}, {'symbol': 'ICICIBANK', 'reason': 'duplicate_event', 'fingerprint': '3d4498db6e63dfd0cde6a994'}, {'symbol': 'MAXHEALTH', 'reason': 'duplicate_event', 'fingerprint': '3b75e139a44da7bdfc5c442e'}, {'symbol': 'M&M', 'reason': 'duplicate_event', 'fingerprint': '847deded674eb70a7fc410e2'}, {'symbol': 'TCS', 'reason': 'duplicate_event', 'fingerprint': '460aa8965d24e937e7ef5692'}, {'symbol': 'TCS', 'reason': 'duplicate_event', 'fingerprint': '460aa8965d24e937e7ef5692'}, {'symbol': 'NTPC', 'reason': 'duplicate_event', 'fingerprint': 'a640a1d42659abebda229a7c'}, {'symbol': 'POWERGRID', 'reason': 'duplicate_event', 'fingerprint': 'e0b856e72f52b578ad9dc116'}, {'symbol': 'POWERGRID', 'reason': 'duplicate_event', 'fingerprint': 'e49a88d5daa12c1eed185fa4'}, {'symbol': 'HCLTECH', 'reason': 'duplicate_event', 'fingerprint': '13caf0768e5424afc3387f4d'}, {'symbol': 'ICICIBANK', 'reason': 'duplicate_event', 'fingerprint': 'd04f4ecf11c7135142c34950'}, {'symbol': 'M&M', 'reason': 'duplicate_event', 'fingerprint': '847deded674eb70a7fc410e2'}, {'symbol': 'AXISBANK', 'reason': 'duplicate_event', 'fingerprint': '30c90e93283ac0d3f0d17a38'}, {'symbol': 'TCS', 'reason': 'duplicate_event', 'fingerprint': '9afbb0f9b1f8372aa5eb5925'}, {'symbol': 'DRREDDY', 'reason': 'duplicate_event', 'fingerprint': 'd9a6f943a4abb50d8c9d7565'}, {'symbol': 'ICICIBANK', 'reason': 'duplicate_event', 'fingerprint': '5f1d35b6fc96846dc93b0def'}, {'symbol': 'HDFCLIFE', 'reason': 'duplicate_event', 'fingerprint': '0665b6db751c02bb9af5c28f'}, {'symbol': 'BAJFINANCE', 'reason': 'duplicate_event', 'fingerprint': '872bc9897e3a05c2024196e5'}, {'symbol': 'BAJFINANCE', 'reason': 'duplicate_event', 'fingerprint': '872bc9897e3a05c2024196e5'}, {'symbol': 'TCS', 'reason': 'duplicate_event', 'fingerprint': '293a8a00a87cb0282ad537b5'}, {'symbol': 'HDFCBANK', 'reason': 'duplicate_event', 'fingerprint': 'b8296d9b4b86c70d329f6e12'}, {'symbol': 'ICICIBANK', 'reason': 'duplicate_event', 'fingerprint': '822bd9ef8d4ece20d86993ef'}, {'symbol': 'HDFCBANK', 'reason': 'duplicate_event', 'fingerprint': 'f7a51b5797f4f74fc7b8100c'}, {'symbol': 'AXISBANK', 'reason': 'duplicate_event', 'fingerprint': '7868e32ab02b95af4340ca0a'}, {'symbol': 'LT', 'state': 'NO_TRADE', 'score': 49.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'SHRIRAMFIN', 'state': 'NO_TRADE', 'score': 37.05, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'TRENT', 'state': 'NO_TRADE', 'score': 52.05, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'TCS', 'state': 'NO_TRADE', 'score': 50.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'extended_above_dma20', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 56.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 50.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'reason': 'duplicate_event', 'fingerprint': 'f4c1aa066909353e8be332ac'}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 45.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'reason': 'duplicate_event', 'fingerprint': 'b5f6f7d7668e454cea25031c'}, {'symbol': 'INFY', 'state': 'NO_TRADE', 'score': 50.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'extended_above_dma20', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'INFY', 'state': 'NO_TRADE', 'score': 50.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'extended_above_dma20', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 48.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'TITAN', 'state': 'NO_TRADE', 'score': 39.05, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'reason': 'duplicate_event', 'fingerprint': '82dd257489ac960ac0a0d0bb'}, {'symbol': 'NTPC', 'state': 'NO_TRADE', 'score': 39.05, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'BAJAJFINSV', 'state': 'NO_TRADE', 'score': 38.55, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'AXISBANK', 'state': 'NO_TRADE', 'score': 52.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'BAJFINANCE', 'state': 'NO_TRADE', 'score': 55.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'TRENT', 'state': 'NO_TRADE', 'score': 58.05, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'BAJFINANCE', 'state': 'NO_TRADE', 'score': 43.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'BAJFINANCE', 'state': 'NO_TRADE', 'score': 42.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'BAJFINANCE', 'state': 'NO_TRADE', 'score': 42.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'frequent_gaps', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 43.8, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}, {'symbol': 'ULTRACEMCO', 'state': 'NO_TRADE', 'score': 44.3, 'reasons': ['materiality_ratio_unavailable', 'financials_not_point_in_time', 'regime_weak_down']}]
+
+## AI
+
+- Provider: disabled
+- Calls: 27
+- Accepted: 0
+- Cost USD this run: 0.0
+- Month-to-date cost USD: 0.0
+- AI versus baseline: Baseline quant-and-event orders are independent of the model. AI-assisted entries stay blocked while the provider is disabled, stubbed, or over budget. A live model may veto a baseline candidate. It cannot create one or set quantity.
+
+## Failures
+
+None recorded.
