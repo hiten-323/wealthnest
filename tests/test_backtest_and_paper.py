@@ -183,19 +183,35 @@ def test_dashboard_empty_and_kill_switch(tmp_path):
         trading_mode="paper",
         live_trading_enabled=False,
         operator_authorisation="secret",
+        dashboard_username="operator",
+        dashboard_password="desk-password",
     )
     client = TestClient(create_app(settings))
-    health = client.get("/health")
+    auth = ("operator", "desk-password")
+    assert client.get("/health").status_code == 401
+    health = client.get("/health", auth=auth)
     assert health.status_code == 200
     assert health.json()["execution"] == "paper_simulated"
-    page = client.get("/")
+    page = client.get("/", auth=auth)
     assert page.status_code == 200
     assert "No session has been recorded" in page.text
-    scanner = client.get("/scanner")
+    scanner = client.get("/scanner", auth=auth)
     assert "No signals yet" in scanner.text
-    stopped = client.post("/kill-switch", data={"confirm": "stop"}, follow_redirects=False)
+    csrf = client.cookies.get("setu_csrf")
+    assert csrf
+    stopped = client.post(
+        "/kill-switch",
+        data={"confirm": "stop", "csrf_token": csrf},
+        auth=auth,
+        follow_redirects=False,
+    )
     assert stopped.status_code == 303
-    assert client.get("/health").json()["kill_switch"] is True
-    released = client.post("/kill-switch/release", data={"token": "secret"}, follow_redirects=True)
+    assert client.get("/health", auth=auth).json()["kill_switch"] is True
+    released = client.post(
+        "/kill-switch/release",
+        data={"token": "secret", "csrf_token": csrf},
+        auth=auth,
+        follow_redirects=True,
+    )
     assert released.status_code == 200
-    assert client.get("/health").json()["kill_switch"] is False
+    assert client.get("/health", auth=auth).json()["kill_switch"] is False

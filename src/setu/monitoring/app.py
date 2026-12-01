@@ -1,7 +1,11 @@
 from __future__ import annotations
 
+import base64
 import json
+import re
+import secrets
 from pathlib import Path
+from urllib.parse import parse_qs
 
 from fastapi import FastAPI, Form, Request
 from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
@@ -26,6 +30,162 @@ from setu.timeutil import now_ist
 
 
 _FALLBACK_CARD: dict | None = None
+CSRF_COOKIE = "setu_csrf"
+_CSRF_RE = re.compile(r"^[A-Za-z0-9_-]{16,128}$")
+_UNSAFE_METHODS = frozenset({"POST", "PUT", "PATCH", "DELETE"})
+_ACTOR_MAX = 32
+
+
+def _eq(presented: str, expected: str) -> bool:
+    """Constant-time compare. Empty expected values never match."""
+    if not presented or not expected:
+        return False
+    presented_b = presented.encode()
+    expected_b = expected.encode()
+    if len(presented_b) != len(expected_b):
+        secrets.compare_digest(expected_b, expected_b)
+        return False
+    return secrets.compare_digest(presented_b, expected_b)
+
+
+def _configured(settings: Settings) -> tuple[bool, bool]:
+    basic = bool(settings.dashboard_username.strip()) and bool(settings.dashboard_password.strip())
+    token = bool(settings.dashboard_token.strip())
+    return basic, token
+
+
+def _secret_values(settings: Settings) -> set[str]:
+    values = {
+        settings.dashboard_password.strip(),
+        settings.dashboard_token.strip(),
+        settings.operator_authorisation.strip(),
+        settings.telegram_bot_token.strip(),
+        settings.xai_api_key().strip(),
+    }
+    return {value for value in values if value}
+
+
+def _redact(value: str, secret_values: set[str]) -> str:
+    if value in secret_values:
+        return "redacted"
+    redacted = value
+    for secret in secret_values:
+        if len(secret) >= 8 and secret in redacted:
+            redacted = redacted.replace(secret, "redacted")
+    return redacted
+
+
+def _basic_actor(settings: Settings) -> str:
+    username = settings.dashboard_username.strip()
+    secret_values = _secret_values(settings)
+    if username and username not in secret_values:
+        return username[:_ACTOR_MAX]
+    return "operator"
+
+
+def _token_actor(settings: Settings) -> str:
+    label = settings.dashboard_actor.strip()
+    secret_values = _secret_values(settings)
+    if label and label not in secret_values and not any(len(secret) >= 8 and secret in label for secret in secret_values):
+        return label[:_ACTOR_MAX]
+    return "token-operator"
+
+
+def _authenticate(request: Request, settings: Settings) -> str | None:
+    """Return a non-secret actor id, or None when the request is not authenticated.
+
+    Missing dashboard configuration fails closed. No default password or token is accepted.
+    """
+    basic_ok, token_ok = _configured(settings)
+    if not basic_ok and not token_ok:
+        return None
+    header = request.headers.get("authorization", "")
+    scheme, _, rest = header.partition(" ")
+    scheme = scheme.lower()
+    rest = rest.strip()
+    if token_ok and scheme == "bearer":
+        if _eq(rest, settings.dashboard_token.strip()):
+            return _token_actor(settings)
+        return None
+    if basic_ok and scheme == "basic":
+        try:
+            decoded = base64.b64decode(rest, validate=True).decode("utf-8")
+        except (ValueError, UnicodeDecodeError):
+            return None
+        username, sep, password = decoded.partition(":")
+        if not sep:
+            return None
+        if _eq(username, settings.dashboard_username.strip()) and _eq(password, settings.dashboard_password.strip()):
+            return _basic_actor(settings)
+        return None
+    return None
+
+
+def _denial_outcome(request: Request, settings: Settings) -> str:
+    basic_ok, token_ok = _configured(settings)
+    if not basic_ok and not token_ok:
+        return "denied_unconfigured"
+    if not request.headers.get("authorization", "").strip():
+        return "denied_unauthenticated"
+    return "denied_credentials"
+
+
+def _csrf_supplied(request: Request, body: bytes) -> str:
+    supplied = request.headers.get("x-csrf-token", "").strip()
+    if supplied:
+        return supplied
+    content_type = request.headers.get("content-type", "")
+    if "application/x-www-form-urlencoded" not in content_type:
+        return ""
+    parsed = parse_qs(body.decode("utf-8", errors="ignore"), keep_blank_values=True)
+    values = parsed.get("csrf_token") or []
+    return values[0] if values else ""
+
+
+def _csrf_ok(request: Request, body: bytes) -> bool:
+    expected = request.cookies.get(CSRF_COOKIE, "")
+    supplied = _csrf_supplied(request, body)
+    if not _CSRF_RE.fullmatch(expected) or not _CSRF_RE.fullmatch(supplied):
+        return False
+    return _eq(supplied, expected)
+
+
+def _issue_csrf(request: Request) -> str:
+    current = request.cookies.get(CSRF_COOKIE, "")
+    if _CSRF_RE.fullmatch(current):
+        request.state.csrf_set_cookie = False
+        return current
+    request.state.csrf_set_cookie = True
+    return secrets.token_urlsafe(32)
+
+
+def _audit(factory, settings: Settings, *, route: str, outcome: str, actor: str) -> None:
+    """Write one operator audit row. The body, headers, and raw secrets are not stored."""
+    secret_values = _secret_values(settings)
+    safe_actor = _redact(actor, secret_values)[:_ACTOR_MAX] or "anonymous"
+    if safe_actor in secret_values:
+        safe_actor = "operator"
+    safe_route = _redact(route, secret_values)[:256]
+    safe_outcome = _redact(outcome, secret_values)[:64]
+    detail = {
+        "timestamp": now_ist().isoformat(),
+        "route": safe_route,
+        "outcome": safe_outcome,
+        "actor": safe_actor,
+    }
+    session = factory()
+    try:
+        session.add(AuditLog(action="operator_action", actor=safe_actor, detail=detail))
+        session.commit()
+    except Exception:
+        session.rollback()
+        raise
+    finally:
+        session.close()
+
+
+def _static_path(path: str) -> bool:
+    return path == "/static" or path.startswith("/static/")
 
 
 def _fallback_card() -> dict:
@@ -108,6 +268,50 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.state.settings = settings
     app.state.factory = factory
 
+    @app.middleware("http")
+    async def operator_guard(request: Request, call_next):
+        path = request.url.path
+        if _static_path(path):
+            return await call_next(request)
+        actor = _authenticate(request, settings)
+        if actor is None:
+            _audit(
+                factory,
+                settings,
+                route=path,
+                outcome=_denial_outcome(request, settings),
+                actor="anonymous",
+            )
+            return JSONResponse(
+                {"detail": "authentication required"},
+                status_code=401,
+                headers={"WWW-Authenticate": 'Basic realm="Setu"'},
+            )
+        request.state.actor = actor
+        request.state.csrf_token = _issue_csrf(request)
+        if request.method in _UNSAFE_METHODS:
+            body = await request.body()
+            if not _csrf_ok(request, body):
+                _audit(factory, settings, route=path, outcome="denied_csrf", actor=actor)
+                response = JSONResponse({"detail": "csrf validation failed"}, status_code=403)
+                if request.state.csrf_set_cookie:
+                    _set_csrf_cookie(response, request)
+                return response
+        try:
+            response = await call_next(request)
+        except Exception:
+            _audit(factory, settings, route=path, outcome="error", actor=actor)
+            raise
+        if request.state.csrf_set_cookie:
+            _set_csrf_cookie(response, request)
+        outcome = getattr(request.state, "audit_outcome", None)
+        if not outcome:
+            outcome = "view" if request.method == "GET" and response.status_code < 400 else (
+                "completed" if response.status_code < 400 else "rejected"
+            )
+        _audit(factory, settings, route=path, outcome=outcome, actor=actor)
+        return response
+
     def context(request: Request) -> dict:
         with factory() as session:
             signals = session.scalars(select(StrategySignal).order_by(StrategySignal.id.desc()).limit(80)).all()
@@ -143,6 +347,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             "paper_pilot": latest_pilot(),
             "active_book": "daily_cash_equity",
             "clock_phase": phase_for(now_ist()),
+            "csrf_token": getattr(request.state, "csrf_token", ""),
             "registry": [
                 {
                     "letter": spec.letter,
@@ -209,19 +414,35 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         return templates.TemplateResponse(request, "operations.html", payload)
 
     @app.post("/kill-switch")
-    def engage(confirm: str = Form("")):
+    def engage(request: Request, confirm: str = Form("")):
         if confirm != "stop":
+            request.state.audit_outcome = "rejected_confirm"
             return RedirectResponse("/operations?error=confirm", status_code=303)
         broker = PaperBroker(factory, settings.trading_mode, settings.live_trading_enabled, settings.cost_schedule())
         trigger_kill_switch(factory, broker)
+        request.state.audit_outcome = "engaged"
         return RedirectResponse("/operations", status_code=303)
 
     @app.post("/kill-switch/release")
-    def release(token: str = Form("")):
+    def release(request: Request, token: str = Form("")):
         try:
             release_kill_switch(factory, token, settings.operator_authorisation)
         except PermissionError:
+            request.state.audit_outcome = "rejected_token"
             return RedirectResponse("/operations?error=token", status_code=303)
+        request.state.audit_outcome = "released"
         return RedirectResponse("/operations", status_code=303)
 
     return app
+
+
+def _set_csrf_cookie(response, request: Request) -> None:
+    response.set_cookie(
+        key=CSRF_COOKIE,
+        value=request.state.csrf_token,
+        httponly=True,
+        samesite="strict",
+        secure=request.url.scheme == "https",
+        path="/",
+        max_age=12 * 60 * 60,
+    )

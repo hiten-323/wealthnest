@@ -288,15 +288,18 @@ def test_scheduler_runs_the_mf_job_once():
 
 
 def test_health_reports_mf_fields(tmp_path):
-    settings = _settings(tmp_path)
+    settings = _settings(tmp_path).model_copy(
+        update={"dashboard_username": "operator", "dashboard_password": "desk-password"}
+    )
     client = TestClient(create_app(settings))
-    payload = client.get("/health").json()
+    auth = ("operator", "desk-password")
+    payload = client.get("/health", auth=auth).json()
     assert payload["execution"] == "paper_simulated"
     assert payload["mf_strategy"] == "mf_nifty_trend"
     assert payload["mf"] is None
     assert payload["config_issues"] == []
     assert payload["live_trading_enabled"] is False
-    page = client.get("/")
+    page = client.get("/", auth=auth)
     assert "WealthNest direct plan" in page.text
     assert "No session has been recorded" in page.text
 

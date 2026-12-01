@@ -15,7 +15,7 @@ Re-checked the five FAIL rows on 22 October 2026. A row is PASS only where a tes
 | Costs inside the research metrics | PASS | `src/setu/strategy/costs.py`, used by the gate runs. |
 | No averaging down or martingale | PASS | `authorise` reason `averaging_down`. |
 | No live order from paper or from an open config gate | PASS | `src/setu/execution/live_gate.py`. Stubs raise `LiveBrokerNotWired`. |
-| Secrets stay out of code and logs | PASS | `.env.example` has empty values. Audit states `XAI_API_KEY` unset and does not print it. |
+| Secrets stay out of code and logs | PASS | `.env.example` has empty values. `docker-compose.yml` requires `POSTGRES_USER`, `POSTGRES_PASSWORD`, and `POSTGRES_DB` from the environment and does not contain a database password. Dashboard routes require `SETU_DASHBOARD_USERNAME` plus `SETU_DASHBOARD_PASSWORD`, or `SETU_DASHBOARD_TOKEN`, and reject every request when those are unset (`tests/test_monitoring_auth.py`). Operator audit rows record the timestamp, route, outcome, and a non-secret actor label. Audit states `XAI_API_KEY` unset and does not print it. |
 | Lost submit is looked up before a replacement | PASS | `tests/test_execution.py` timeout case. |
 | Environment audit written | PASS | `artifacts/ENVIRONMENT_AUDIT.md`. |
 | Official regulatory note with URLs and dates | PASS | `artifacts/REGULATORY_RESEARCH.md`, retrieved 22 October 2026. |
@@ -58,7 +58,7 @@ Re-checked the five FAIL rows on 22 October 2026. A row is PASS only where a tes
 | Paper entry within one tick of the backtest drag | PASS | The paper fill uses the same `execution_drag_rate` and then the tick. On an open of 100 the absolute gap is at most one tick, 0.05. `tests/test_spec_v2.py::test_paper_entry_is_within_one_tick_of_the_backtest_drag`. No enabled stock book exists to compare as a return series. |
 | Cycle phase walk across a trading week | PASS | On 19, 21, 22, and 23 October 2026, 08:00 / 11:00 / 16:00 IST are `pre_market` / `intraday` / `post_close`. 20 October is Dussehra and was not used as a session. `run_phase` sends 0 orders. `tests/test_spec_v2.py::test_cycle_phase_walks_a_trading_week`. This is a phase walk, not a return walk-forward. |
 | Full SEBI text re-checked by counsel | NOT TESTED | `artifacts/REGULATORY_RESEARCH.md` is an engineering reading. No counsel reviewed it. |
-| Production deploy on a VPS | BLOCKED | No host was provisioned. This run spent no money and did not deploy. |
+| Production deploy on a VPS | BLOCKED | No host was provisioned. This run spent no money and did not deploy. Local compose binds the app to `127.0.0.1` and does not publish Postgres. That is not a live host. |
 
 ## Standing paper book
 

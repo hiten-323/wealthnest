@@ -168,7 +168,7 @@ Add `--schedule` to run the WealthNest paper book at 16:10 Asia/Kolkata on weekd
 docker compose up --build
 ```
 
-The app listens on port 43123, uses Postgres, and starts the weekday 16:10 paper job. `SETU_LIVE_TRADING_ENABLED` is forced off in the compose file. The database password in that file is a local default. Real secrets stay in the environment. Copy `.env.example` to `.env` only when you want those variables in a local shell. Run `docker compose run --rm app setu backtest` for a backtest inside the image. Yahoo, AMFI, and NSE have to be reachable from that host.
+The app is published on the host at `127.0.0.1:43123` only. Postgres stays on the Compose network and is not published on the host. The weekday 16:10 paper job still starts. `SETU_LIVE_TRADING_ENABLED` is forced off in the compose file. Copy `.env.example` to `.env` and fill `POSTGRES_USER`, `POSTGRES_PASSWORD`, and `POSTGRES_DB` before `docker compose up`. Dashboard credentials are the same kind of blank placeholder. That file is not committed. Run `docker compose run --rm app setu backtest` for a backtest inside the image. Yahoo, AMFI, and NSE have to be reachable from that host.
 
 ## Layout
 
@@ -194,7 +194,7 @@ Tables: `companies`, `instruments`, `market_bars`, `corporate_events`, `news_ite
 - Quantity is `floor(equity * risk% / max(entry - stop, prior down gap))`, then cut by cash, deployment, sector, company, notional, turnover, and 2% of average daily traded value. Zero means reject. A share priced above the cash balance is unaffordable.
 - A filing after the 15:30 close, or during the session, is not filled in that session. The daily book trades the next open. A filing at or before 09:15 can trade that open.
 - After-close information on 19 October 2026 is not tradable on 20 October 2026, because that day is Dussehra (NSE/CMTR/71775).
-- The kill switch cancels pending entries, blocks new entries, keeps positions, and writes the audit row. Releasing it needs `SETU_OPERATOR_AUTHORISATION`.
+- The kill switch cancels pending entries, blocks new entries, keeps positions, and writes the audit row. Desk routes require `SETU_DASHBOARD_USERNAME` and `SETU_DASHBOARD_PASSWORD`, or `SETU_DASHBOARD_TOKEN`. Releasing the switch needs `SETU_OPERATOR_AUTHORISATION`.
 - A submit that times out leaves the order `UNKNOWN`. A replacement is refused until lookup shows the first order is finished or rejected.
 - Live mode needs `SETU_TRADING_MODE=live`, `SETU_LIVE_TRADING_ENABLED=true`, a completed compliance checklist, and an operator token. Even then the Kite, Upstox, and Angel stubs raise and send nothing.
 
