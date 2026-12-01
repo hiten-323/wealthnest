@@ -1,0 +1,1483 @@
+{
+  "source": "https://www.nseindia.com/api/corporate-announcements",
+  "rows_labelled": 1329218,
+  "rows_failed": 0,
+  "priced_in_unknown": 1329218,
+  "by_year": {
+    "2016": 57360,
+    "2017": 66146,
+    "2018": 77182,
+    "2019": 94243,
+    "2020": 101474,
+    "2021": 117101,
+    "2022": 136895,
+    "2023": 161569,
+    "2024": 183265,
+    "2025": 175879,
+    "2026": 158104
+  },
+  "months": [
+    {
+      "file": "2016-01.jsonl",
+      "rows": 3556
+    },
+    {
+      "file": "2016-02.jsonl",
+      "rows": 5063
+    },
+    {
+      "file": "2016-03.jsonl",
+      "rows": 3406
+    },
+    {
+      "file": "2016-04.jsonl",
+      "rows": 6310
+    },
+    {
+      "file": "2016-05.jsonl",
+      "rows": 7423
+    },
+    {
+      "file": "2016-06.jsonl",
+      "rows": 3068
+    },
+    {
+      "file": "2016-07.jsonl",
+      "rows": 4301
+    },
+    {
+      "file": "2016-08.jsonl",
+      "rows": 6818
+    },
+    {
+      "file": "2016-09.jsonl",
+      "rows": 5379
+    },
+    {
+      "file": "2016-10.jsonl",
+      "rows": 3886
+    },
+    {
+      "file": "2016-11.jsonl",
+      "rows": 5129
+    },
+    {
+      "file": "2016-12.jsonl",
+      "rows": 3021
+    },
+    {
+      "file": "2017-01.jsonl",
+      "rows": 3569
+    },
+    {
+      "file": "2017-02.jsonl",
+      "rows": 5659
+    },
+    {
+      "file": "2017-03.jsonl",
+      "rows": 3893
+    },
+    {
+      "file": "2017-04.jsonl",
+      "rows": 6345
+    },
+    {
+      "file": "2017-05.jsonl",
+      "rows": 8349
+    },
+    {
+      "file": "2017-06.jsonl",
+      "rows": 3811
+    },
+    {
+      "file": "2017-07.jsonl",
+      "rows": 4673
+    },
+    {
+      "file": "2017-08.jsonl",
+      "rows": 8064
+    },
+    {
+      "file": "2017-09.jsonl",
+      "rows": 7222
+    },
+    {
+      "file": "2017-10.jsonl",
+      "rows": 3825
+    },
+    {
+      "file": "2017-11.jsonl",
+      "rows": 6708
+    },
+    {
+      "file": "2017-12.jsonl",
+      "rows": 4028
+    },
+    {
+      "file": "2018-01.jsonl",
+      "rows": 4510
+    },
+    {
+      "file": "2018-02.jsonl",
+      "rows": 6752
+    },
+    {
+      "file": "2018-03.jsonl",
+      "rows": 3875
+    },
+    {
+      "file": "2018-04.jsonl",
+      "rows": 6648
+    },
+    {
+      "file": "2018-05.jsonl",
+      "rows": 10318
+    },
+    {
+      "file": "2018-06.jsonl",
+      "rows": 5018
+    },
+    {
+      "file": "2018-07.jsonl",
+      "rows": 6399
+    },
+    {
+      "file": "2018-08.jsonl",
+      "rows": 10135
+    },
+    {
+      "file": "2018-09.jsonl",
+      "rows": 6578
+    },
+    {
+      "file": "2018-10.jsonl",
+      "rows": 5866
+    },
+    {
+      "file": "2018-11.jsonl",
+      "rows": 7450
+    },
+    {
+      "file": "2018-12.jsonl",
+      "rows": 3633
+    },
+    {
+      "file": "2019-01.jsonl",
+      "rows": 5286
+    },
+    {
+      "file": "2019-02.jsonl",
+      "rows": 8457
+    },
+    {
+      "file": "2019-03.jsonl",
+      "rows": 5233
+    },
+    {
+      "file": "2019-04.jsonl",
+      "rows": 8998
+    },
+    {
+      "file": "2019-05.jsonl",
+      "rows": 11065
+    },
+    {
+      "file": "2019-06.jsonl",
+      "rows": 7098
+    },
+    {
+      "file": "2019-07.jsonl",
+      "rows": 7659
+    },
+    {
+      "file": "2019-08.jsonl",
+      "rows": 10615
+    },
+    {
+      "file": "2019-09.jsonl",
+      "rows": 8021
+    },
+    {
+      "file": "2019-10.jsonl",
+      "rows": 6578
+    },
+    {
+      "file": "2019-11.jsonl",
+      "rows": 9120
+    },
+    {
+      "file": "2019-12.jsonl",
+      "rows": 6113
+    },
+    {
+      "file": "2020-01.jsonl",
+      "rows": 6415
+    },
+    {
+      "file": "2020-02.jsonl",
+      "rows": 8558
+    },
+    {
+      "file": "2020-03.jsonl",
+      "rows": 6587
+    },
+    {
+      "file": "2020-04.jsonl",
+      "rows": 4343
+    },
+    {
+      "file": "2020-05.jsonl",
+      "rows": 6139
+    },
+    {
+      "file": "2020-06.jsonl",
+      "rows": 11342
+    },
+    {
+      "file": "2020-07.jsonl",
+      "rows": 10500
+    },
+    {
+      "file": "2020-08.jsonl",
+      "rows": 10671
+    },
+    {
+      "file": "2020-09.jsonl",
+      "rows": 11355
+    },
+    {
+      "file": "2020-10.jsonl",
+      "rows": 7956
+    },
+    {
+      "file": "2020-11.jsonl",
+      "rows": 10068
+    },
+    {
+      "file": "2020-12.jsonl",
+      "rows": 7540
+    },
+    {
+      "file": "2021-01.jsonl",
+      "rows": 7414
+    },
+    {
+      "file": "2021-02.jsonl",
+      "rows": 9687
+    },
+    {
+      "file": "2021-03.jsonl",
+      "rows": 7388
+    },
+    {
+      "file": "2021-04.jsonl",
+      "rows": 9907
+    },
+    {
+      "file": "2021-05.jsonl",
+      "rows": 7704
+    },
+    {
+      "file": "2021-06.jsonl",
+      "rows": 11558
+    },
+    {
+      "file": "2021-07.jsonl",
+      "rows": 11131
+    },
+    {
+      "file": "2021-08.jsonl",
+      "rows": 13043
+    },
+    {
+      "file": "2021-09.jsonl",
+      "rows": 11402
+    },
+    {
+      "file": "2021-10.jsonl",
+      "rows": 9625
+    },
+    {
+      "file": "2021-11.jsonl",
+      "rows": 10324
+    },
+    {
+      "file": "2021-12.jsonl",
+      "rows": 7918
+    },
+    {
+      "file": "2022-01.jsonl",
+      "rows": 8312
+    },
+    {
+      "file": "2022-02.jsonl",
+      "rows": 10906
+    },
+    {
+      "file": "2022-03.jsonl",
+      "rows": 8395
+    },
+    {
+      "file": "2022-04.jsonl",
+      "rows": 11508
+    },
+    {
+      "file": "2022-05.jsonl",
+      "rows": 15738
+    },
+    {
+      "file": "2022-06.jsonl",
+      "rows": 11421
+    },
+    {
+      "file": "2022-07.jsonl",
+      "rows": 11031
+    },
+    {
+      "file": "2022-08.jsonl",
+      "rows": 14578
+    },
+    {
+      "file": "2022-09.jsonl",
+      "rows": 13267
+    },
+    {
+      "file": "2022-10.jsonl",
+      "rows": 8893
+    },
+    {
+      "file": "2022-11.jsonl",
+      "rows": 14142
+    },
+    {
+      "file": "2022-12.jsonl",
+      "rows": 8704
+    },
+    {
+      "file": "2023-01.jsonl",
+      "rows": 10099
+    },
+    {
+      "file": "2023-02.jsonl",
+      "rows": 13478
+    },
+    {
+      "file": "2023-03.jsonl",
+      "rows": 9340
+    },
+    {
+      "file": "2023-04.jsonl",
+      "rows": 10178
+    },
+    {
+      "file": "2023-05.jsonl",
+      "rows": 21409
+    },
+    {
+      "file": "2023-06.jsonl",
+      "rows": 11860
+    },
+    {
+      "file": "2023-07.jsonl",
+      "rows": 14508
+    },
+    {
+      "file": "2023-08.jsonl",
+      "rows": 17762
+    },
+    {
+      "file": "2023-09.jsonl",
+      "rows": 15065
+    },
+    {
+      "file": "2023-10.jsonl",
+      "rows": 12147
+    },
+    {
+      "file": "2023-11.jsonl",
+      "rows": 15412
+    },
+    {
+      "file": "2023-12.jsonl",
+      "rows": 10311
+    },
+    {
+      "file": "2024-01.jsonl",
+      "rows": 12751
+    },
+    {
+      "file": "2024-02.jsonl",
+      "rows": 16508
+    },
+    {
+      "file": "2024-03.jsonl",
+      "rows": 11913
+    },
+    {
+      "file": "2024-04.jsonl",
+      "rows": 13191
+    },
+    {
+      "file": "2024-05.jsonl",
+      "rows": 22100
+    },
+    {
+      "file": "2024-06.jsonl",
+      "rows": 11966
+    },
+    {
+      "file": "2024-07.jsonl",
+      "rows": 16377
+    },
+    {
+      "file": "2024-08.jsonl",
+      "rows": 21780
+    },
+    {
+      "file": "2024-09.jsonl",
+      "rows": 16092
+    },
+    {
+      "file": "2024-10.jsonl",
+      "rows": 14418
+    },
+    {
+      "file": "2024-11.jsonl",
+      "rows": 15894
+    },
+    {
+      "file": "2024-12.jsonl",
+      "rows": 10275
+    },
+    {
+      "file": "2025-01.jsonl",
+      "rows": 13492
+    },
+    {
+      "file": "2025-02.jsonl",
+      "rows": 16939
+    },
+    {
+      "file": "2025-03.jsonl",
+      "rows": 10692
+    },
+    {
+      "file": "2025-04.jsonl",
+      "rows": 11100
+    },
+    {
+      "file": "2025-05.jsonl",
+      "rows": 20138
+    },
+    {
+      "file": "2025-06.jsonl",
+      "rows": 12311
+    },
+    {
+      "file": "2025-07.jsonl",
+      "rows": 16205
+    },
+    {
+      "file": "2025-08.jsonl",
+      "rows": 20392
+    },
+    {
+      "file": "2025-09.jsonl",
+      "rows": 16307
+    },
+    {
+      "file": "2025-10.jsonl",
+      "rows": 11389
+    },
+    {
+      "file": "2025-11.jsonl",
+      "rows": 16568
+    },
+    {
+      "file": "2025-12.jsonl",
+      "rows": 10346
+    },
+    {
+      "file": "2026-01.jsonl",
+      "rows": 12708
+    },
+    {
+      "file": "2026-02.jsonl",
+      "rows": 16384
+    },
+    {
+      "file": "2026-03.jsonl",
+      "rows": 11047
+    },
+    {
+      "file": "2026-04.jsonl",
+      "rows": 12520
+    },
+    {
+      "file": "2026-05.jsonl",
+      "rows": 20742
+    },
+    {
+      "file": "2026-06.jsonl",
+      "rows": 14569
+    },
+    {
+      "file": "2026-07.jsonl",
+      "rows": 16964
+    },
+    {
+      "file": "2026-08.jsonl",
+      "rows": 21030
+    },
+    {
+      "file": "2026-09.jsonl",
+      "rows": 17132
+    },
+    {
+      "file": "2026-10.jsonl",
+      "rows": 14042
+    },
+    {
+      "file": "2026-11.jsonl",
+      "rows": 966
+    }
+  ],
+  "sample": [
+    {
+      "what": "GODFRYPHLP Financial Result Updates",
+      "when_first_public": "2016-01-31 14:17:09",
+      "data_label": "FACT"
+    },
+    {
+      "what": "BALAMINES Meeting Updates",
+      "when_first_public": "2016-01-30 18:47:00",
+      "data_label": "FACT"
+    },
+    {
+      "what": "HAVELLS Trading Window",
+      "when_first_public": "2016-01-30 18:45:00",
+      "data_label": "FACT"
+    }
+  ],
+  "data_label": "FACT",
+  "month_results": [
+    {
+      "year": 2016,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 3556,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 5063,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 3406,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 6310,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 7423,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 3068,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 4301,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 6818,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 5379,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 3886,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 5129,
+      "error": ""
+    },
+    {
+      "year": 2016,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 3021,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 3569,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 5659,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 3893,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 6345,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 8349,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 3811,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 4673,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 8064,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 7222,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 3825,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 6708,
+      "error": ""
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 4028,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 4510,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 6752,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 3875,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 6648,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 10318,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 5018,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 6399,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 10135,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 6578,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 5866,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 7450,
+      "error": ""
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 3633,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 5286,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 8457,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 5233,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 8998,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 11065,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 7098,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 7659,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 10615,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 8021,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 6578,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 9120,
+      "error": ""
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 6113,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 6415,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 8558,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 6587,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 4343,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 6139,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 11342,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 10500,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 10671,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 11355,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 7956,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 10068,
+      "error": ""
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 7540,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 7414,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 9687,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 7388,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 9907,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 7704,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 11558,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 11131,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 13043,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 11402,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 9625,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 10324,
+      "error": ""
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 7918,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 8312,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 10906,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 8395,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 11508,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 15738,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 11421,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 11031,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 14578,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 13267,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 8893,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 14142,
+      "error": ""
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 8704,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 10099,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 13478,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 9340,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 10178,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 21409,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 11860,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 14508,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 17762,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 15065,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 12147,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 15412,
+      "error": ""
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 10311,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 12751,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 16508,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 11913,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 13191,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 22100,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 11966,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 16377,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 21780,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 16092,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 14418,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 15894,
+      "error": ""
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 10275,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 13492,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 16939,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 10692,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 11100,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 20138,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 12311,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 16205,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 20392,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 16307,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 11389,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 16568,
+      "error": ""
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "status": "downloaded",
+      "rows": 10346,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "status": "downloaded",
+      "rows": 12708,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "status": "downloaded",
+      "rows": 16384,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "status": "downloaded",
+      "rows": 11047,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "status": "downloaded",
+      "rows": 12520,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "status": "downloaded",
+      "rows": 20742,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "status": "downloaded",
+      "rows": 14569,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "status": "downloaded",
+      "rows": 16964,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "status": "downloaded",
+      "rows": 21030,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "status": "downloaded",
+      "rows": 17132,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "status": "downloaded",
+      "rows": 14042,
+      "error": ""
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "status": "downloaded",
+      "rows": 966,
+      "error": ""
+    }
+  ],
+  "failed_months": []
+}
