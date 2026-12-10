@@ -85,8 +85,15 @@ def classify_nifty_session(
     observed_ist = observed.astimezone(IST)
     source_ist = source_time.astimezone(IST)
 
-    if not snapshot.source_name.strip() or snapshot.source_status != "ok":
+    if not isinstance(snapshot.source_name, str) or not snapshot.source_name.strip() or snapshot.source_status != "ok":
         return _unavailable("source_not_healthy", observed)
+    observed_age = (now.astimezone(IST) - observed_ist).total_seconds()
+    if observed_age < -60:
+        return _unavailable("observation_timestamp_in_future", observed, int(observed_age))
+    if observed_age > max_age.total_seconds():
+        return _unavailable("stale_observation", observed, int(observed_age))
+    if source_ist > observed_ist + timedelta(minutes=1):
+        return _unavailable("source_timestamp_after_observation", observed)
     if not (MARKET_OPEN <= current.time() <= MARKET_CLOSE):
         return _unavailable("outside_nse_cash_session", observed)
     if not (MARKET_OPEN <= observed_ist.time() <= MARKET_CLOSE):
@@ -107,7 +114,11 @@ def classify_nifty_session(
         "sector_positive_ratio": snapshot.sector_positive_ratio,
         "volatility_percentile": snapshot.volatility_percentile,
     }
-    if any(not isfinite(float(value)) for value in numeric.values()):
+    try:
+        finite_inputs = all(isfinite(float(value)) for value in numeric.values())
+    except (TypeError, ValueError):
+        finite_inputs = False
+    if not finite_inputs:
         return _unavailable("non_finite_market_input", observed, age)
     if any(numeric[key] <= 0 for key in ("nifty_open", "nifty_high", "nifty_low", "nifty_last", "nifty_vwap")):
         return _unavailable("non_positive_index_price", observed, age)
@@ -115,7 +126,10 @@ def classify_nifty_session(
         return _unavailable("inconsistent_index_high_low", observed, age)
     if snapshot.nifty_low > min(snapshot.nifty_open, snapshot.nifty_last, snapshot.nifty_high):
         return _unavailable("inconsistent_index_high_low", observed, age)
-    if min(snapshot.advancers, snapshot.decliners, snapshot.unchanged) < 0:
+    counts = (snapshot.advancers, snapshot.decliners, snapshot.unchanged)
+    if any(isinstance(value, bool) or not isinstance(value, int) for value in counts):
+        return _unavailable("invalid_breadth_count", observed, age)
+    if min(counts) < 0:
         return _unavailable("negative_breadth_count", observed, age)
     total = snapshot.advancers + snapshot.decliners + snapshot.unchanged
     if total <= 0:
