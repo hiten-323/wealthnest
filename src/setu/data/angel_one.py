@@ -14,7 +14,7 @@ import httpx
 
 BASE_URL = "https://apiconnect.angelone.in"
 LOGIN_PATH = "/rest/auth/angelbroking/user/v1/loginByPassword"
-MARKET_DATA_PATH = "/rest/secure/angelbroking/market/v1/quote/"
+MARKET_DATA_PATH = "/rest/secure/angelbroking/market/v1/quote"
 CANDLE_PATH = "/rest/secure/angelbroking/historical/v1/getCandleData"
 MAX_SYMBOLS_PER_QUOTE = 50
 
@@ -87,7 +87,6 @@ class AngelOneMarketDataClient:
         if not all(isinstance(token, str) and token for token in tokens):
             raise AngelOneAPIError("Angel One login response did not contain all session tokens")
         self._session = AngelOneSession(*tokens)
-        self._client_code = client_code.strip()
 
     def market_quotes(
         self,
@@ -168,8 +167,6 @@ class AngelOneMarketDataClient:
             self._require_session()
             assert self._session is not None
             headers["Authorization"] = f"Bearer {self._session.jwt_token}"
-            headers["X-FeedToken"] = self._session.feed_token
-            headers["X-ClientCode"] = self._client_code
         try:
             response = self._http.request(method, path, json=json, headers=headers)
             response.raise_for_status()
@@ -180,5 +177,4 @@ class AngelOneMarketDataClient:
             raise AngelOneAPIError("Angel One returned an unsuccessful API response")
         return payload
 
-    _client_code: str = ""
 
