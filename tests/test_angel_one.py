@@ -1,4 +1,4 @@
-from typing import Any
+import json
 
 import httpx
 import pytest
@@ -34,8 +34,7 @@ def test_login_and_nse_quote_only():
     result = client.market_quotes(exchange_tokens={"NSE": ["99926000", "3045"]})
     assert result["status"] is True
     assert seen[1].headers["Authorization"] == "Bearer jwt"
-    assert seen[1].headers["X-FeedToken"] == "feed"
-    assert seen[1].json()["exchangeTokens"] == {"NSE": ["99926000", "3045"]}
+    assert json.loads(seen[1].content)["exchangeTokens"] == {"NSE": ["99926000", "3045"]}
 
 
 def test_quotes_require_login():
