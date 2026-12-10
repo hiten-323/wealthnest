@@ -41,6 +41,7 @@ def test_bullish_requires_index_momentum_breadth_and_sector_confirmation():
 def test_bearish_suppresses_new_longs_and_never_suggests_shorts():
     result = classify_nifty_session(
         snapshot(
+            nifty_low=24900.0,
             nifty_last=24950.0,
             nifty_vwap=25020.0,
             return_15m_pct=-0.30,
