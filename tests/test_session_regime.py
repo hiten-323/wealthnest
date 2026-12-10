@@ -87,6 +87,25 @@ def test_unhealthy_feed_fails_closed():
     assert result.long_only_posture == "NO_TRADE"
 
 
+def test_future_or_inconsistent_source_timestamps_fail_closed():
+    future_observation = classify_nifty_session(
+        snapshot(observed_at=NOW + timedelta(minutes=3)),
+        now=NOW,
+    )
+    source_after_observation = classify_nifty_session(
+        snapshot(source_timestamp=NOW + timedelta(minutes=2)),
+        now=NOW,
+    )
+    assert future_observation.long_only_posture == "NO_TRADE"
+    assert source_after_observation.long_only_posture == "NO_TRADE"
+
+
+def test_non_integer_breadth_counts_fail_closed():
+    result = classify_nifty_session(snapshot(advancers=10.5), now=NOW)
+    assert result.status == "UNAVAILABLE"
+    assert result.long_only_posture == "NO_TRADE"
+
+
 def test_invalid_breadth_fails_closed():
     result = classify_nifty_session(
         snapshot(advancers=0, decliners=0, unchanged=0),
