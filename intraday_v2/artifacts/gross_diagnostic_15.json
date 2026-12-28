@@ -1,0 +1,786 @@
+{
+  "generated_at_ist": "2026-12-23 16:53:33 IST",
+  "window": "2016-10-03..2026-12-02",
+  "rules": {
+    "R01_ORB15_VOL_VIX": {
+      "train_gross": {
+        "trades": 398,
+        "win_rate": 0.4246,
+        "profit_factor": 1.438,
+        "net_pnl": 18621.11,
+        "avg_trade": 46.79,
+        "max_drawdown": -0.0974,
+        "wf_pos_share": 0.7273,
+        "wf_windows": 11,
+        "trade_sharpe": 0.1275,
+        "deflated_sharpe": 0.3797
+      },
+      "train_realistic": {
+        "trades": 398,
+        "win_rate": 0.3693,
+        "profit_factor": 0.904,
+        "net_pnl": -4463.29,
+        "avg_trade": -11.21,
+        "max_drawdown": -0.3307,
+        "wf_pos_share": 0.3636,
+        "wf_windows": 11,
+        "trade_sharpe": -0.0377,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 398,
+        "gross_win_rate": 0.4246,
+        "gross_pf": 1.436,
+        "gross_avg_trade": 38.09,
+        "gross_pnl_sum": 15161.03,
+        "avg_cost": 49.31
+      },
+      "holdout_gross": {
+        "trades": 469,
+        "win_rate": 0.4819,
+        "profit_factor": 1.364,
+        "net_pnl": 15031.91,
+        "avg_trade": 32.05,
+        "max_drawdown": -0.1207,
+        "wf_pos_share": 0.8,
+        "wf_windows": 10,
+        "trade_sharpe": 0.1215,
+        "deflated_sharpe": 0.3447
+      },
+      "holdout_realistic": {
+        "trades": 469,
+        "win_rate": 0.3859,
+        "profit_factor": 0.76,
+        "net_pnl": -9815.09,
+        "avg_trade": -20.93,
+        "max_drawdown": -0.4537,
+        "wf_pos_share": 0.2,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1108,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 469,
+        "win_rate": 0.4094,
+        "profit_factor": 0.9,
+        "net_pnl": -4215.86,
+        "avg_trade": -8.99,
+        "max_drawdown": -0.2592,
+        "wf_pos_share": 0.4,
+        "wf_windows": 10,
+        "trade_sharpe": -0.0425,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 469,
+        "gross_win_rate": 0.4819,
+        "gross_pf": 1.328,
+        "gross_avg_trade": 20.85,
+        "gross_pnl_sum": 9776.76,
+        "avg_cost": 41.77
+      }
+    },
+    "R02_ORB30_GLOBAL_TAILWIND": {
+      "train_gross": {
+        "trades": 541,
+        "win_rate": 0.3734,
+        "profit_factor": 1.096,
+        "net_pnl": 5480.33,
+        "avg_trade": 10.13,
+        "max_drawdown": -0.1856,
+        "wf_pos_share": 0.4545,
+        "wf_windows": 11,
+        "trade_sharpe": 0.033,
+        "deflated_sharpe": 0.0081
+      },
+      "train_realistic": {
+        "trades": 543,
+        "win_rate": 0.3168,
+        "profit_factor": 0.627,
+        "net_pnl": -16900.05,
+        "avg_trade": -31.12,
+        "max_drawdown": -0.695,
+        "wf_pos_share": 0.0909,
+        "wf_windows": 11,
+        "trade_sharpe": -0.18,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 543,
+        "gross_win_rate": 0.372,
+        "gross_pf": 1.048,
+        "gross_avg_trade": 2.92,
+        "gross_pnl_sum": 1583.98,
+        "avg_cost": 34.04
+      },
+      "holdout_gross": {
+        "trades": 498,
+        "win_rate": 0.4418,
+        "profit_factor": 1.02,
+        "net_pnl": 861.88,
+        "avg_trade": 1.73,
+        "max_drawdown": -0.1547,
+        "wf_pos_share": 0.5,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0077,
+        "deflated_sharpe": 0.0012
+      },
+      "holdout_realistic": {
+        "trades": 498,
+        "win_rate": 0.3474,
+        "profit_factor": 0.566,
+        "net_pnl": -16904.57,
+        "avg_trade": -33.94,
+        "max_drawdown": -0.6911,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2144,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 498,
+        "win_rate": 0.3815,
+        "profit_factor": 0.674,
+        "net_pnl": -13463.18,
+        "avg_trade": -27.03,
+        "max_drawdown": -0.5628,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1522,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 498,
+        "gross_win_rate": 0.4398,
+        "gross_pf": 1.082,
+        "gross_avg_trade": 4.57,
+        "gross_pnl_sum": 2275.5,
+        "avg_cost": 38.51
+      }
+    },
+    "R03_VWAP_PULLBACK_TREND": {
+      "train_gross": {
+        "trades": 1484,
+        "win_rate": 0.3929,
+        "profit_factor": 0.968,
+        "net_pnl": -3839.37,
+        "avg_trade": -2.59,
+        "max_drawdown": -0.3349,
+        "wf_pos_share": 0.5455,
+        "wf_windows": 11,
+        "trade_sharpe": -0.0143,
+        "deflated_sharpe": 0.0001
+      },
+      "train_realistic": {
+        "trades": 1448,
+        "win_rate": 0.3246,
+        "profit_factor": 0.455,
+        "net_pnl": -24331.79,
+        "avg_trade": -16.8,
+        "max_drawdown": -0.9741,
+        "wf_pos_share": 0.0,
+        "wf_windows": 11,
+        "trade_sharpe": -0.2561,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 1448,
+        "gross_win_rate": 0.3798,
+        "gross_pf": 0.907,
+        "gross_avg_trade": -1.97,
+        "gross_pnl_sum": -2852.1,
+        "avg_cost": 14.83
+      },
+      "holdout_gross": {
+        "trades": 1251,
+        "win_rate": 0.4333,
+        "profit_factor": 0.966,
+        "net_pnl": -2801.63,
+        "avg_trade": -2.24,
+        "max_drawdown": -0.2738,
+        "wf_pos_share": 0.4,
+        "wf_windows": 10,
+        "trade_sharpe": -0.0148,
+        "deflated_sharpe": 0.0001
+      },
+      "holdout_realistic": {
+        "trades": 1225,
+        "win_rate": 0.338,
+        "profit_factor": 0.432,
+        "net_pnl": -23410.25,
+        "avg_trade": -19.11,
+        "max_drawdown": -0.9399,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2677,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 1242,
+        "win_rate": 0.3655,
+        "profit_factor": 0.54,
+        "net_pnl": -21925.16,
+        "avg_trade": -17.65,
+        "max_drawdown": -0.886,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2188,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 1225,
+        "gross_win_rate": 0.4343,
+        "gross_pf": 0.927,
+        "gross_avg_trade": -1.67,
+        "gross_pnl_sum": -2040.46,
+        "avg_cost": 17.45
+      }
+    },
+    "R04_GAP_AND_GO_GLOBAL": {
+      "train_gross": {
+        "trades": 298,
+        "win_rate": 0.3859,
+        "profit_factor": 1.36,
+        "net_pnl": 12627.54,
+        "avg_trade": 42.37,
+        "max_drawdown": -0.1011,
+        "wf_pos_share": 0.8182,
+        "wf_windows": 11,
+        "trade_sharpe": 0.1137,
+        "deflated_sharpe": 0.1473
+      },
+      "train_realistic": {
+        "trades": 298,
+        "win_rate": 0.3423,
+        "profit_factor": 0.883,
+        "net_pnl": -4478.34,
+        "avg_trade": -15.03,
+        "max_drawdown": -0.319,
+        "wf_pos_share": 0.3636,
+        "wf_windows": 11,
+        "trade_sharpe": -0.0496,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 298,
+        "gross_win_rate": 0.3859,
+        "gross_pf": 1.362,
+        "gross_avg_trade": 34.98,
+        "gross_pnl_sum": 10424.61,
+        "avg_cost": 50.01
+      },
+      "holdout_gross": {
+        "trades": 199,
+        "win_rate": 0.4774,
+        "profit_factor": 1.059,
+        "net_pnl": 1069.91,
+        "avg_trade": 5.38,
+        "max_drawdown": -0.107,
+        "wf_pos_share": 0.5,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0223,
+        "deflated_sharpe": 0.002
+      },
+      "holdout_realistic": {
+        "trades": 199,
+        "win_rate": 0.3668,
+        "profit_factor": 0.58,
+        "net_pnl": -8343.41,
+        "avg_trade": -41.93,
+        "max_drawdown": -0.3516,
+        "wf_pos_share": 0.1,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2156,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 199,
+        "win_rate": 0.392,
+        "profit_factor": 0.688,
+        "net_pnl": -5847.96,
+        "avg_trade": -29.39,
+        "max_drawdown": -0.2599,
+        "wf_pos_share": 0.2,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1471,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 199,
+        "gross_win_rate": 0.4774,
+        "gross_pf": 1.083,
+        "gross_avg_trade": 6.04,
+        "gross_pnl_sum": 1201.28,
+        "avg_cost": 47.96
+      }
+    },
+    "R05_GAP_FADE_OVEREXTENDED": {
+      "train_gross": {
+        "trades": 96,
+        "win_rate": 0.3958,
+        "profit_factor": 1.095,
+        "net_pnl": 939.26,
+        "avg_trade": 9.78,
+        "max_drawdown": -0.1051,
+        "wf_pos_share": 0.5455,
+        "wf_windows": 11,
+        "trade_sharpe": 0.0372,
+        "deflated_sharpe": 0.0023
+      },
+      "train_realistic": {
+        "trades": 96,
+        "win_rate": 0.3229,
+        "profit_factor": 0.624,
+        "net_pnl": -4465.38,
+        "avg_trade": -46.51,
+        "max_drawdown": -0.2089,
+        "wf_pos_share": 0.3636,
+        "wf_windows": 11,
+        "trade_sharpe": -0.2055,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 96,
+        "gross_win_rate": 0.3958,
+        "gross_pf": 1.074,
+        "gross_avg_trade": 6.64,
+        "gross_pnl_sum": 637.3,
+        "avg_cost": 53.15
+      },
+      "holdout_gross": {
+        "trades": 93,
+        "win_rate": 0.4516,
+        "profit_factor": 1.073,
+        "net_pnl": 596.0,
+        "avg_trade": 6.41,
+        "max_drawdown": -0.0575,
+        "wf_pos_share": 0.7,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0307,
+        "deflated_sharpe": 0.0018
+      },
+      "holdout_realistic": {
+        "trades": 93,
+        "win_rate": 0.3978,
+        "profit_factor": 0.564,
+        "net_pnl": -4327.11,
+        "avg_trade": -46.53,
+        "max_drawdown": -0.1836,
+        "wf_pos_share": 0.3,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2545,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 93,
+        "win_rate": 0.4194,
+        "profit_factor": 0.684,
+        "net_pnl": -2920.57,
+        "avg_trade": -31.4,
+        "max_drawdown": -0.1286,
+        "wf_pos_share": 0.3,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1676,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 93,
+        "gross_win_rate": 0.4516,
+        "gross_pf": 1.084,
+        "gross_avg_trade": 6.44,
+        "gross_pnl_sum": 598.86,
+        "avg_cost": 52.97
+      }
+    },
+    "R06_RS_DOWN_MARKET": {
+      "train_gross": {
+        "trades": 313,
+        "win_rate": 0.3642,
+        "profit_factor": 1.16,
+        "net_pnl": 4973.16,
+        "avg_trade": 15.89,
+        "max_drawdown": -0.1996,
+        "wf_pos_share": 0.3636,
+        "wf_windows": 11,
+        "trade_sharpe": 0.0496,
+        "deflated_sharpe": 0.012
+      },
+      "train_realistic": {
+        "trades": 313,
+        "win_rate": 0.2939,
+        "profit_factor": 0.646,
+        "net_pnl": -10905.74,
+        "avg_trade": -34.84,
+        "max_drawdown": -0.4911,
+        "wf_pos_share": 0.2727,
+        "wf_windows": 11,
+        "trade_sharpe": -0.1649,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 313,
+        "gross_win_rate": 0.3642,
+        "gross_pf": 1.082,
+        "gross_avg_trade": 5.82,
+        "gross_pnl_sum": 1821.74,
+        "avg_cost": 40.66
+      },
+      "holdout_gross": {
+        "trades": 219,
+        "win_rate": 0.4201,
+        "profit_factor": 0.972,
+        "net_pnl": -470.94,
+        "avg_trade": -2.15,
+        "max_drawdown": -0.0902,
+        "wf_pos_share": 0.5,
+        "wf_windows": 10,
+        "trade_sharpe": -0.0108,
+        "deflated_sharpe": 0.0004
+      },
+      "holdout_realistic": {
+        "trades": 219,
+        "win_rate": 0.3242,
+        "profit_factor": 0.47,
+        "net_pnl": -10426.99,
+        "avg_trade": -47.61,
+        "max_drawdown": -0.4171,
+        "wf_pos_share": 0.1,
+        "wf_windows": 10,
+        "trade_sharpe": -0.3046,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 219,
+        "win_rate": 0.3379,
+        "profit_factor": 0.574,
+        "net_pnl": -8075.81,
+        "avg_trade": -36.88,
+        "max_drawdown": -0.323,
+        "wf_pos_share": 0.1,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2218,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 219,
+        "gross_win_rate": 0.4201,
+        "gross_pf": 0.944,
+        "gross_avg_trade": -3.45,
+        "gross_pnl_sum": -754.76,
+        "avg_cost": 44.17
+      }
+    },
+    "R07_POST_ANN_MOMENTUM": {
+      "train_gross": {
+        "trades": 319,
+        "win_rate": 0.3762,
+        "profit_factor": 1.151,
+        "net_pnl": 6239.94,
+        "avg_trade": 19.56,
+        "max_drawdown": -0.1048,
+        "wf_pos_share": 0.4545,
+        "wf_windows": 11,
+        "trade_sharpe": 0.0511,
+        "deflated_sharpe": 0.0125
+      },
+      "train_realistic": {
+        "trades": 319,
+        "win_rate": 0.3323,
+        "profit_factor": 0.77,
+        "net_pnl": -9698.06,
+        "avg_trade": -30.4,
+        "max_drawdown": -0.4436,
+        "wf_pos_share": 0.1818,
+        "wf_windows": 11,
+        "trade_sharpe": -0.1007,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 319,
+        "gross_win_rate": 0.3762,
+        "gross_pf": 1.167,
+        "gross_avg_trade": 17.01,
+        "gross_pnl_sum": 5427.16,
+        "avg_cost": 47.41
+      },
+      "holdout_gross": {
+        "trades": 243,
+        "win_rate": 0.4444,
+        "profit_factor": 1.141,
+        "net_pnl": 3379.23,
+        "avg_trade": 13.91,
+        "max_drawdown": -0.1364,
+        "wf_pos_share": 0.6,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0524,
+        "deflated_sharpe": 0.0091
+      },
+      "holdout_realistic": {
+        "trades": 243,
+        "win_rate": 0.3663,
+        "profit_factor": 0.654,
+        "net_pnl": -8904.82,
+        "avg_trade": -36.65,
+        "max_drawdown": -0.3867,
+        "wf_pos_share": 0.1,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1761,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 243,
+        "win_rate": 0.3868,
+        "profit_factor": 0.758,
+        "net_pnl": -5933.38,
+        "avg_trade": -24.42,
+        "max_drawdown": -0.2788,
+        "wf_pos_share": 0.2,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1142,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 243,
+        "gross_win_rate": 0.4444,
+        "gross_pf": 1.129,
+        "gross_avg_trade": 10.06,
+        "gross_pnl_sum": 2445.75,
+        "avg_cost": 46.71
+      }
+    },
+    "R08_BOARD_MEETING_DRIFT": {
+      "train_gross": {
+        "trades": 131,
+        "win_rate": 0.2977,
+        "profit_factor": 1.116,
+        "net_pnl": 1956.56,
+        "avg_trade": 14.94,
+        "max_drawdown": -0.1323,
+        "wf_pos_share": 0.5455,
+        "wf_windows": 11,
+        "trade_sharpe": 0.0379,
+        "deflated_sharpe": 0.003
+      },
+      "train_realistic": {
+        "trades": 131,
+        "win_rate": 0.2901,
+        "profit_factor": 0.729,
+        "net_pnl": -5215.41,
+        "avg_trade": -39.81,
+        "max_drawdown": -0.3057,
+        "wf_pos_share": 0.2727,
+        "wf_windows": 11,
+        "trade_sharpe": -0.119,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 131,
+        "gross_win_rate": 0.2977,
+        "gross_pf": 1.108,
+        "gross_avg_trade": 11.95,
+        "gross_pnl_sum": 1565.7,
+        "avg_cost": 51.76
+      },
+      "holdout_gross": {
+        "trades": 111,
+        "win_rate": 0.4324,
+        "profit_factor": 1.176,
+        "net_pnl": 1884.73,
+        "avg_trade": 16.98,
+        "max_drawdown": -0.0828,
+        "wf_pos_share": 0.5,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0621,
+        "deflated_sharpe": 0.006
+      },
+      "holdout_realistic": {
+        "trades": 111,
+        "win_rate": 0.3604,
+        "profit_factor": 0.651,
+        "net_pnl": -4660.83,
+        "avg_trade": -41.99,
+        "max_drawdown": -0.2131,
+        "wf_pos_share": 0.3,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1799,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 111,
+        "win_rate": 0.3874,
+        "profit_factor": 0.753,
+        "net_pnl": -3121.85,
+        "avg_trade": -28.12,
+        "max_drawdown": -0.173,
+        "wf_pos_share": 0.3,
+        "wf_windows": 10,
+        "trade_sharpe": -0.1184,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 111,
+        "gross_win_rate": 0.4324,
+        "gross_pf": 1.125,
+        "gross_avg_trade": 11.05,
+        "gross_pnl_sum": 1226.94,
+        "avg_cost": 53.04
+      }
+    },
+    "R09_AFTERNOON_BREAKOUT_TOD": {
+      "train_gross": {
+        "trades": 719,
+        "win_rate": 0.4757,
+        "profit_factor": 1.46,
+        "net_pnl": 20110.18,
+        "avg_trade": 27.97,
+        "max_drawdown": -0.0625,
+        "wf_pos_share": 0.7273,
+        "wf_windows": 11,
+        "trade_sharpe": 0.1323,
+        "deflated_sharpe": 0.8202
+      },
+      "train_realistic": {
+        "trades": 720,
+        "win_rate": 0.35,
+        "profit_factor": 0.646,
+        "net_pnl": -15117.94,
+        "avg_trade": -21.0,
+        "max_drawdown": -0.6069,
+        "wf_pos_share": 0.1818,
+        "wf_windows": 11,
+        "trade_sharpe": -0.1637,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 720,
+        "gross_win_rate": 0.475,
+        "gross_pf": 1.432,
+        "gross_avg_trade": 16.08,
+        "gross_pnl_sum": 11574.55,
+        "avg_cost": 37.07
+      },
+      "holdout_gross": {
+        "trades": 649,
+        "win_rate": 0.4792,
+        "profit_factor": 1.252,
+        "net_pnl": 7808.89,
+        "avg_trade": 12.03,
+        "max_drawdown": -0.1048,
+        "wf_pos_share": 0.7,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0834,
+        "deflated_sharpe": 0.1748
+      },
+      "holdout_realistic": {
+        "trades": 647,
+        "win_rate": 0.3122,
+        "profit_factor": 0.46,
+        "net_pnl": -17186.29,
+        "avg_trade": -26.56,
+        "max_drawdown": -0.6966,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2738,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 648,
+        "win_rate": 0.3611,
+        "profit_factor": 0.593,
+        "net_pnl": -13440.86,
+        "avg_trade": -20.74,
+        "max_drawdown": -0.5597,
+        "wf_pos_share": 0.1,
+        "wf_windows": 10,
+        "trade_sharpe": -0.191,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 647,
+        "gross_win_rate": 0.4822,
+        "gross_pf": 1.293,
+        "gross_avg_trade": 8.31,
+        "gross_pnl_sum": 5374.42,
+        "avg_cost": 34.87
+      }
+    },
+    "R10_DESK_CONFLUENCE_CHIEF": {
+      "train_gross": {
+        "trades": 352,
+        "win_rate": 0.4176,
+        "profit_factor": 0.974,
+        "net_pnl": -910.32,
+        "avg_trade": -2.59,
+        "max_drawdown": -0.1519,
+        "wf_pos_share": 0.5455,
+        "wf_windows": 11,
+        "trade_sharpe": -0.0119,
+        "deflated_sharpe": 0.0003
+      },
+      "train_realistic": {
+        "trades": 353,
+        "win_rate": 0.3484,
+        "profit_factor": 0.549,
+        "net_pnl": -14395.37,
+        "avg_trade": -40.78,
+        "max_drawdown": -0.5973,
+        "wf_pos_share": 0.0909,
+        "wf_windows": 11,
+        "trade_sharpe": -0.2674,
+        "deflated_sharpe": 0.0
+      },
+      "train_gross_on_real_trades": {
+        "trades": 353,
+        "gross_win_rate": 0.4164,
+        "gross_pf": 0.987,
+        "gross_avg_trade": -0.87,
+        "gross_pnl_sum": -306.6,
+        "avg_cost": 39.91
+      },
+      "holdout_gross": {
+        "trades": 444,
+        "win_rate": 0.4392,
+        "profit_factor": 1.005,
+        "net_pnl": 173.82,
+        "avg_trade": 0.39,
+        "max_drawdown": -0.1478,
+        "wf_pos_share": 0.5,
+        "wf_windows": 10,
+        "trade_sharpe": 0.0021,
+        "deflated_sharpe": 0.0008
+      },
+      "holdout_realistic": {
+        "trades": 443,
+        "win_rate": 0.3386,
+        "profit_factor": 0.509,
+        "net_pnl": -16305.52,
+        "avg_trade": -36.81,
+        "max_drawdown": -0.6643,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.2851,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_zero_brokerage": {
+        "trades": 443,
+        "win_rate": 0.3679,
+        "profit_factor": 0.621,
+        "net_pnl": -13098.11,
+        "avg_trade": -29.57,
+        "max_drawdown": -0.5425,
+        "wf_pos_share": 0.0,
+        "wf_windows": 10,
+        "trade_sharpe": -0.204,
+        "deflated_sharpe": 0.0
+      },
+      "holdout_gross_on_real_trades": {
+        "trades": 443,
+        "gross_win_rate": 0.4379,
+        "gross_pf": 1.019,
+        "gross_avg_trade": 0.98,
+        "gross_pnl_sum": 433.91,
+        "avg_cost": 37.79
+      }
+    }
+  }
+}

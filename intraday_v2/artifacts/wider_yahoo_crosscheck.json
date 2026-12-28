@@ -1,0 +1,141 @@
+{
+  "RELIANCE": {
+    "common_days": 2516,
+    "ratio_median": 1.0798,
+    "ratio_min": 0.9836,
+    "ratio_max": 1.0922,
+    "discontinuities": [
+      {
+        "date": "2022-01-05",
+        "ratio_change": 0.9079,
+        "smartapi_prev_close": 1229.05,
+        "smartapi_close": 1121.03,
+        "yahoo_prev_close": 1134.41,
+        "yahoo_close": 1139.72
+      }
+    ]
+  },
+  "ADANIENT": {
+    "common_days": 2516,
+    "ratio_median": 0.9695,
+    "ratio_min": 0.951,
+    "ratio_max": 1.1135,
+    "discontinuities": [
+      {
+        "date": "2018-09-06",
+        "ratio_change": 0.9023,
+        "smartapi_prev_close": 145.42,
+        "smartapi_close": 158.7,
+        "yahoo_prev_close": 135.35,
+        "yahoo_close": 163.7
+      }
+    ]
+  },
+  "ADANIPORTS": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9835,
+    "ratio_max": 1.0184,
+    "discontinuities": []
+  },
+  "BANKBARODA": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9798,
+    "ratio_max": 1.0183,
+    "discontinuities": []
+  },
+  "BEL": {
+    "common_days": 2518,
+    "ratio_median": 1.0,
+    "ratio_min": 0.99,
+    "ratio_max": 1.0203,
+    "discontinuities": []
+  },
+  "BHEL": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9849,
+    "ratio_max": 1.0448,
+    "discontinuities": []
+  },
+  "CANBK": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9875,
+    "ratio_max": 1.0177,
+    "discontinuities": []
+  },
+  "DLF": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.989,
+    "ratio_max": 1.0323,
+    "discontinuities": []
+  },
+  "HINDALCO": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9912,
+    "ratio_max": 1.0236,
+    "discontinuities": []
+  },
+  "INDUSINDBK": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9801,
+    "ratio_max": 1.0377,
+    "discontinuities": []
+  },
+  "JINDALSTEL": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9905,
+    "ratio_max": 1.0293,
+    "discontinuities": []
+  },
+  "JSWSTEEL": {
+    "common_days": 2517,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9853,
+    "ratio_max": 1.0154,
+    "discontinuities": []
+  },
+  "PFC": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9869,
+    "ratio_max": 1.0264,
+    "discontinuities": []
+  },
+  "PNB": {
+    "common_days": 2516,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9904,
+    "ratio_max": 1.0169,
+    "discontinuities": []
+  },
+  "RECLTD": {
+    "common_days": 2518,
+    "ratio_median": 1.0,
+    "ratio_min": 0.9792,
+    "ratio_max": 1.0188,
+    "discontinuities": []
+  },
+  "VEDL": {
+    "common_days": 2516,
+    "ratio_median": 0.3742,
+    "ratio_min": 0.3712,
+    "ratio_max": 1.0123,
+    "discontinuities": [
+      {
+        "date": "2026-04-30",
+        "ratio_change": 2.6816,
+        "smartapi_prev_close": 290.02,
+        "smartapi_close": 273.0,
+        "yahoo_prev_close": 773.6,
+        "yahoo_close": 271.55
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-28",
+  "mode": "PAPER_ONLY_NO_BROKER_ORDERS",
+  "decision": "NO TRADE",
+  "reason": "Skeptic: VETO: 0 of 834 cumulative trials have passed the unchanged validation gate (holdout PF > 1.30, DD >= -25%, trades >= 30, WF >= 60%, DSR >= 0.95). After-cost hurdle is \u20b961.57 (24.6 bps) per \u20b925,000 round trip.",
+  "roles": [
+    {
+      "role": "Scanner",
+      "status": "NEUTRAL",
+      "summary": "No 1-minute bars loaded for 2026-12-28; pre-market or out-of-archive session.",
+      "details": {
+        "candidates": []
+      }
+    },
+    {
+      "role": "Events/News Analyst",
+      "status": "CAUTION",
+      "summary": "INR depreciation (+0.51%)",
+      "details": {
+        "sp500_ret": 0.006550874887850888,
+        "nasdaq_ret": 0.005187185304676989,
+        "brent_ret": -0.057507987220447365,
+        "usdinr_ret": 0.005072724202285439,
+        "macro_event": null,
+        "overnight_material_announcements": [],
+        "board_meetings": []
+      }
+    },
+    {
+      "role": "Sentiment/Flows",
+      "status": "BULLISH",
+      "summary": "India VIX 13.07 (CALM); breadth pre-open.",
+      "details": {
+        "india_vix": 13.0725,
+        "vix_regime": "CALM",
+        "breadth_above_vwap": null,
+        "latest_nse_fiidii": "DII: \u20b93331.44 cr (22-Dec-2026); FII/FPI: \u20b9-2534.31 cr (22-Dec-2026)"
+      }
+    },
+    {
+      "role": "Skeptic",
+      "status": "VETO",
+      "summary": "VETO: 0 of 834 cumulative trials have passed the unchanged validation gate (holdout PF > 1.30, DD >= -25%, trades >= 30, WF >= 60%, DSR >= 0.95). After-cost hurdle is \u20b961.57 (24.6 bps) per \u20b925,000 round trip.",
+      "details": {
+        "passed_rules": [],
+        "total_trials": 834,
+        "round_trip_cost_25k_inr": 61.57
+      }
+    },
+    {
+      "role": "Risk",
+      "status": "NEUTRAL",
+      "summary": "Standing by. Capital \u20b925,000.00, daily loss limit \u20b9250.00, zero leverage.",
+      "details": {
+        "qty": 0,
+        "notional": 0.0,
+        "max_loss_inr": 0.0
+      }
+    }
+  ]
+}
