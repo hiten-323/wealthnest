@@ -1,0 +1,286 @@
+{
+  "updated_at_ist": "2026-12-23 18:12:56 IST",
+  "existing_extended": {
+    "NIFTY 50": {
+      "symbol": "NIFTY 50",
+      "token": "99926000",
+      "earliest_ts": "2015-01-01T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 1106211,
+      "file": "NIFTY_50.csv.gz",
+      "file_size_bytes": 13454223
+    },
+    "RELIANCE": {
+      "symbol": "RELIANCE",
+      "token": "2885",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 943994,
+      "file": "RELIANCE.csv.gz",
+      "file_size_bytes": 12278052
+    },
+    "TCS": {
+      "symbol": "TCS",
+      "token": "11536",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944146,
+      "file": "TCS.csv.gz",
+      "file_size_bytes": 12269137
+    },
+    "HDFCBANK": {
+      "symbol": "HDFCBANK",
+      "token": "1333",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944074,
+      "file": "HDFCBANK.csv.gz",
+      "file_size_bytes": 11894219
+    },
+    "ICICIBANK": {
+      "symbol": "ICICIBANK",
+      "token": "4963",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944090,
+      "file": "ICICIBANK.csv.gz",
+      "file_size_bytes": 11282108
+    },
+    "INFY": {
+      "symbol": "INFY",
+      "token": "1594",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944464,
+      "file": "INFY.csv.gz",
+      "file_size_bytes": 11657914
+    },
+    "SBIN": {
+      "symbol": "SBIN",
+      "token": "3045",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944162,
+      "file": "SBIN.csv.gz",
+      "file_size_bytes": 11007927
+    },
+    "BHARTIARTL": {
+      "symbol": "BHARTIARTL",
+      "token": "10604",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944098,
+      "file": "BHARTIARTL.csv.gz",
+      "file_size_bytes": 11325867
+    },
+    "ITC": {
+      "symbol": "ITC",
+      "token": "1660",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 943677,
+      "file": "ITC.csv.gz",
+      "file_size_bytes": 9989275
+    },
+    "LT": {
+      "symbol": "LT",
+      "token": "11483",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944171,
+      "file": "LT.csv.gz",
+      "file_size_bytes": 12007329
+    },
+    "AXISBANK": {
+      "symbol": "AXISBANK",
+      "token": "5900",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 943789,
+      "file": "AXISBANK.csv.gz",
+      "file_size_bytes": 11449246
+    },
+    "KOTAKBANK": {
+      "symbol": "KOTAKBANK",
+      "token": "1922",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944130,
+      "file": "KOTAKBANK.csv.gz",
+      "file_size_bytes": 11682068
+    },
+    "BAJFINANCE": {
+      "symbol": "BAJFINANCE",
+      "token": "317",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944102,
+      "file": "BAJFINANCE.csv.gz",
+      "file_size_bytes": 11911324
+    },
+    "MARUTI": {
+      "symbol": "MARUTI",
+      "token": "10999",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944164,
+      "file": "MARUTI.csv.gz",
+      "file_size_bytes": 12601113
+    },
+    "SUNPHARMA": {
+      "symbol": "SUNPHARMA",
+      "token": "3351",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944158,
+      "file": "SUNPHARMA.csv.gz",
+      "file_size_bytes": 11196488
+    },
+    "TATASTEEL": {
+      "symbol": "TATASTEEL",
+      "token": "3499",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 944911,
+      "file": "TATASTEEL.csv.gz",
+      "file_size_bytes": 11161616
+    }
+  },
+  "wider_universe": {
+    "ADANIENT": {
+      "symbol": "ADANIENT",
+      "token": "25",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 939562,
+      "file": "ADANIENT.csv.gz",
+      "file_size_bytes": 11983203
+    },
+    "ADANIPORTS": {
+      "symbol": "ADANIPORTS",
+      "token": "15083",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940559,
+      "file": "ADANIPORTS.csv.gz",
+      "file_size_bytes": 11084579
+    },
+    "BANKBARODA": {
+      "symbol": "BANKBARODA",
+      "token": "4668",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940591,
+      "file": "BANKBARODA.csv.gz",
+      "file_size_bytes": 10002471
+    },
+    "BEL": {
+      "symbol": "BEL",
+      "token": "383",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940990,
+      "file": "BEL.csv.gz",
+      "file_size_bytes": 9761395
+    },
+    "BHEL": {
+      "symbol": "BHEL",
+      "token": "438",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940561,
+      "file": "BHEL.csv.gz",
+      "file_size_bytes": 9407067
+    },
+    "CANBK": {
+      "symbol": "CANBK",
+      "token": "10794",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940498,
+      "file": "CANBK.csv.gz",
+      "file_size_bytes": 10670841
+    },
+    "DLF": {
+      "symbol": "DLF",
+      "token": "14732",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940565,
+      "file": "DLF.csv.gz",
+      "file_size_bytes": 10665472
+    },
+    "HINDALCO": {
+      "symbol": "HINDALCO",
+      "token": "1363",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940556,
+      "file": "HINDALCO.csv.gz",
+      "file_size_bytes": 10726939
+    },
+    "INDUSINDBK": {
+      "symbol": "INDUSINDBK",
+      "token": "5258",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940539,
+      "file": "INDUSINDBK.csv.gz",
+      "file_size_bytes": 11785672
+    },
+    "JINDALSTEL": {
+      "symbol": "JINDALSTEL",
+      "token": "6733",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940410,
+      "file": "JINDALSTEL.csv.gz",
+      "file_size_bytes": 10710755
+    },
+    "JSWSTEEL": {
+      "symbol": "JSWSTEEL",
+      "token": "11723",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940974,
+      "file": "JSWSTEEL.csv.gz",
+      "file_size_bytes": 10773792
+    },
+    "PFC": {
+      "symbol": "PFC",
+      "token": "14299",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940335,
+      "file": "PFC.csv.gz",
+      "file_size_bytes": 9659682
+    },
+    "PNB": {
+      "symbol": "PNB",
+      "token": "10666",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940587,
+      "file": "PNB.csv.gz",
+      "file_size_bytes": 9430494
+    },
+    "RECLTD": {
+      "symbol": "RECLTD",
+      "token": "15355",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 941080,
+      "file": "RECLTD.csv.gz",
+      "file_size_bytes": 9777016
+    },
+    "VEDL": {
+      "symbol": "VEDL",
+      "token": "3063",
+      "earliest_ts": "2016-10-03T09:15:00+05:30",
+      "latest_ts": "2026-12-23T15:29:00+05:30",
+      "row_count": 940528,
+      "file": "VEDL.csv.gz",
+      "file_size_bytes": 10943550
+    }
+  }
+}

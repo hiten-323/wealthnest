@@ -1,0 +1,126 @@
+{
+  "collected_at_ist": "2026-12-23 16:40:53 IST",
+  "yahoo_finance": {
+    "INDIAVIX": {
+      "ticker": "^INDIAVIX",
+      "rows": 2936,
+      "start": "2015-01-01",
+      "end": "2026-12-23"
+    },
+    "SP500": {
+      "ticker": "^GSPC",
+      "rows": 3010,
+      "start": "2015-01-02",
+      "end": "2026-12-21"
+    },
+    "NASDAQ": {
+      "ticker": "^IXIC",
+      "rows": 3010,
+      "start": "2015-01-02",
+      "end": "2026-12-21"
+    },
+    "BRENT": {
+      "ticker": "BZ=F",
+      "rows": 3013,
+      "start": "2015-01-02",
+      "end": "2026-12-23"
+    },
+    "USDINR": {
+      "ticker": "INR=X",
+      "rows": 3117,
+      "start": "2015-01-01",
+      "end": "2026-12-23"
+    },
+    "US10Y": {
+      "ticker": "^TNX",
+      "rows": 3009,
+      "start": "2015-01-02",
+      "end": "2026-12-21"
+    },
+    "NIFTY50": {
+      "ticker": "^NSEI",
+      "rows": 2947,
+      "start": "2015-01-02",
+      "end": "2026-12-23"
+    }
+  },
+  "nse_announcements": {
+    "RELIANCE": 2550,
+    "TCS": 2426,
+    "HDFCBANK": 1779,
+    "ICICIBANK": 3603,
+    "INFY": 2056,
+    "SBIN": 2094,
+    "BHARTIARTL": 1980,
+    "ITC": 1184,
+    "LT": 1635,
+    "AXISBANK": 2403,
+    "KOTAKBANK": 1597,
+    "BAJFINANCE": 1004,
+    "MARUTI": 1411,
+    "SUNPHARMA": 1225,
+    "TATASTEEL": 2513
+  },
+  "nse_board_meetings": {
+    "RELIANCE": 67,
+    "TCS": 66,
+    "HDFCBANK": 76,
+    "ICICIBANK": 77,
+    "INFY": 62,
+    "SBIN": 105,
+    "BHARTIARTL": 89,
+    "ITC": 65,
+    "LT": 71,
+    "AXISBANK": 66,
+    "KOTAKBANK": 83,
+    "BAJFINANCE": 91,
+    "MARUTI": 65,
+    "SUNPHARMA": 63,
+    "TATASTEEL": 80
+  },
+  "nse_corporate_actions": {
+    "RELIANCE": 15,
+    "TCS": 50,
+    "HDFCBANK": 14,
+    "ICICIBANK": 10,
+    "INFY": 26,
+    "SBIN": 9,
+    "BHARTIARTL": 13,
+    "ITC": 19,
+    "LT": 17,
+    "AXISBANK": 9,
+    "KOTAKBANK": 11,
+    "BAJFINANCE": 16,
+    "MARUTI": 11,
+    "SUNPHARMA": 19,
+    "TATASTEEL": 13
+  },
+  "nse_fiidii_latest": {
+    "status": "ok",
+    "rows": 2,
+    "data": [
+      {
+        "buyValue": "15436.64",
+        "category": "DII",
+        "date": "22-Dec-2026",
+        "netValue": "3331.44",
+        "sellValue": "12105.2"
+      },
+      {
+        "buyValue": "11542.58",
+        "category": "FII/FPI",
+        "date": "22-Dec-2026",
+        "netValue": "-2534.31",
+        "sellValue": "14076.89"
+      }
+    ]
+  },
+  "unavailable": {
+    "nse_historical_bulk_deals": "HTTP 503 Service Unavailable on https://www.nseindia.com/api/historical/bulk-deals",
+    "nse_historical_fiidii_series": "NSE public fiidiiTradeReact returns only the latest trading day; multi-year daily FII/DII archive not exposed on free NSE JSON endpoint"
+  },
+  "india_macro_calendar": {
+    "rows": 14,
+    "note": "Verifiable Union Budget & Lok Sabha election result dates (2017-2026)"
+  }
+}

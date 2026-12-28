@@ -1,0 +1,85 @@
+{
+  "collected_at_ist": "2026-12-23 16:54:14 IST",
+  "wider_symbols": [
+    "ADANIENT",
+    "ADANIPORTS",
+    "BANKBARODA",
+    "BEL",
+    "BHEL",
+    "CANBK",
+    "DLF",
+    "HINDALCO",
+    "INDUSINDBK",
+    "JINDALSTEL",
+    "JSWSTEEL",
+    "PFC",
+    "PNB",
+    "RECLTD",
+    "VEDL"
+  ],
+  "nse_board_meetings": {
+    "ADANIENT": 78,
+    "ADANIPORTS": 88,
+    "BANKBARODA": 92,
+    "BEL": 79,
+    "BHEL": 75,
+    "CANBK": 101,
+    "DLF": 70,
+    "HINDALCO": 65,
+    "INDUSINDBK": 74,
+    "JINDALSTEL": 71,
+    "JSWSTEEL": 83,
+    "PFC": 108,
+    "PNB": 89,
+    "RECLTD": 91,
+    "VEDL": 124
+  },
+  "nse_corporate_actions": {
+    "ADANIENT": 16,
+    "ADANIPORTS": 14,
+    "BANKBARODA": 11,
+    "BEL": 34,
+    "BHEL": 16,
+    "CANBK": 14,
+    "DLF": 13,
+    "HINDALCO": 11,
+    "INDUSINDBK": 9,
+    "JINDALSTEL": 12,
+    "JSWSTEEL": 12,
+    "PFC": 41,
+    "PNB": 12,
+    "RECLTD": 38,
+    "VEDL": 35
+  },
+  "nse_announcements": {
+    "ADANIENT": 1190,
+    "ADANIPORTS": 1208,
+    "BANKBARODA": 1305,
+    "BEL": 703,
+    "BHEL": 951,
+    "CANBK": 1328,
+    "DLF": 848,
+    "HINDALCO": 1346,
+    "INDUSINDBK": 2804,
+    "JINDALSTEL": 1014,
+    "JSWSTEEL": 1290,
+    "PFC": 735,
+    "PNB": 1879,
+    "RECLTD": 838,
+    "VEDL": 1748
+  },
+  "totals_after_merge": {
+    "announcements": {
+      "total": 48647,
+      "added": 19187
+    },
+    "board_meetings": {
+      "total": 2405,
+      "added": 1285
+    },
+    "corporate_actions": {
+      "total": 540,
+      "added": 288
+    }
+  }
+}
